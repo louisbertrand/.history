@@ -8,8 +8,8 @@
 		(title "Carrier 1 Feather M0 Adaloggger")
 		(date "2026-04-26")
 		(rev "A")
-		(comment 1 "Louis Bertrand")
-		(comment 2 "BSD 2-Clause Licence")
+		(comment 1 "BSD 2-Clause Licence")
+		(comment 2 "Louis Bertrand")
 	)
 	(lib_symbols
 		(symbol "MCU_Module:Adafruit_Feather_M0_Adalogger"
