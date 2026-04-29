@@ -3,7 +3,14 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "88770d12-3bb1-4a9e-9e11-3b2129bffdad")
-	(paper "A4")
+	(paper "A")
+	(title_block
+		(title "Carrier 1 Feather M0 Adaloggger")
+		(date "2026-04-26")
+		(rev "A")
+		(comment 1 "Louis Bertrand")
+		(comment 2 "BSD 2-Clause Licence")
+	)
 	(lib_symbols
 		(symbol "MCU_Module:Adafruit_Feather_M0_Adalogger"
 			(exclude_from_sim no)
