@@ -2553,7 +2553,7 @@
 		(dnp no)
 		(uuid "25424a95-4544-434e-bfbe-1ba7b1f4bae0")
 		(property "Reference" "R2"
-			(at 115.57 173.99 90)
+			(at 115.316 177.546 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2563,7 +2563,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 116.332 182.118 90)
+			(at 115.57 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
