@@ -1684,7 +1684,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Ferrite_Small")
-		(at 91.44 156.21 90)
+		(at 106.68 160.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1695,7 +1695,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f6a8469-a32c-467e-9c4e-9402c7ee6a6c")
 		(property "Reference" "L1"
-			(at 91.44 149.86 90)
+			(at 106.68 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1704,8 +1704,8 @@
 				)
 			)
 		)
-		(property "Value" "L_Ferrite_Small"
-			(at 91.44 152.4 90)
+		(property "Value" "47uH"
+			(at 106.68 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1715,7 +1715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 156.21 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1726,7 +1726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 156.21 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1737,7 +1737,7 @@
 			)
 		)
 		(property "Description" "Inductor with ferrite core, small symbol"
-			(at 91.44 156.21 0)
+			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
