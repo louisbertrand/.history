@@ -2013,6 +2013,12 @@
 		(uuid "1014b289-5b0a-4696-b449-bf460f2a0f98")
 	)
 	(junction
+		(at 80.01 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1f6b894-be8d-428d-8d3f-fddff12c84c4")
+	)
+	(junction
 		(at 80.01 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2076,7 +2082,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 158.75) (xy 101.6 158.75)
+			(xy 80.01 158.75) (xy 100.33 158.75)
 		)
 		(stroke
 			(width 0)
@@ -2477,7 +2483,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Ferrite_Small")
-		(at 104.14 158.75 90)
+		(at 102.87 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2488,7 +2494,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f6a8469-a32c-467e-9c4e-9402c7ee6a6c")
 		(property "Reference" "L1"
-			(at 104.14 152.4 90)
+			(at 102.87 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2498,7 +2504,7 @@
 			)
 		)
 		(property "Value" "47uH"
-			(at 104.14 154.94 90)
+			(at 102.87 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2508,7 +2514,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 158.75 0)
+			(at 102.87 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2519,7 +2525,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 158.75 0)
+			(at 102.87 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2530,7 +2536,7 @@
 			)
 		)
 		(property "Description" "Inductor with ferrite core, small symbol"
-			(at 104.14 158.75 0)
+			(at 102.87 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
