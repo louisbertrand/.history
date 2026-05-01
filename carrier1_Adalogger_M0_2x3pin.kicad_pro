@@ -416,10 +416,15 @@
         "uuid": "88770d12-3bb1-4a9e-9e11-3b2129bffdad"
       }
     ],
-    "used_designators": "J1-2,A1",
+    "used_designators": "U1,J1-2,A1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "88770d12-3bb1-4a9e-9e11-3b2129bffdad",
+      "Root"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
