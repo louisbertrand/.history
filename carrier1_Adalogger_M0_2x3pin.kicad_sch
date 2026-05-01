@@ -2581,19 +2581,19 @@
 			)
 		)
 	)
-	(global_label "~{BIASSHDN}"
+	(global_label "BIASSET"
 		(shape input)
-		(at 194.31 74.93 180)
+		(at 194.31 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "6905581d-894f-4102-9f13-8a3d7c5539f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.0114 74.93 0)
+			(at 204.7942 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2601,7 +2601,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
