@@ -2543,7 +2543,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 116.84 172.72 90)
+		(at 118.11 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2553,7 +2553,7 @@
 		(dnp no)
 		(uuid "25424a95-4544-434e-bfbe-1ba7b1f4bae0")
 		(property "Reference" "R2"
-			(at 116.586 169.926 90)
+			(at 117.856 169.926 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2563,7 +2563,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 116.84 175.26 90)
+			(at 118.11 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2573,7 +2573,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 116.84 174.498 90)
+			(at 118.11 174.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2584,7 +2584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 172.72 0)
+			(at 118.11 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2595,7 +2595,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 116.84 172.72 0)
+			(at 118.11 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3189,7 +3189,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 127 173.99 0)
+		(at 128.27 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3200,7 +3200,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6741ade-776f-41f4-a830-becd01d2c56f")
 		(property "Reference" "C1"
-			(at 130.81 171.8309 0)
+			(at 132.08 171.8309 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3211,7 +3211,7 @@
 			)
 		)
 		(property "Value" "1uf"
-			(at 130.81 174.3709 0)
+			(at 132.08 174.3709 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3222,7 +3222,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 127.9652 177.8 0)
+			(at 129.2352 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3233,7 +3233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 173.99 0)
+			(at 128.27 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3244,7 +3244,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 127 173.99 0)
+			(at 128.27 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
