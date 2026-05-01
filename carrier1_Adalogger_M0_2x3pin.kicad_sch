@@ -4087,7 +4087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb336a5f-9ab2-400b-9d2a-91edead0e201")
-		(property "Reference" "R1"
+		(property "Reference" "R5"
 			(at 76.2 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4151,7 +4151,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "R1")
+					(reference "R5")
 					(unit 1)
 				)
 			)
