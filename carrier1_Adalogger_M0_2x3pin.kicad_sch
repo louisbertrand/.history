@@ -4426,7 +4426,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4751A"
+		(property "Value" "1N4752A"
 			(at 113.03 172.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
