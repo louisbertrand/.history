@@ -2940,7 +2940,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25424a95-4544-434e-bfbe-1ba7b1f4bae0")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 117.856 169.926 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3002,7 +3002,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
