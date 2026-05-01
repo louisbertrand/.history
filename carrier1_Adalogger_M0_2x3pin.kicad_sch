@@ -2745,7 +2745,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 77.47) (xy 63.5 77.47)
+			(xy 71.12 59.69) (xy 73.66 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3055,7 +3055,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 74.93) (xy 63.5 74.93)
+			(xy 71.12 57.15) (xy 73.66 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3085,7 +3085,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 80.01) (xy 60.96 80.01)
+			(xy 73.66 62.23) (xy 71.12 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3193,7 +3193,7 @@
 	)
 	(global_label "+BIAS"
 		(shape input)
-		(at 63.5 74.93 0)
+		(at 73.66 57.15 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3203,7 +3203,7 @@
 		)
 		(uuid "30add3a0-1f28-41be-81a3-a4d7e3c57dfa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.2305 74.93 0)
+			(at 82.3905 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3289,7 +3289,7 @@
 	)
 	(global_label "TEMP"
 		(shape input)
-		(at 63.5 77.47 0)
+		(at 73.66 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3299,7 +3299,7 @@
 		)
 		(uuid "87b01b3b-71c1-4d6d-99f6-afbe45065870")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.3232 77.47 0)
+			(at 81.4832 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3417,7 +3417,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 63.5 80.01 270)
+		(at 73.66 62.23 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3428,7 +3428,7 @@
 		(fields_autoplaced yes)
 		(uuid "1931e01e-48a0-4abe-80b3-f7db69d5d982")
 		(property "Reference" "#PWR07"
-			(at 59.69 80.01 0)
+			(at 69.85 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3439,7 +3439,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 67.31 80.0099 90)
+			(at 77.47 62.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3450,7 +3450,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 80.01 0)
+			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3461,7 +3461,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 80.01 0)
+			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3472,7 +3472,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 63.5 80.01 0)
+			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3575,7 +3575,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at 62.23 57.15 0)
+		(at 62.23 59.69 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3587,17 +3587,6 @@
 		(fields_autoplaced yes)
 		(uuid "263220b9-418a-4fd6-bb07-6b82596029db")
 		(property "Reference" "J2"
-			(at 60.96 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x03_Socket"
 			(at 60.96 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3608,8 +3597,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "Conn_01x03_Socket"
+			(at 60.96 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 62.23 57.15 0)
+			(at 62.23 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3620,7 +3620,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 57.15 0)
+			(at 62.23 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3631,7 +3631,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 62.23 57.15 0)
+			(at 62.23 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
