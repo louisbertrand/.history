@@ -2239,6 +2239,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 191.77) (xy 113.03 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07f0bf3d-1771-42ee-b265-27b27e30f4d7")
+	)
+	(wire
+		(pts
 			(xy 113.03 179.07) (xy 113.03 172.72)
 		)
 		(stroke
@@ -2567,6 +2577,16 @@
 		)
 		(uuid "f3f223fc-a489-4948-8a28-6005aa2a605b")
 	)
+	(wire
+		(pts
+			(xy 113.03 191.77) (xy 113.03 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbb5460a-8068-45cb-b800-d842473115ec")
+	)
 	(global_label "~{BIASSHDN}"
 		(shape input)
 		(at 142.24 72.39 180)
@@ -2641,17 +2661,17 @@
 	)
 	(global_label "BIASSET"
 		(shape input)
-		(at 109.22 191.77 0)
+		(at 109.22 191.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "ec6e25ae-f8de-4e82-b00d-c8cc35c2db17")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.7042 191.77 0)
+			(at 98.7358 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2659,7 +2679,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
