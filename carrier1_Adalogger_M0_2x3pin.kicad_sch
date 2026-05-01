@@ -3215,6 +3215,30 @@
 			)
 		)
 	)
+	(global_label "+BIAS"
+		(shape input)
+		(at 143.51 167.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c0e9517-724b-4551-8c15-1bb6b2a9ad3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.2405 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "BIASSET"
 		(shape input)
 		(at 182.88 74.93 0)
