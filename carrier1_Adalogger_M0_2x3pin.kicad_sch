@@ -1541,51 +1541,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 93.98 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8757c5c3-d37d-4197-bca8-d4d6e25bac96")
-	)
 	(wire
 		(pts
-			(xy 93.98 182.88) (xy 93.98 184.15)
+			(xy 93.98 182.88) (xy 93.98 186.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "14a1f250-69a3-4913-9ec9-58ab326b1d5c")
-	)
-	(wire
-		(pts
-			(xy 80.01 184.15) (xy 93.98 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "179eab85-22e4-45fd-ae9b-1e375a267fe6")
-	)
-	(wire
-		(pts
-			(xy 93.98 186.69) (xy 93.98 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a52aa33a-400c-4e85-9ce7-7e11626ce5a2")
-	)
-	(wire
-		(pts
-			(xy 80.01 177.8) (xy 80.01 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5c78d6e-5a9f-4b9d-b154-930fb595e5b6")
 	)
 	(wire
 		(pts
