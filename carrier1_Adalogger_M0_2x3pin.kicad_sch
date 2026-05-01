@@ -1978,6 +1978,30 @@
 		)
 		(uuid "e592545c-2fe1-4292-b43b-e752f65081c0")
 	)
+	(global_label "~{BIASSHDN}"
+		(shape input)
+		(at 142.24 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1281154a-d868-49f7-a174-722fc1224779")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.9414 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
 		(at 46.99 57.15 0)
