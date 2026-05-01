@@ -1541,6 +1541,12 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 93.98 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15c37015-6554-4ceb-8839-b0fffe7a3e49")
+	)
 	(wire
 		(pts
 			(xy 93.98 182.88) (xy 93.98 185.42)
