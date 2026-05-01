@@ -2190,6 +2190,12 @@
 		(uuid "1014b289-5b0a-4696-b449-bf460f2a0f98")
 	)
 	(junction
+		(at 104.14 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80613023-4701-4877-97a3-048d69398722")
+	)
+	(junction
 		(at 123.19 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2411,7 +2417,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 172.72) (xy 114.3 172.72)
+			(xy 101.6 172.72) (xy 104.14 172.72)
 		)
 		(stroke
 			(width 0)
@@ -2438,6 +2444,16 @@
 			(type default)
 		)
 		(uuid "ad2c7775-f5c9-48b2-aa26-b5872e18a76d")
+	)
+	(wire
+		(pts
+			(xy 104.14 172.72) (xy 114.3 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9f1251-943f-4f6a-84d9-a4f72cd962b8")
 	)
 	(wire
 		(pts
@@ -3502,6 +3518,88 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d62808b1-a4ae-4458-b3b3-cb5ed2f09c7e")
+		(property "Reference" "R3"
+			(at 106.68 175.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 106.68 177.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
+			(at 102.362 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 104.14 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5f0e04c4-3ed5-42fe-b107-18ec1d5da2da")
+		)
+		(pin "1"
+			(uuid "6018be83-51cd-43cd-8620-18316bbbcfac")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "R3")
 					(unit 1)
 				)
 			)
