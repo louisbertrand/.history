@@ -2519,6 +2519,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 74.93) (xy 182.88 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c26b2813-0b90-4dc9-9fa1-192592615f47")
+	)
+	(wire
+		(pts
 			(xy 104.14 180.34) (xy 104.14 185.42)
 		)
 		(stroke
@@ -2583,7 +2593,7 @@
 	)
 	(global_label "BIASSET"
 		(shape input)
-		(at 194.31 74.93 0)
+		(at 182.88 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2593,7 +2603,7 @@
 		)
 		(uuid "6905581d-894f-4102-9f13-8a3d7c5539f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.7942 74.93 0)
+			(at 193.3642 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
