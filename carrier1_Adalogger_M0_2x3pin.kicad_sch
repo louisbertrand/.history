@@ -2543,7 +2543,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 115.57 180.34 90)
+		(at 116.84 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2553,7 +2553,7 @@
 		(dnp no)
 		(uuid "25424a95-4544-434e-bfbe-1ba7b1f4bae0")
 		(property "Reference" "R2"
-			(at 115.316 177.546 90)
+			(at 116.586 169.926 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2563,7 +2563,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 115.57 182.88 90)
+			(at 116.84 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2573,7 +2573,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 115.57 182.118 90)
+			(at 116.84 174.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2584,7 +2584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 180.34 0)
+			(at 116.84 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2595,7 +2595,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 115.57 180.34 0)
+			(at 116.84 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
