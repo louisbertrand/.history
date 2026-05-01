@@ -2331,7 +2331,7 @@
 	)
 	(text "Vz=30V"
 		(exclude_from_sim yes)
-		(at 146.05 179.07 0)
+		(at 146.05 179.324 0)
 		(effects
 			(font
 				(size 1.27 1.27)
