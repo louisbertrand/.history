@@ -1832,6 +1832,12 @@
 		(color 0 0 0 0)
 		(uuid "127f79b9-1e7a-4739-8c13-31c702c99391")
 	)
+	(junction
+		(at 80.01 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa0f40bf-6a61-4597-9fcb-dc7f61632526")
+	)
 	(wire
 		(pts
 			(xy 93.98 182.88) (xy 93.98 184.15)
@@ -1844,7 +1850,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 158.75) (xy 80.01 167.64)
+			(xy 80.01 158.75) (xy 80.01 160.02)
 		)
 		(stroke
 			(width 0)
@@ -1884,6 +1890,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 170.18) (xy 81.28 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6d510d-f41e-476a-9396-f4b9d9499a2a")
+	)
+	(wire
+		(pts
 			(xy 80.01 157.48) (xy 80.01 158.75)
 		)
 		(stroke
@@ -1891,6 +1907,16 @@
 			(type default)
 		)
 		(uuid "7838c6e6-8f55-43b1-b5ba-e810a59e390c")
+	)
+	(wire
+		(pts
+			(xy 74.93 160.02) (xy 80.01 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82c42880-22e7-4286-9751-0b9d3267ccda")
 	)
 	(wire
 		(pts
@@ -1921,6 +1947,36 @@
 			(type default)
 		)
 		(uuid "a66937f5-d6bf-42dc-9e3a-65dd69b9f30f")
+	)
+	(wire
+		(pts
+			(xy 74.93 161.29) (xy 74.93 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad2c7775-f5c9-48b2-aa26-b5872e18a76d")
+	)
+	(wire
+		(pts
+			(xy 80.01 160.02) (xy 80.01 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e475ba5d-49e0-416a-ba12-da13f28563a3")
+	)
+	(wire
+		(pts
+			(xy 74.93 168.91) (xy 74.93 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e592545c-2fe1-4292-b43b-e752f65081c0")
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
