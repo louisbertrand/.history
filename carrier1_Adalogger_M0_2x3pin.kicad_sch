@@ -3131,7 +3131,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "1uf"
 			(at 124.46 174.3709 0)
 			(show_name no)
 			(do_not_autoplace no)
