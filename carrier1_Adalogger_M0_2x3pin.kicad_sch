@@ -3006,6 +3006,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 172.72) (xy 125.73 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41b8fdd8-b3f7-4289-b139-8baf14f7d813")
+	)
+	(wire
+		(pts
 			(xy 67.31 44.45) (xy 73.66 44.45)
 		)
 		(stroke
@@ -3408,7 +3418,7 @@
 	)
 	(global_label "+BIAS"
 		(shape input)
-		(at 157.48 167.64 0)
+		(at 134.62 163.83 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3418,7 +3428,7 @@
 		)
 		(uuid "5c0e9517-724b-4551-8c15-1bb6b2a9ad3f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.2105 167.64 0)
+			(at 143.3505 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3625,6 +3635,84 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.73 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "13242b08-debc-49cf-8f29-0aab4d29f079")
+		(property "Reference" "#PWR09"
+			(at 125.73 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ad648e9-be1f-4f66-9f38-e9f80b9a8f2e")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
