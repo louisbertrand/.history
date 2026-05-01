@@ -2819,6 +2819,16 @@
 		)
 		(uuid "fbb5460a-8068-45cb-b800-d842473115ec")
 	)
+	(wire
+		(pts
+			(xy 167.64 43.18) (xy 167.64 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd9c03d9-a365-4d6a-b74c-49744661c68f")
+	)
 	(global_label "~{BIASSHDN}"
 		(shape input)
 		(at 142.24 72.39 180)
