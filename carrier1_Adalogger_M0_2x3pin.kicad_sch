@@ -2639,6 +2639,30 @@
 			)
 		)
 	)
+	(global_label "BIASSET"
+		(shape input)
+		(at 109.22 191.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ec6e25ae-f8de-4e82-b00d-c8cc35c2db17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.7042 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 113.03 167.64 180)
