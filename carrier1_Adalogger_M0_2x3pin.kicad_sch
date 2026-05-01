@@ -2583,7 +2583,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Vz=30V"
+	(text "Vz=33V"
 		(exclude_from_sim yes)
 		(at 116.84 175.514 0)
 		(effects
