@@ -2962,7 +2962,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 113.03) (xy 165.1 115.57)
+			(xy 185.42 111.76) (xy 185.42 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2982,7 +2982,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 72.39) (xy 152.4 72.39)
+			(xy 162.56 71.12) (xy 172.72 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3282,7 +3282,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 74.93) (xy 182.88 74.93)
+			(xy 198.12 73.66) (xy 203.2 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3362,7 +3362,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 43.18) (xy 167.64 49.53)
+			(xy 187.96 41.91) (xy 187.96 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3372,7 +3372,7 @@
 	)
 	(global_label "~{BIASSHDN}"
 		(shape input)
-		(at 142.24 72.39 180)
+		(at 162.56 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3382,7 +3382,7 @@
 		)
 		(uuid "1281154a-d868-49f7-a174-722fc1224779")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.9414 72.39 0)
+			(at 150.2614 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3468,7 +3468,7 @@
 	)
 	(global_label "BIASSET"
 		(shape input)
-		(at 182.88 74.93 0)
+		(at 203.2 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3478,7 +3478,7 @@
 		)
 		(uuid "6905581d-894f-4102-9f13-8a3d7c5539f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.3642 74.93 0)
+			(at 213.6842 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4145,7 +4145,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 165.1 115.57 0)
+		(at 185.42 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4156,7 +4156,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e7a7aab-ff1c-4833-8687-e5e58a056049")
 		(property "Reference" "#PWR06"
-			(at 165.1 121.92 0)
+			(at 185.42 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4167,7 +4167,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.1 120.65 0)
+			(at 185.42 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4177,7 +4177,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 115.57 0)
+			(at 185.42 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 115.57 0)
+			(at 185.42 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4199,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 165.1 115.57 0)
+			(at 185.42 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4385,7 +4385,7 @@
 	)
 	(symbol
 		(lib_id "MCU_Module:Adafruit_Feather_M0_Adalogger")
-		(at 165.1 80.01 0)
+		(at 185.42 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4396,7 +4396,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b54f0ac-7448-40eb-9a31-d8d6334a6ae2")
 		(property "Reference" "A1"
-			(at 167.2433 113.03 0)
+			(at 187.5633 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4407,7 +4407,7 @@
 			)
 		)
 		(property "Value" "Adafruit_Feather_M0_Adalogger"
-			(at 167.2433 115.57 0)
+			(at 187.5633 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4418,7 +4418,7 @@
 			)
 		)
 		(property "Footprint" "Module:Adafruit_Feather"
-			(at 167.64 114.3 0)
+			(at 187.96 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4430,7 +4430,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-feather-m0-adalogger.pdf"
-			(at 165.1 110.49 0)
+			(at 185.42 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4441,7 +4441,7 @@
 			)
 		)
 		(property "Description" "Microcontroller module with SAMD21 Cortex-M0 MCU and SD card reader"
-			(at 165.1 80.01 0)
+			(at 185.42 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4632,7 +4632,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 167.64 43.18 0)
+		(at 187.96 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4643,7 +4643,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d0b15f8-5501-4030-a8dc-80f5b278c207")
 		(property "Reference" "#PWR02"
-			(at 167.64 46.99 0)
+			(at 187.96 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4654,7 +4654,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 167.64 38.1 0)
+			(at 187.96 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4664,7 +4664,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 43.18 0)
+			(at 187.96 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4675,7 +4675,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 43.18 0)
+			(at 187.96 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4686,7 +4686,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 167.64 43.18 0)
+			(at 187.96 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
