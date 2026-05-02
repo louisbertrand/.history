@@ -3069,7 +3069,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 173.99) (xy 91.44 173.99)
+			(xy 54.61 173.99) (xy 91.44 173.99)
 		)
 		(stroke
 			(width 0)
@@ -3771,7 +3771,7 @@
 	)
 	(global_label "BIASSET"
 		(shape input)
-		(at 55.88 173.99 180)
+		(at 54.61 173.99 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3781,7 +3781,7 @@
 		)
 		(uuid "ec6e25ae-f8de-4e82-b00d-c8cc35c2db17")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.3958 173.99 0)
+			(at 44.1258 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5576,7 +5576,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d58b2b59-fc20-4944-853b-48ce1b762d90")
 		(property "Reference" "#PWR01"
 			(at 77.47 172.72 0)
@@ -5590,7 +5589,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 77.47 171.45 0)
+			(at 78.232 170.942 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
