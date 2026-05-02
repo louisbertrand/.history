@@ -4152,6 +4152,12 @@
 		(pin "2"
 			(uuid "374aaf46-3bf9-4ff6-b077-ba6017bf321e")
 		)
+		(pin "4"
+			(uuid "c5715466-1145-4c29-9921-1490ad1624e9")
+		)
+		(pin "8"
+			(uuid "e34272dc-be66-43ef-bd27-298cc7ccc798")
+		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
@@ -5372,6 +5378,12 @@
 		)
 		(pin "2"
 			(uuid "c5388d4d-93ce-41d8-9dfa-4d45310d4712")
+		)
+		(pin "8"
+			(uuid "23e8b1ae-adc0-42e4-b5dd-e23eb6163805")
+		)
+		(pin "4"
+			(uuid "45c97f50-9050-4275-8eb0-60649bdf1b95")
 		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
