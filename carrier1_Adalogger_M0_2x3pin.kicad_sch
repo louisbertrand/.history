@@ -5453,7 +5453,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 132.08 38.1 90)
+		(at 132.08 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5463,7 +5463,7 @@
 		(dnp no)
 		(uuid "381172c0-fda2-4161-89aa-ee319d2cb88e")
 		(property "Reference" "R8"
-			(at 132.334 35.814 90)
+			(at 132.334 40.894 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5473,7 +5473,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 132.08 40.386 90)
+			(at 132.08 45.466 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5483,7 +5483,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 132.08 39.878 90)
+			(at 132.08 44.958 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5494,7 +5494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 38.1 0)
+			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5505,7 +5505,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 132.08 38.1 0)
+			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
