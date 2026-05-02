@@ -3598,6 +3598,16 @@
 		)
 		(uuid "2704d0ce-ae5d-4df8-8428-cedcb23e517c")
 	)
+	(text "TO BE DETERMINED"
+		(exclude_from_sim no)
+		(at 130.302 53.34 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "4dc975f6-6578-497b-a4b6-271235063860")
+	)
 	(text "BIAS VOLTAGE"
 		(exclude_from_sim no)
 		(at 44.704 128.016 0)
