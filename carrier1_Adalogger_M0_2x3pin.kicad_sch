@@ -6161,10 +6161,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ba586079-fe71-4b87-8be9-db05d99329af")
 		(property "Reference" "R6"
-			(at 115.57 26.67 90)
+			(at 115.824 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6174,7 +6173,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 115.57 29.21 90)
+			(at 115.57 35.306 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
