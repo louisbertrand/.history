@@ -5066,7 +5066,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim")
-		(at 142.24 132.08 0)
+		(at 100.33 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5077,7 +5077,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4bf6a3a-0892-44fd-91dc-4f43de077214")
 		(property "Reference" "RV2"
-			(at 139.7 130.8099 0)
+			(at 97.79 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5088,7 +5088,7 @@
 			)
 		)
 		(property "Value" "R_Potentiometer_Trim"
-			(at 139.7 133.3499 0)
+			(at 97.79 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5099,7 +5099,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 132.08 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,7 +5110,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 132.08 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5121,7 @@
 			)
 		)
 		(property "Description" "Trim-potentiometer"
-			(at 142.24 132.08 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5132,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 142.24 132.08 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5143,7 +5143,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 142.24 132.08 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5154,7 +5154,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 142.24 132.08 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
