@@ -4310,10 +4310,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "06c6e513-1d2b-4789-b2eb-081e0c744daf")
 		(property "Reference" "U2"
-			(at 109.22 30.48 0)
+			(at 112.014 37.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5461,10 +5460,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8416fbd8-3de0-4915-aa45-90afd92ca4ac")
 		(property "Reference" "U2"
-			(at 134.62 30.48 0)
+			(at 136.398 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
