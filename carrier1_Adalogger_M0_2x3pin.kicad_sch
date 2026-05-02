@@ -6103,7 +6103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7dfad57f-f499-46a4-b133-a39026b5f719")
-		(property "Reference" "J3"
+		(property "Reference" "TP1"
 			(at 127.635 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6162,7 +6162,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "J3")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
