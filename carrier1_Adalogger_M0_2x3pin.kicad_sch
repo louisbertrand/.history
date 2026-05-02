@@ -5287,7 +5287,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:LM2904")
 		(at 87.63 73.66 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5296,7 +5296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8416fbd8-3de0-4915-aa45-90afd92ca4ac")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 87.63 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5376,8 +5376,8 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "U3")
-					(unit 1)
+					(reference "U2")
+					(unit 2)
 				)
 			)
 		)
