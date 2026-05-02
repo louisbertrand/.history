@@ -5087,7 +5087,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R_Potentiometer_Trim"
+		(property "Value" "50k"
 			(at 102.87 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
