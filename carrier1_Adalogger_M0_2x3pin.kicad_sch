@@ -5210,10 +5210,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5947bf52-81f6-4821-9fc4-5a517e23e64c")
 		(property "Reference" "C3"
-			(at 115.57 17.78 90)
+			(at 115.57 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5223,7 +5222,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 115.57 20.32 90)
+			(at 112.268 27.432 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
