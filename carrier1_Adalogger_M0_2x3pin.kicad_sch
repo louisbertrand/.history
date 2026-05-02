@@ -3676,6 +3676,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 33.02) (xy 120.65 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ca8af8e-b3c9-47d9-a6c7-eb18c53c5c75")
+	)
+	(wire
+		(pts
 			(xy 63.5 138.43) (xy 63.5 139.7)
 		)
 		(stroke
@@ -4016,6 +4026,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 33.02) (xy 120.65 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8cc92e2-4cf7-4c26-925d-f9cadffd2770")
+	)
+	(wire
+		(pts
 			(xy 63.5 139.7) (xy 63.5 147.32)
 		)
 		(stroke
@@ -4073,6 +4093,16 @@
 			(type default)
 		)
 		(uuid "f9882096-4076-497a-933b-0efc4130a1d5")
+	)
+	(wire
+		(pts
+			(xy 116.84 40.64) (xy 120.65 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faa02040-22c6-4fb7-bfa0-81306be08b03")
 	)
 	(wire
 		(pts
@@ -6093,7 +6123,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 115.57 34.29 90)
+		(at 115.57 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6104,7 +6134,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba586079-fe71-4b87-8be9-db05d99329af")
 		(property "Reference" "R6"
-			(at 115.57 27.94 90)
+			(at 115.57 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6114,7 +6144,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 115.57 30.48 90)
+			(at 115.57 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6124,7 +6154,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 115.57 36.068 90)
+			(at 115.57 34.798 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6135,7 +6165,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 34.29 0)
+			(at 115.57 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6146,7 +6176,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 115.57 34.29 0)
+			(at 115.57 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
