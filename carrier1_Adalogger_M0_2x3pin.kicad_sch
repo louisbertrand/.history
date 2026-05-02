@@ -5787,7 +5787,7 @@
 				)
 			)
 		)
-		(property "Value" "3pf"
+		(property "Value" "10pf"
 			(at 112.268 27.432 90)
 			(show_name no)
 			(do_not_autoplace no)
