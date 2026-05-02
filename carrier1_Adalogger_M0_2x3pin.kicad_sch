@@ -5541,7 +5541,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e096f34d-7a86-4eae-bc77-1122e6444fc8")
-		(property "Reference" "RV4"
+		(property "Reference" "RV2"
 			(at 88.9 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5641,7 +5641,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "RV4")
+					(reference "RV2")
 					(unit 1)
 				)
 			)
