@@ -6113,7 +6113,7 @@
 				)
 			)
 		)
-		(property "Value" "50"
+		(property "Value" "500"
 			(at 115.57 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
