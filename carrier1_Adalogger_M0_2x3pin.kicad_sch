@@ -2971,9 +2971,9 @@
 		)
 		(uuid "76fbef20-550c-45fa-bf7d-df6ac533d36b")
 	)
-	(text "Vz=33V"
+	(text "TRIMPOTS ON SOCKETS TO MEASURE ACTUAL VALUES."
 		(exclude_from_sim yes)
-		(at 118.11 178.816 0)
+		(at 131.318 172.466 0)
 		(effects
 			(font
 				(size 1.27 1.27)
