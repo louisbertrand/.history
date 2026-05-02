@@ -5067,6 +5067,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim")
 		(at 100.33 156.21 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5074,10 +5075,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b4bf6a3a-0892-44fd-91dc-4f43de077214")
 		(property "Reference" "RV2"
-			(at 97.79 154.9399 0)
+			(at 102.87 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5088,7 +5088,7 @@
 			)
 		)
 		(property "Value" "R_Potentiometer_Trim"
-			(at 97.79 157.4799 0)
+			(at 102.87 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
