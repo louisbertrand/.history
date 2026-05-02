@@ -3519,6 +3519,12 @@
 		(uuid "8c265efb-2694-4767-831d-46496689676d")
 	)
 	(junction
+		(at 120.65 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cedc3f72-2d19-4977-88d5-ea6803fc49a9")
+	)
+	(junction
 		(at 63.5 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3753,6 +3759,16 @@
 			(type default)
 		)
 		(uuid "474cea69-8a1e-4f07-b8c9-3763c1d9259f")
+	)
+	(wire
+		(pts
+			(xy 120.65 25.4) (xy 120.65 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5123427e-df7d-4994-a770-910712ca8e45")
 	)
 	(wire
 		(pts
@@ -4016,6 +4032,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 25.4) (xy 120.65 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf644a83-ddda-47ab-b5a4-c008204accac")
+	)
+	(wire
+		(pts
 			(xy 48.26 29.21) (xy 54.61 29.21)
 		)
 		(stroke
@@ -4036,7 +4062,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 25.4) (xy 109.22 35.56)
+			(xy 109.22 21.59) (xy 109.22 35.56)
 		)
 		(stroke
 			(width 0)
@@ -5044,7 +5070,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 109.22 25.4 0)
+		(at 109.22 21.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5055,7 +5081,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ef8698b-8fbe-4d1f-acdb-4221ee9992a8")
 		(property "Reference" "#PWR08"
-			(at 109.22 29.21 0)
+			(at 109.22 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5066,7 +5092,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 109.22 20.32 0)
+			(at 109.22 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5076,7 +5102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 25.4 0)
+			(at 109.22 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5087,7 +5113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 25.4 0)
+			(at 109.22 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5098,7 +5124,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 109.22 25.4 0)
+			(at 109.22 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
