@@ -3996,7 +3996,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 26.67) (xy 109.22 35.56)
+			(xy 109.22 25.4) (xy 109.22 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4984,7 +4984,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 109.22 26.67 0)
+		(at 109.22 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4995,7 +4995,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ef8698b-8fbe-4d1f-acdb-4221ee9992a8")
 		(property "Reference" "#PWR08"
-			(at 109.22 30.48 0)
+			(at 109.22 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5006,7 +5006,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 109.22 21.59 0)
+			(at 109.22 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5016,7 +5016,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 26.67 0)
+			(at 109.22 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +5027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 26.67 0)
+			(at 109.22 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5038,7 +5038,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 109.22 26.67 0)
+			(at 109.22 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
