@@ -5090,7 +5090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4bf6a3a-0892-44fd-91dc-4f43de077214")
-		(property "Reference" "RV2"
+		(property "Reference" "RV1"
 			(at 104.14 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5190,7 +5190,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "RV2")
+					(reference "RV1")
 					(unit 1)
 				)
 			)
