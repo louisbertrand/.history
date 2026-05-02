@@ -3514,7 +3514,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 44.45) (xy 54.61 44.45)
+			(xy 48.26 44.45) (xy 63.5 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4312,7 +4312,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 54.61 44.45 270)
+		(at 63.5 44.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4323,7 +4323,7 @@
 		(fields_autoplaced yes)
 		(uuid "1931e01e-48a0-4abe-80b3-f7db69d5d982")
 		(property "Reference" "#PWR07"
-			(at 50.8 44.45 0)
+			(at 59.69 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4334,7 +4334,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 58.42 44.4499 90)
+			(at 67.31 44.4499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4345,7 +4345,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 44.45 0)
+			(at 63.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4356,7 +4356,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 44.45 0)
+			(at 63.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4367,7 +4367,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 54.61 44.45 0)
+			(at 63.5 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
