@@ -3010,6 +3010,12 @@
 		(uuid "6dbfc3c8-c203-4fd5-9c24-941754c9fef9")
 	)
 	(junction
+		(at 101.6 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be321729-7cf7-423d-aed2-f6441fe579bf")
+	)
+	(junction
 		(at 63.5 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3077,7 +3083,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 147.32) (xy 111.76 147.32)
+			(xy 100.33 147.32) (xy 101.6 147.32)
 		)
 		(stroke
 			(width 0)
@@ -3254,6 +3260,16 @@
 			(type default)
 		)
 		(uuid "5c6d510d-f41e-476a-9396-f4b9d9499a2a")
+	)
+	(wire
+		(pts
+			(xy 101.6 147.32) (xy 111.76 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee32b20-698b-429b-bf7f-1ed90d5ebb79")
 	)
 	(wire
 		(pts
@@ -3434,6 +3450,16 @@
 			(type default)
 		)
 		(uuid "b8c2d626-354e-4923-b7f9-1723259dac09")
+	)
+	(wire
+		(pts
+			(xy 101.6 147.32) (xy 101.6 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "badce3f8-3469-42a9-85fa-b16708e2b2da")
 	)
 	(wire
 		(pts
@@ -5066,7 +5092,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim")
-		(at 100.33 156.21 0)
+		(at 101.6 156.21 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5077,7 +5103,7 @@
 		(dnp no)
 		(uuid "b4bf6a3a-0892-44fd-91dc-4f43de077214")
 		(property "Reference" "RV2"
-			(at 102.87 154.9399 0)
+			(at 104.14 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5088,7 +5114,7 @@
 			)
 		)
 		(property "Value" "50k"
-			(at 102.87 157.4799 0)
+			(at 104.14 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5099,7 +5125,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 156.21 0)
+			(at 101.6 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,7 +5136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 156.21 0)
+			(at 101.6 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5147,7 @@
 			)
 		)
 		(property "Description" "Trim-potentiometer"
-			(at 100.33 156.21 0)
+			(at 101.6 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5158,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 100.33 156.21 0)
+			(at 101.6 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5143,7 +5169,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 100.33 156.21 0)
+			(at 101.6 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5154,7 +5180,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 100.33 156.21 0)
+			(at 101.6 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
