@@ -2992,6 +2992,12 @@
 		(uuid "4be6ee00-fbfd-4ac9-923a-d18063b93c03")
 	)
 	(junction
+		(at 91.44 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19314408-1e53-4261-8ed3-df2ab676eb0b")
+	)
+	(junction
 		(at 138.43 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3004,22 +3010,10 @@
 		(uuid "6dbfc3c8-c203-4fd5-9c24-941754c9fef9")
 	)
 	(junction
-		(at 91.44 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b57dc5f-526c-4ca1-8402-b23be5cbc1ea")
-	)
-	(junction
 		(at 101.6 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c265efb-2694-4767-831d-46496689676d")
-	)
-	(junction
-		(at 91.44 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cebac500-4f14-4dda-9629-0969c4b7b4bf")
 	)
 	(junction
 		(at 63.5 138.43)
@@ -3079,7 +3073,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 152.4) (xy 91.44 163.83)
+			(xy 91.44 152.4) (xy 91.44 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3209,7 +3203,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 168.91) (xy 96.52 168.91)
+			(xy 95.25 167.64) (xy 96.52 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3229,7 +3223,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 163.83) (xy 96.52 168.91)
+			(xy 96.52 167.64) (xy 96.52 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3289,7 +3283,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 163.83) (xy 96.52 163.83)
+			(xy 91.44 162.56) (xy 96.52 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3399,7 +3393,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 165.1) (xy 91.44 163.83)
+			(xy 91.44 163.83) (xy 91.44 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3549,7 +3543,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 172.72) (xy 91.44 175.26)
+			(xy 91.44 171.45) (xy 91.44 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5646,7 +5640,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim")
-		(at 91.44 168.91 0)
+		(at 91.44 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5657,7 +5651,7 @@
 		(fields_autoplaced yes)
 		(uuid "e096f34d-7a86-4eae-bc77-1122e6444fc8")
 		(property "Reference" "RV3"
-			(at 88.9 167.6399 0)
+			(at 88.9 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5668,7 +5662,7 @@
 			)
 		)
 		(property "Value" "20k"
-			(at 88.9 170.1799 0)
+			(at 88.9 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5679,7 +5673,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 168.91 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5690,7 +5684,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 168.91 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5701,7 +5695,7 @@
 			)
 		)
 		(property "Description" "Trim-potentiometer"
-			(at 91.44 168.91 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5712,7 +5706,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 91.44 168.91 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5723,7 +5717,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 91.44 168.91 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5734,7 +5728,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 91.44 168.91 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
