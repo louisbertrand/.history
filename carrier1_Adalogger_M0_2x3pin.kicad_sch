@@ -4242,17 +4242,17 @@
 	)
 	(global_label "ANODE"
 		(shape input)
-		(at 82.55 33.02 0)
+		(at 93.98 38.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1eb577a0-3e4b-40dc-9b04-c362afea04dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.7038 33.02 0)
+			(at 84.8262 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4260,7 +4260,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
