@@ -3629,6 +3629,12 @@
 		(uuid "4be6ee00-fbfd-4ac9-923a-d18063b93c03")
 	)
 	(junction
+		(at 120.65 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12cd5e8b-3859-472b-8161-a835af8d7801")
+	)
+	(junction
 		(at 91.44 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4383,6 +4389,16 @@
 			(type default)
 		)
 		(uuid "e89bc384-55b8-436f-bc51-90f292dd45e6")
+	)
+	(wire
+		(pts
+			(xy 120.65 25.4) (xy 123.19 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9a61053-282e-4da4-9037-4128cb6dbbe7")
 	)
 	(wire
 		(pts
@@ -6077,7 +6093,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 125.73 34.29 90)
+		(at 128.27 25.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6088,29 +6104,27 @@
 		(fields_autoplaced yes)
 		(uuid "7dfad57f-f499-46a4-b133-a39026b5f719")
 		(property "Reference" "J3"
-			(at 127 32.3849 90)
+			(at 127.635 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 127 34.9249 90)
+			(at 127.635 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 125.73 34.29 0)
+			(at 128.27 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,7 +6135,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 34.29 0)
+			(at 128.27 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6132,7 +6146,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 125.73 34.29 0)
+			(at 128.27 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
