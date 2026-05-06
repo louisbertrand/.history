@@ -14110,7 +14110,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 111.76 189.23 0)
+		(at 111.76 187.96 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14121,7 +14121,7 @@
 		(fields_autoplaced yes)
 		(uuid "bf0d0352-ab11-4c11-9ef3-dd5bb86e6a66")
 		(property "Reference" "U4"
-			(at 111.76 180.34 0)
+			(at 111.76 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14131,7 +14131,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 111.76 182.88 0)
+			(at 111.76 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14142,7 +14142,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 189.23 0)
+			(at 111.76 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14153,7 +14153,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 111.76 189.23 0)
+			(at 111.76 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14164,7 +14164,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 111.76 189.23 0)
+			(at 111.76 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
