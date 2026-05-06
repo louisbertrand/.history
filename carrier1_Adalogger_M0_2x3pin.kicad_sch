@@ -10440,7 +10440,7 @@
 	(symbol
 		(lib_name "LM2904_2")
 		(lib_id "Amplifier_Operational:LM2904")
-		(at 33.02 66.04 0)
+		(at 91.44 193.04 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10450,7 +10450,7 @@
 		(dnp no)
 		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
 		(property "Reference" "U2"
-			(at 35.814 62.992 0)
+			(at 94.234 189.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10460,7 +10460,7 @@
 			)
 		)
 		(property "Value" "TPH2502-VR"
-			(at 39.878 65.786 0)
+			(at 98.298 192.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10470,7 +10470,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
-			(at 33.02 66.04 0)
+			(at 91.44 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10481,7 +10481,7 @@
 			)
 		)
 		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
-			(at 33.02 66.04 0)
+			(at 91.44 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10492,7 +10492,7 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
-			(at 33.02 66.04 0)
+			(at 91.44 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
