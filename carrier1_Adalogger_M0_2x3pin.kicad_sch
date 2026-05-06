@@ -5402,7 +5402,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 85.09) (xy 78.74 86.36)
+			(xy 77.47 77.47) (xy 77.47 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6292,7 +6292,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 86.36) (xy 83.82 86.36)
+			(xy 77.47 86.36) (xy 83.82 86.36)
 		)
 		(stroke
 			(width 0)
@@ -8386,7 +8386,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 78.74 81.28 180)
+		(at 77.47 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8396,7 +8396,7 @@
 		(dnp no)
 		(uuid "37766cc6-5a4c-4c5f-990f-dbf51897f629")
 		(property "Reference" "R7"
-			(at 76.454 81.026 90)
+			(at 75.184 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8406,7 +8406,7 @@
 			)
 		)
 		(property "Value" "50"
-			(at 81.026 81.28 90)
+			(at 79.756 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8416,7 +8416,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 80.518 81.28 90)
+			(at 79.248 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8427,7 +8427,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 81.28 0)
+			(at 77.47 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8438,7 +8438,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 78.74 81.28 0)
+			(at 77.47 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
