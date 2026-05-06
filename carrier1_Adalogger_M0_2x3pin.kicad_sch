@@ -4672,6 +4672,7 @@
 			(font
 				(size 2.54 2.54)
 			)
+			(justify left)
 		)
 		(uuid "67b19198-0add-4e24-b2c1-9b0c320aa4f4")
 	)
