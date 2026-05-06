@@ -4724,7 +4724,7 @@
 		(uuid "1e05639c-94bf-4702-98ec-20944bb90973")
 	)
 	(junction
-		(at 88.9 29.21)
+		(at 88.9 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2faa3009-832c-4d0f-8277-c5f83d3d701d")
@@ -4742,7 +4742,7 @@
 		(uuid "3f820f59-8d4d-4262-ae42-b939adb66475")
 	)
 	(junction
-		(at 92.71 29.21)
+		(at 92.71 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "460d4d00-f277-445e-86d0-985d36b8946a")
@@ -4754,7 +4754,7 @@
 		(uuid "4d6bac11-d6e5-4afe-9860-53ceeca84220")
 	)
 	(junction
-		(at 111.76 21.59)
+		(at 111.76 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ff8a9fb-c7f7-4558-87c8-cdeb37c3b929")
@@ -4784,7 +4784,7 @@
 		(uuid "980a1aa4-491b-44fc-a2f7-b828ab091a6c")
 	)
 	(junction
-		(at 92.71 21.59)
+		(at 92.71 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bd18c31-1b98-47ca-97b2-786a4491c4c5")
@@ -4850,7 +4850,7 @@
 		(uuid "fa0f40bf-6a61-4597-9fcb-dc7f61632526")
 	)
 	(junction
-		(at 111.76 29.21)
+		(at 111.76 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe39ecd8-8987-4b6a-aad0-ee39207c58df")
@@ -4983,7 +4983,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 21.59) (xy 111.76 21.59)
+			(xy 106.68 24.13) (xy 111.76 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5043,7 +5043,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 15.24) (xy 111.76 15.24)
+			(xy 106.68 17.78) (xy 111.76 17.78)
 		)
 		(stroke
 			(width 0)
@@ -5083,7 +5083,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 29.21) (xy 138.43 29.21)
+			(xy 135.89 31.75) (xy 138.43 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5183,7 +5183,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 29.21) (xy 111.76 21.59)
+			(xy 111.76 31.75) (xy 111.76 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5243,7 +5243,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 29.21) (xy 88.9 30.48)
+			(xy 88.9 31.75) (xy 88.9 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5293,7 +5293,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 29.21) (xy 88.9 29.21)
+			(xy 82.55 31.75) (xy 88.9 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5393,7 +5393,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 29.21) (xy 111.76 29.21)
+			(xy 109.22 31.75) (xy 111.76 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5473,7 +5473,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 15.24) (xy 92.71 21.59)
+			(xy 92.71 17.78) (xy 92.71 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5503,7 +5503,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 21.59) (xy 92.71 29.21)
+			(xy 92.71 24.13) (xy 92.71 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5553,7 +5553,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 29.21) (xy 93.98 29.21)
+			(xy 92.71 31.75) (xy 93.98 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5653,7 +5653,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 29.21) (xy 120.65 29.21)
+			(xy 111.76 31.75) (xy 120.65 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5663,7 +5663,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 29.21) (xy 92.71 29.21)
+			(xy 88.9 31.75) (xy 92.71 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5693,7 +5693,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 15.24) (xy 92.71 15.24)
+			(xy 99.06 17.78) (xy 92.71 17.78)
 		)
 		(stroke
 			(width 0)
@@ -5793,7 +5793,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 15.24) (xy 111.76 21.59)
+			(xy 111.76 17.78) (xy 111.76 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5803,7 +5803,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 38.1) (xy 88.9 39.37)
+			(xy 88.9 40.64) (xy 88.9 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5933,7 +5933,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 21.59) (xy 92.71 21.59)
+			(xy 99.06 24.13) (xy 92.71 24.13)
 		)
 		(stroke
 			(width 0)
@@ -6345,7 +6345,7 @@
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
-		(at 138.43 29.21 0)
+		(at 138.43 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6355,7 +6355,7 @@
 		)
 		(uuid "ac269d2d-6eee-4bdf-a21f-48dcbf34049e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.9661 29.21 0)
+			(at 152.9661 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6393,7 +6393,7 @@
 	)
 	(global_label "FAST"
 		(shape input)
-		(at 82.55 29.21 180)
+		(at 82.55 31.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6403,7 +6403,7 @@
 		)
 		(uuid "ce281ede-c5ff-418c-8b0a-cf9e0c0a2b4f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 75.2105 29.21 0)
+			(at 75.2105 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6544,7 +6544,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 102.87 21.59 90)
+		(at 102.87 24.13 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6554,7 +6554,7 @@
 		(dnp no)
 		(uuid "04ca8800-6b62-4247-bee7-1e5d6a8c4949")
 		(property "Reference" "R11"
-			(at 102.616 19.304 90)
+			(at 102.616 21.844 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6564,7 +6564,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 102.87 23.876 90)
+			(at 102.87 26.416 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6574,7 +6574,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 102.87 23.368 90)
+			(at 102.87 25.908 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6585,7 +6585,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 21.59 0)
+			(at 102.87 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6596,7 +6596,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 102.87 21.59 0)
+			(at 102.87 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7285,7 +7285,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 128.27 29.21 0)
+		(at 128.27 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7296,16 +7296,6 @@
 		(fields_autoplaced yes)
 		(uuid "29baf949-939e-477f-b6af-de572de051d4")
 		(property "Reference" "U4"
-			(at 128.27 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74HC14"
 			(at 128.27 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,8 +7305,18 @@
 				)
 			)
 		)
+		(property "Value" "74HC14"
+			(at 128.27 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" ""
-			(at 128.27 29.21 0)
+			(at 128.27 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7327,7 +7327,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 128.27 29.21 0)
+			(at 128.27 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7338,7 +7338,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 128.27 29.21 0)
+			(at 128.27 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8199,7 +8199,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 102.87 15.24 90)
+		(at 102.87 17.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8209,7 +8209,7 @@
 		(dnp no)
 		(uuid "7372898f-45dc-4aa0-960e-bbd4ea10c7db")
 		(property "Reference" "C5"
-			(at 102.87 11.43 90)
+			(at 102.87 13.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8219,7 +8219,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 99.568 17.272 90)
+			(at 99.568 19.812 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8229,7 +8229,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 14.2748 0)
+			(at 106.68 16.8148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8240,7 +8240,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 15.24 0)
+			(at 102.87 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8251,7 +8251,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 102.87 15.24 0)
+			(at 102.87 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8788,7 +8788,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 39.37 0)
+		(at 88.9 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8798,7 +8798,7 @@
 		(dnp no)
 		(uuid "9742dc0e-3687-49e0-a1c7-67268399d3e9")
 		(property "Reference" "#PWR017"
-			(at 88.9 45.72 0)
+			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8809,7 +8809,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 43.688 0)
+			(at 88.9 46.228 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8820,7 +8820,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 39.37 0)
+			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8831,7 +8831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 39.37 0)
+			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8842,7 +8842,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 39.37 0)
+			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,7 +8946,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 101.6 29.21 0)
+		(at 101.6 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8956,7 +8956,7 @@
 		(dnp no)
 		(uuid "9910ae6f-614d-4360-9446-ebe2bb6d8152")
 		(property "Reference" "U3"
-			(at 103.124 26.162 0)
+			(at 103.124 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8966,7 +8966,7 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 104.902 32.766 0)
+			(at 104.902 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8976,7 +8976,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 29.21 0)
+			(at 101.6 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8987,7 +8987,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 101.6 29.21 0)
+			(at 101.6 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8998,7 +8998,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 101.6 29.21 0)
+			(at 101.6 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9992,7 +9992,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 88.9 34.29 180)
+		(at 88.9 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10003,17 +10003,6 @@
 		(fields_autoplaced yes)
 		(uuid "dc6f45eb-a1c8-40b4-8700-1e03ff51d576")
 		(property "Reference" "R12"
-			(at 91.44 33.0199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1M0"
 			(at 91.44 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10024,8 +10013,19 @@
 				(justify right)
 			)
 		)
+		(property "Value" "1M0"
+			(at 91.44 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 90.678 34.29 90)
+			(at 90.678 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10036,7 +10036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 34.29 0)
+			(at 88.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10047,7 +10047,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 88.9 34.29 0)
+			(at 88.9 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
