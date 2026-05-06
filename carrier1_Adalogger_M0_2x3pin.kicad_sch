@@ -5959,6 +5959,30 @@
 		)
 		(uuid "fd9c03d9-a365-4d6a-b74c-49744661c68f")
 	)
+	(global_label "FASTPULSE1"
+		(shape input)
+		(at 156.21 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0021151f-4578-48a1-910d-92606a259615")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.7461 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "~{BIASSHDN}"
 		(shape input)
 		(at 162.56 71.12 180)
