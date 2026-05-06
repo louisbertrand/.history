@@ -9581,6 +9581,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 90.17 201.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "245bbd9c-8884-46ef-80ec-8d96dc3b19bc")
+		(property "Reference" "#PWR014"
+			(at 90.17 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00a788d7-45bb-4c8d-9ac9-c6a4a59338d5")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "LM2904_1")
 		(lib_id "Amplifier_Operational:LM2904")
 		(at 242.57 147.32 0)
@@ -9966,7 +10045,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 102.87 189.23 0)
+		(at 100.33 187.96 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9976,7 +10055,7 @@
 		(dnp no)
 		(uuid "2f30550b-2570-4d08-b93a-2d816e1d2eb4")
 		(property "Reference" "U3"
-			(at 104.394 186.182 0)
+			(at 101.854 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9986,7 +10065,7 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 106.172 192.786 0)
+			(at 103.632 191.516 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9997,7 +10076,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 189.23 0)
+			(at 100.33 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10008,7 +10087,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 102.87 189.23 0)
+			(at 100.33 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10019,7 +10098,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 102.87 189.23 0)
+			(at 100.33 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
