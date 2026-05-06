@@ -10565,7 +10565,7 @@
 		(dnp no)
 		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
 		(property "Reference" "U2"
-			(at 94.234 189.992 0)
+			(at 92.71 190.246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10576,6 +10576,7 @@
 		)
 		(property "Value" "TPH2502-VR"
 			(at 98.298 192.786 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
