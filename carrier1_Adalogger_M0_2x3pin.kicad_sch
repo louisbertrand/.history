@@ -7677,6 +7677,30 @@
 			)
 		)
 	)
+	(global_label "REDLED"
+		(shape input)
+		(at 63.5 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf235d83-3d2b-4c7e-90be-4d4aa63dde03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.3787 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "FAST"
 		(shape input)
 		(at 82.55 38.1 180)
