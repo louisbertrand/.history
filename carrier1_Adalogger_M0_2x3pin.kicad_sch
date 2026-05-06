@@ -5310,12 +5310,6 @@
 		(uuid "021cfacd-e241-49ab-a8e3-9cbe86026c76")
 	)
 	(junction
-		(at 101.6 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "12cd5e8b-3859-472b-8161-a835af8d7801")
-	)
-	(junction
 		(at 88.9 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5496,16 +5490,16 @@
 		(uuid "9744122a-da06-4d52-9d9c-b2df4abb1135")
 	)
 	(junction
-		(at 83.82 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "980a1aa4-491b-44fc-a2f7-b828ab091a6c")
-	)
-	(junction
 		(at 92.71 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bd18c31-1b98-47ca-97b2-786a4491c4c5")
+	)
+	(junction
+		(at 101.6 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9be88612-db8b-40e2-9fa1-5df75c797e97")
 	)
 	(junction
 		(at 190.5 144.78)
@@ -6039,7 +6033,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 71.12) (xy 83.82 71.12)
+			(xy 92.71 71.12) (xy 83.82 71.12)
 		)
 		(stroke
 			(width 0)
@@ -7539,7 +7533,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 63.5) (xy 106.68 63.5)
+			(xy 101.6 63.5) (xy 102.87 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7739,7 +7733,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 71.12) (xy 102.87 71.12)
+			(xy 100.33 71.12) (xy 100.33 71.12)
 		)
 		(stroke
 			(width 0)
@@ -12449,7 +12443,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 111.76 63.5 180)
+		(at 107.95 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12459,7 +12453,7 @@
 		(dnp no)
 		(uuid "7dfad57f-f499-46a4-b133-a39026b5f719")
 		(property "Reference" "TP1"
-			(at 111.252 60.706 0)
+			(at 107.442 60.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12469,7 +12463,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 111.125 60.96 0)
+			(at 107.315 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12480,7 +12474,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 111.76 63.5 0)
+			(at 107.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12491,7 +12485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 63.5 0)
+			(at 107.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12502,7 +12496,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 111.76 63.5 0)
+			(at 107.95 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14315,7 +14309,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.06 71.12 90)
+		(at 96.52 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14325,7 +14319,7 @@
 		(dnp no)
 		(uuid "ba586079-fe71-4b87-8be9-db05d99329af")
 		(property "Reference" "R6"
-			(at 96.774 68.834 90)
+			(at 94.234 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14335,7 +14329,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 96.52 73.406 90)
+			(at 93.98 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14345,7 +14339,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 99.06 72.898 90)
+			(at 96.52 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14356,7 +14350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 71.12 0)
+			(at 96.52 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14367,7 +14361,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 99.06 71.12 0)
+			(at 96.52 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
