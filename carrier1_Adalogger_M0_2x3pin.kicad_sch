@@ -9966,8 +9966,8 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 115.57 191.77 0)
-		(unit 1)
+		(at 102.87 189.23 0)
+		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9975,8 +9975,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f30550b-2570-4d08-b93a-2d816e1d2eb4")
-		(property "Reference" "U7"
-			(at 117.094 188.722 0)
+		(property "Reference" "U3"
+			(at 104.394 186.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9986,7 +9986,8 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 118.872 195.326 0)
+			(at 106.172 192.786 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9996,7 +9997,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 191.77 0)
+			(at 102.87 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10007,7 +10008,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 115.57 191.77 0)
+			(at 102.87 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10018,7 +10019,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 115.57 191.77 0)
+			(at 102.87 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10073,8 +10074,8 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "U7")
-					(unit 1)
+					(reference "U3")
+					(unit 7)
 				)
 			)
 		)
