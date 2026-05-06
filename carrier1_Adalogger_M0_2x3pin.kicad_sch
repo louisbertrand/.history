@@ -18,8 +18,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 1.27 0)
+			(property "Reference" "U3"
+				(at 1.524 3.048 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -28,8 +28,8 @@
 					)
 				)
 			)
-			(property "Value" "74HC04"
-				(at 0 -1.27 0)
+			(property "Value" "74HCU04"
+				(at 3.302 -3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -49,7 +49,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74HC_HCT04.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -81,7 +81,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "HCMOS not inv"
+			(property "ki_keywords" "HCMOS inverter unbuffered"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8503,7 +8503,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC04"
+		(property "Value" "74HCU04"
 			(at 104.902 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8524,7 +8524,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74HC_HCT04.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
 			(at 101.6 29.21 0)
 			(hide yes)
 			(show_name no)
