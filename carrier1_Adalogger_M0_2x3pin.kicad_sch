@@ -3608,7 +3608,7 @@
 		)
 		(uuid "4dc975f6-6578-497b-a4b6-271235063860")
 	)
-	(text "READOUT SITE 1"
+	(text "READOUT SITE 2"
 		(exclude_from_sim no)
 		(at 49.276 64.516 0)
 		(effects
