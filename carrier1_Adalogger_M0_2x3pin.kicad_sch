@@ -6238,7 +6238,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 101.6 16.51 90)
+		(at 102.87 21.59 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6249,7 +6249,7 @@
 		(fields_autoplaced yes)
 		(uuid "04ca8800-6b62-4247-bee7-1e5d6a8c4949")
 		(property "Reference" "R11"
-			(at 101.6 10.16 90)
+			(at 102.87 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6259,7 +6259,7 @@
 			)
 		)
 		(property "Value" "50"
-			(at 101.6 12.7 90)
+			(at 102.87 17.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6269,7 +6269,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 101.6 18.288 90)
+			(at 102.87 23.368 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6280,7 +6280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 16.51 0)
+			(at 102.87 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +6291,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 101.6 16.51 0)
+			(at 102.87 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8494,7 +8494,7 @@
 		(dnp no)
 		(uuid "9910ae6f-614d-4360-9446-ebe2bb6d8152")
 		(property "Reference" "U3"
-			(at 102.616 25.654 0)
+			(at 103.124 26.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
