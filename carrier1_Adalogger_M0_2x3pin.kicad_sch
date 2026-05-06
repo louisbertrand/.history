@@ -7224,7 +7224,7 @@
 			)
 		)
 	)
-	(global_label "BIASSET"
+	(global_label "VOLTAMPOUT"
 		(shape input)
 		(at 142.24 78.74 0)
 		(fields_autoplaced yes)
@@ -7236,7 +7236,7 @@
 		)
 		(uuid "b0d97d3b-c131-4376-acc4-1be48ff9c51e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.7242 78.74 0)
+			(at 157.0786 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
