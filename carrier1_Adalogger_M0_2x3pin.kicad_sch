@@ -4665,6 +4665,16 @@
 		)
 		(uuid "4dc975f6-6578-497b-a4b6-271235063860")
 	)
+	(text "VOLTAGE AMPLIFIER"
+		(exclude_from_sim no)
+		(at 43.688 100.076 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "67b19198-0add-4e24-b2c1-9b0c320aa4f4")
+	)
 	(text "READOUT SITE 2"
 		(exclude_from_sim no)
 		(at 48.006 94.996 0)
