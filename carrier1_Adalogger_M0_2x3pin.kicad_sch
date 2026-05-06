@@ -4665,12 +4665,12 @@
 		)
 		(uuid "4dc975f6-6578-497b-a4b6-271235063860")
 	)
-	(text "VOLTAGE AMPLIFIER"
+	(text "(READOUT1 PCB WITHOUT SERIES RESISTOR)"
 		(exclude_from_sim no)
 		(at 25.654 100.076 0)
 		(effects
 			(font
-				(size 2.54 2.54)
+				(size 0.127 0.127)
 			)
 			(justify left)
 		)
