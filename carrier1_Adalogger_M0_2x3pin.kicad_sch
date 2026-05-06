@@ -4675,7 +4675,7 @@
 		)
 		(uuid "76fbef20-550c-45fa-bf7d-df6ac533d36b")
 	)
-	(text "(A9 Li-Poly) N.C."
+	(text "(A7 Li-Poly) N.C."
 		(exclude_from_sim no)
 		(at 171.45 63.5 0)
 		(effects
