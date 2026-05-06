@@ -11417,7 +11417,7 @@
 		(lib_name "LM2904_1")
 		(lib_id "Amplifier_Operational:LM2904")
 		(at 130.81 78.74 0)
-		(unit 3)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11512,7 +11512,7 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "U2")
-					(unit 3)
+					(unit 2)
 				)
 			)
 		)
