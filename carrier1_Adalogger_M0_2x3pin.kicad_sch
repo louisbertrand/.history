@@ -4754,6 +4754,12 @@
 		(uuid "4d6bac11-d6e5-4afe-9860-53ceeca84220")
 	)
 	(junction
+		(at 111.76 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ff8a9fb-c7f7-4558-87c8-cdeb37c3b929")
+	)
+	(junction
 		(at 138.43 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5028,6 +5034,16 @@
 			(type default)
 		)
 		(uuid "2b67a094-d5e9-4c04-9689-3a2be38fe97a")
+	)
+	(wire
+		(pts
+			(xy 106.68 15.24) (xy 111.76 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c971f67-8272-4c23-ac08-769f778000a4")
 	)
 	(wire
 		(pts
@@ -5748,6 +5764,16 @@
 			(type default)
 		)
 		(uuid "c26b2813-0b90-4dc9-9fa1-192592615f47")
+	)
+	(wire
+		(pts
+			(xy 111.76 15.24) (xy 111.76 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c359bdca-1ec5-4450-81ab-a48a7d8b30e6")
 	)
 	(wire
 		(pts
@@ -8140,6 +8166,85 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 102.87 15.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7372898f-45dc-4aa0-960e-bbd4ea10c7db")
+		(property "Reference" "C5"
+			(at 102.87 11.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10pf"
+			(at 99.568 17.272 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 14.2748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 102.87 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b697ad12-fbd5-471f-8d47-e4e5256507be")
+		)
+		(pin "2"
+			(uuid "6f462ab7-9630-4542-9ce8-9c377edffb46")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "C5")
 					(unit 1)
 				)
 			)
