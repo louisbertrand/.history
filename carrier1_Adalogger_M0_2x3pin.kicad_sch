@@ -10565,7 +10565,7 @@
 		(dnp no)
 		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
 		(property "Reference" "U2"
-			(at 92.71 190.246 0)
+			(at 91.694 193.294 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
