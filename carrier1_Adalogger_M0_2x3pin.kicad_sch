@@ -4655,7 +4655,7 @@
 		)
 		(uuid "4790a11c-a288-44dc-b941-b32d2bc630fc")
 	)
-	(text "TO BE DETERMINED"
+	(text "VOLTAGE AMPLIFIER"
 		(exclude_from_sim no)
 		(at 115.062 53.34 0)
 		(effects
