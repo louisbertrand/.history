@@ -4914,6 +4914,12 @@
 		(uuid "846b63f7-9a31-4bbb-b2ac-896135ed935c")
 	)
 	(junction
+		(at 68.58 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88447aaf-3c33-40aa-af34-555df8fcb607")
+	)
+	(junction
 		(at 95.25 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5527,6 +5533,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 72.39) (xy 68.58 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3796fbf4-4762-4c59-81b2-7c79400fb8bf")
+	)
+	(wire
+		(pts
 			(xy 190.5 153.67) (xy 190.5 154.94)
 		)
 		(stroke
@@ -5754,6 +5770,16 @@
 			(type default)
 		)
 		(uuid "52a9029c-3052-41e5-9620-b5b832e289c0")
+	)
+	(wire
+		(pts
+			(xy 64.77 72.39) (xy 68.58 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5420f82b-003c-4852-96cd-ce05ca4a6b3f")
 	)
 	(wire
 		(pts
@@ -6357,7 +6383,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 68.58) (xy 68.58 76.2)
+			(xy 68.58 68.58) (xy 68.58 72.39)
 		)
 		(stroke
 			(width 0)
@@ -7641,7 +7667,7 @@
 			)
 		)
 	)
-	(global_label "REDLED"
+	(global_label "VMID"
 		(shape input)
 		(at 64.77 72.39 180)
 		(fields_autoplaced yes)
@@ -7653,7 +7679,7 @@
 		)
 		(uuid "bf235d83-3d2b-4c7e-90be-4d4aa63dde03")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.6487 72.39 0)
+			(at 57.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
