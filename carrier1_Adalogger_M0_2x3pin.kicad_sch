@@ -4667,7 +4667,7 @@
 	)
 	(text "BIAS VOLTAGE"
 		(exclude_from_sim no)
-		(at 44.704 128.016 0)
+		(at 41.656 132.334 0)
 		(effects
 			(font
 				(size 2.54 2.54)
