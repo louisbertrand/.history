@@ -3608,6 +3608,16 @@
 		)
 		(uuid "4dc975f6-6578-497b-a4b6-271235063860")
 	)
+	(text "READOUT SITE 1"
+		(exclude_from_sim no)
+		(at 49.022 63.754 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "72b752bb-5a4c-4e2b-b2a2-7f48a65930ec")
+	)
 	(text "BIAS VOLTAGE"
 		(exclude_from_sim no)
 		(at 44.704 128.016 0)
@@ -3618,7 +3628,7 @@
 		)
 		(uuid "76fbef20-550c-45fa-bf7d-df6ac533d36b")
 	)
-	(text "TO BE DETERMINED"
+	(text "READOUT SITE 1"
 		(exclude_from_sim no)
 		(at 50.038 19.558 0)
 		(effects
