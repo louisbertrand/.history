@@ -5358,12 +5358,6 @@
 		(uuid "39dc30cc-d898-48df-9340-f2da533277b4")
 	)
 	(junction
-		(at 121.92 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c7ee9c8-0fa2-43bb-896e-ac64dd4daf24")
-	)
-	(junction
 		(at 92.71 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6189,16 +6183,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 66.04) (xy 111.76 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42b45173-bfda-4b90-88c0-5dc61ab03f90")
-	)
-	(wire
-		(pts
 			(xy 121.92 180.34) (xy 121.92 175.26)
 		)
 		(stroke
@@ -6236,16 +6220,6 @@
 			(type default)
 		)
 		(uuid "463ec3c5-d18d-41ce-a773-307fe8b68293")
-	)
-	(wire
-		(pts
-			(xy 111.76 66.04) (xy 111.76 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46557a76-95f6-41e0-a18a-b332058a4f9d")
 	)
 	(wire
 		(pts
@@ -6646,16 +6620,6 @@
 			(type default)
 		)
 		(uuid "7d161808-b166-43ea-af02-b6a9ebdcc13e")
-	)
-	(wire
-		(pts
-			(xy 120.65 66.04) (xy 121.92 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e2874ad-8ccd-4a9d-a261-f88ea4b9ae81")
 	)
 	(wire
 		(pts
@@ -14677,85 +14641,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 116.84 66.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d07de486-b741-40ae-896f-08fae95437ec")
-		(property "Reference" "R26"
-			(at 117.094 63.754 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k0"
-			(at 116.84 68.326 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 116.84 67.818 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 116.84 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "51289405-3fb7-4cec-a104-0b42cd844cae")
-		)
-		(pin "1"
-			(uuid "8b6f88a3-4520-416b-adc9-0fd875fe55bb")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "R26")
 					(unit 1)
 				)
 			)
