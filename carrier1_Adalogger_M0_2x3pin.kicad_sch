@@ -4743,6 +4743,12 @@
 		(uuid "01005541-ff2c-46af-9d93-1c793d6c11c8")
 	)
 	(junction
+		(at 83.82 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06135ccf-ce87-4858-96f1-be2551d4237b")
+	)
+	(junction
 		(at 104.14 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4983,6 +4989,16 @@
 			(type default)
 		)
 		(uuid "08dd96e2-7541-42bb-9fd6-5848947263a2")
+	)
+	(wire
+		(pts
+			(xy 82.55 76.2) (xy 83.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a8f98e5-cd9e-4c82-9b39-ec7c365df88a")
 	)
 	(wire
 		(pts
@@ -8350,7 +8366,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 73.66 180)
+		(at 78.74 76.2 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8360,7 +8376,7 @@
 		(dnp no)
 		(uuid "37766cc6-5a4c-4c5f-990f-dbf51897f629")
 		(property "Reference" "R7"
-			(at 75.184 73.406 90)
+			(at 78.486 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8370,7 +8386,7 @@
 			)
 		)
 		(property "Value" "50"
-			(at 79.756 73.66 90)
+			(at 78.74 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8380,7 +8396,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 79.248 73.66 90)
+			(at 78.74 74.422 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8391,7 +8407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 73.66 0)
+			(at 78.74 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8402,7 +8418,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 73.66 0)
+			(at 78.74 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
