@@ -5961,7 +5961,7 @@
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
-		(at 165.1 62.23 180)
+		(at 165.1 60.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5971,7 +5971,7 @@
 		)
 		(uuid "0021151f-4578-48a1-910d-92606a259615")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.5639 62.23 0)
+			(at 150.5639 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
