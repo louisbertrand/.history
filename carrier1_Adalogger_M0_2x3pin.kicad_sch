@@ -4675,6 +4675,16 @@
 		)
 		(uuid "76fbef20-550c-45fa-bf7d-df6ac533d36b")
 	)
+	(text "N.C."
+		(exclude_from_sim no)
+		(at 169.672 63.754 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8bf486a9-4491-46ba-a35b-d5877d5c88e0")
+	)
 	(text "READOUT SITE 1"
 		(exclude_from_sim no)
 		(at 50.038 19.558 0)
