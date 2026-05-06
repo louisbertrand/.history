@@ -7791,7 +7791,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x02_Row_Letter_Last")
-		(at 153.67 86.36 0)
+		(at 218.44 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7802,7 +7802,7 @@
 		(fields_autoplaced yes)
 		(uuid "10f93f42-d69a-4553-b0e8-fccc900c8055")
 		(property "Reference" "J5"
-			(at 154.94 80.01 0)
+			(at 219.71 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7812,7 +7812,7 @@
 			)
 		)
 		(property "Value" "Conn_02x02_Row_Letter_Last"
-			(at 154.94 82.55 0)
+			(at 219.71 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7822,7 +7822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 86.36 0)
+			(at 218.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7833,7 +7833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 86.36 0)
+			(at 218.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7844,7 +7844,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x02, row letter last pin numbering scheme (pin number consists of a letter for the row and a number for the pin index in this row. 1a, ..., Na; 1b, ..., Nb)), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 153.67 86.36 0)
+			(at 218.44 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
