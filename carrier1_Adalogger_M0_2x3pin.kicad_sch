@@ -5310,6 +5310,12 @@
 		(uuid "021cfacd-e241-49ab-a8e3-9cbe86026c76")
 	)
 	(junction
+		(at 83.82 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07ad8cbb-a98e-4ebd-9ee5-eeaad2cca1a7")
+	)
+	(junction
 		(at 88.9 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5380,6 +5386,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ff8a9fb-c7f7-4558-87c8-cdeb37c3b929")
+	)
+	(junction
+		(at 101.6 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "518de84d-a3fb-48d4-9a45-8197bea84851")
 	)
 	(junction
 		(at 83.82 125.73)
@@ -5530,12 +5542,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8405b27-ebc2-4be7-84e7-04699f54de8c")
-	)
-	(junction
-		(at 101.6 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cedc3f72-2d19-4977-88d5-ea6803fc49a9")
 	)
 	(junction
 		(at 91.44 120.65)
@@ -6083,7 +6089,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 71.12) (xy 101.6 78.74)
+			(xy 101.6 63.5) (xy 101.6 71.12)
 		)
 		(stroke
 			(width 0)
@@ -6293,16 +6299,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 63.5) (xy 101.6 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5123427e-df7d-4994-a770-910712ca8e45")
-	)
-	(wire
-		(pts
 			(xy 57.15 148.59) (xy 77.47 148.59)
 		)
 		(stroke
@@ -6490,6 +6486,16 @@
 			(type default)
 		)
 		(uuid "66e511b0-a343-4297-9704-c801cf588cd3")
+	)
+	(wire
+		(pts
+			(xy 101.6 71.12) (xy 101.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698debaf-4996-4441-ba0e-0768acf46cea")
 	)
 	(wire
 		(pts
@@ -7100,6 +7106,16 @@
 			(type default)
 		)
 		(uuid "ace47e43-c6bd-4fa4-a844-5d24f3d611ad")
+	)
+	(wire
+		(pts
+			(xy 100.33 71.12) (xy 101.6 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad112760-06ce-49ff-9a71-55ecdad62c9b")
 	)
 	(wire
 		(pts
@@ -7730,16 +7746,6 @@
 			(type default)
 		)
 		(uuid "ff1c74d8-19cd-4cd7-8747-c0c393ca094c")
-	)
-	(wire
-		(pts
-			(xy 100.33 71.12) (xy 100.33 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff9c317c-0d86-4476-847e-82ff9d3a198a")
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
