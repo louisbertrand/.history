@@ -4698,7 +4698,7 @@
 	)
 	(text "TO BE DETERMINED"
 		(exclude_from_sim no)
-		(at 127 17.78 0)
+		(at 110.998 16.256 0)
 		(effects
 			(font
 				(size 3.81 3.81)
