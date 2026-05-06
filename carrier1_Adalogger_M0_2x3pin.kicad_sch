@@ -6500,10 +6500,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "04ca8800-6b62-4247-bee7-1e5d6a8c4949")
 		(property "Reference" "R11"
-			(at 102.87 15.24 90)
+			(at 102.616 19.304 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6513,7 +6512,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 102.87 17.78 90)
+			(at 102.87 23.876 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
