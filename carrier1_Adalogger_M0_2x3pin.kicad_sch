@@ -8320,7 +8320,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k0"
 			(at 116.84 72.136 90)
 			(show_name no)
 			(do_not_autoplace no)
