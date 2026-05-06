@@ -3610,7 +3610,7 @@
 	)
 	(text "READOUT SITE 1"
 		(exclude_from_sim no)
-		(at 49.022 63.754 0)
+		(at 49.276 64.516 0)
 		(effects
 			(font
 				(size 3.81 3.81)
