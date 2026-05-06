@@ -5310,7 +5310,7 @@
 		(uuid "021cfacd-e241-49ab-a8e3-9cbe86026c76")
 	)
 	(junction
-		(at 104.14 63.5)
+		(at 101.6 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12cd5e8b-3859-472b-8161-a835af8d7801")
@@ -5392,6 +5392,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "522e7ee6-34b7-4a62-965d-8667c36e89b3")
+	)
+	(junction
+		(at 101.6 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54f715ee-ea11-433b-8ef8-62767d0378df")
 	)
 	(junction
 		(at 215.9 132.08)
@@ -5502,12 +5508,6 @@
 		(uuid "9bd18c31-1b98-47ca-97b2-786a4491c4c5")
 	)
 	(junction
-		(at 104.14 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f3c4922-1747-4796-828b-c7e2a8dff0ec")
-	)
-	(junction
 		(at 190.5 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5538,7 +5538,7 @@
 		(uuid "c8405b27-ebc2-4be7-84e7-04699f54de8c")
 	)
 	(junction
-		(at 104.14 71.12)
+		(at 101.6 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cedc3f72-2d19-4977-88d5-ea6803fc49a9")
@@ -6089,7 +6089,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 71.12) (xy 104.14 78.74)
+			(xy 101.6 71.12) (xy 101.6 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6299,7 +6299,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 63.5) (xy 104.14 71.12)
+			(xy 101.6 63.5) (xy 101.6 71.12)
 		)
 		(stroke
 			(width 0)
@@ -6606,6 +6606,16 @@
 			(type default)
 		)
 		(uuid "77782f12-2071-482f-91b9-21c84617a75b")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 109.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "782e0704-3f32-491e-a9f8-8a4bb4c081e6")
 	)
 	(wire
 		(pts
@@ -7109,16 +7119,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 78.74) (xy 109.22 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad58964e-e1fd-4491-8418-017a0f2fecc6")
-	)
-	(wire
-		(pts
 			(xy 111.76 38.1) (xy 120.65 38.1)
 		)
 		(stroke
@@ -7299,7 +7299,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 63.5) (xy 95.25 63.5)
+			(xy 83.82 63.5) (xy 92.71 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7309,7 +7309,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 63.5) (xy 104.14 63.5)
+			(xy 100.33 63.5) (xy 101.6 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7479,16 +7479,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 71.12) (xy 104.14 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8cc92e2-4cf7-4c26-925d-f9cadffd2770")
-	)
-	(wire
-		(pts
 			(xy 127 69.85) (xy 129.54 69.85)
 		)
 		(stroke
@@ -7549,7 +7539,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 63.5) (xy 106.68 63.5)
+			(xy 101.6 63.5) (xy 106.68 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7689,7 +7679,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 78.74) (xy 104.14 78.74)
+			(xy 100.33 78.74) (xy 101.6 78.74)
 		)
 		(stroke
 			(width 0)
@@ -7746,6 +7736,16 @@
 			(type default)
 		)
 		(uuid "ff1c74d8-19cd-4cd7-8747-c0c393ca094c")
+	)
+	(wire
+		(pts
+			(xy 100.33 71.12) (xy 102.87 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff9c317c-0d86-4476-847e-82ff9d3a198a")
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
@@ -10913,7 +10913,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 99.06 63.5 90)
+		(at 96.52 63.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10923,7 +10923,7 @@
 		(dnp no)
 		(uuid "5947bf52-81f6-4821-9fc4-5a517e23e64c")
 		(property "Reference" "C3"
-			(at 99.06 59.69 90)
+			(at 96.52 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10933,7 +10933,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 95.758 65.532 90)
+			(at 93.218 65.532 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10943,7 +10943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 62.5348 0)
+			(at 100.33 62.5348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10954,7 +10954,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 63.5 0)
+			(at 96.52 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10965,7 +10965,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 99.06 63.5 0)
+			(at 96.52 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14325,7 +14325,7 @@
 		(dnp no)
 		(uuid "ba586079-fe71-4b87-8be9-db05d99329af")
 		(property "Reference" "R6"
-			(at 99.314 68.834 90)
+			(at 96.774 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14335,7 +14335,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 99.06 73.406 90)
+			(at 96.52 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
