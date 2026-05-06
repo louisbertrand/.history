@@ -6554,7 +6554,7 @@
 		(dnp no)
 		(uuid "04ca8800-6b62-4247-bee7-1e5d6a8c4949")
 		(property "Reference" "R11"
-			(at 102.616 21.844 90)
+			(at 103.886 21.844 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
