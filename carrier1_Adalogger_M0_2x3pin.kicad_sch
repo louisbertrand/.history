@@ -13949,6 +13949,122 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx:74HC14")
+		(at 133.35 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf0d0352-ab11-4c11-9ef3-dd5bb86e6a66")
+		(property "Reference" "U8"
+			(at 133.35 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 133.35 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 133.35 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 133.35 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e81d2cd4-c002-43b7-a7aa-a13d4eb7e1d1")
+		)
+		(pin "7"
+			(uuid "44306076-9c56-47c1-90a8-e77c6c4f210a")
+		)
+		(pin "8"
+			(uuid "df5e9873-ac12-4b90-96c7-1b8018e383e6")
+		)
+		(pin "2"
+			(uuid "0f0b0037-a6a1-4196-9fc9-237f91cb1369")
+		)
+		(pin "10"
+			(uuid "5026ce34-8ff0-4b32-a9c6-0010a9448388")
+		)
+		(pin "9"
+			(uuid "057c15ff-fde2-49f9-bda9-3d82d4de78d1")
+		)
+		(pin "13"
+			(uuid "e8357808-9aae-490f-940d-3b4f082ca25f")
+		)
+		(pin "14"
+			(uuid "a262b524-061a-4279-a487-91d16a79f25b")
+		)
+		(pin "4"
+			(uuid "0147fcaf-58d5-4955-86af-c982901bef09")
+		)
+		(pin "11"
+			(uuid "277d7d77-4bd3-4e87-9560-e34018e25dab")
+		)
+		(pin "5"
+			(uuid "c4bf7879-6274-430e-810e-e5c5067071d4")
+		)
+		(pin "6"
+			(uuid "5bd72b90-0753-4dc9-93c2-09343bd54583")
+		)
+		(pin "12"
+			(uuid "6bd670c1-01e0-462e-8ee1-02692bcf301f")
+		)
+		(pin "1"
+			(uuid "9ff9f782-db9e-46a9-8a2f-95f465aca968")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Luciole:MAX5026EUT-T")
 		(at 68.58 162.56 0)
 		(unit 1)
