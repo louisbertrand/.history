@@ -416,7 +416,7 @@
         "uuid": "88770d12-3bb1-4a9e-9e11-3b2129bffdad"
       }
     ],
-    "used_designators": "TP3",
+    "used_designators": "U6-8,C10-13,#PWR12-14,#PWR24-31,R19-26,TP3-5",
     "variants": []
   },
   "sheets": [
