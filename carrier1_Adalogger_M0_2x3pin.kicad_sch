@@ -15553,7 +15553,7 @@
 				)
 			)
 		)
-		(property "Value" "1k0"
+		(property "Value" "500"
 			(at 77.47 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
