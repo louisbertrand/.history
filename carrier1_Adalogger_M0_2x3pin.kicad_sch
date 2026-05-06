@@ -9496,6 +9496,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 71.12 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d5bf4f6-4986-4494-b66d-3c0211b52439")
+		(property "Reference" "#PWR030"
+			(at 71.12 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 80.518 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a57eced-883a-4b34-8c6f-c2897a0be4b4")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 74.93 64.77 90)
 		(unit 1)
@@ -11707,7 +11785,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 62.23 73.66 90)
+		(at 74.93 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11717,7 +11795,7 @@
 		(dnp no)
 		(uuid "761877f2-ddaa-464e-b9ec-b48785774d58")
 		(property "Reference" "R25"
-			(at 62.484 71.374 90)
+			(at 75.184 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11727,7 +11805,7 @@
 			)
 		)
 		(property "Value" "1k0"
-			(at 62.23 75.946 90)
+			(at 74.93 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11737,7 +11815,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 62.23 75.438 90)
+			(at 74.93 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11748,7 +11826,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 73.66 0)
+			(at 74.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11759,7 +11837,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 62.23 73.66 0)
+			(at 74.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
