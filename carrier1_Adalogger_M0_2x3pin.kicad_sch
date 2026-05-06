@@ -10460,7 +10460,7 @@
 			)
 		)
 		(property "Value" "TPH2502-VR"
-			(at 40.132 69.596 0)
+			(at 39.878 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
