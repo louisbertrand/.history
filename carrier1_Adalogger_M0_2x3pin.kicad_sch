@@ -4929,6 +4929,12 @@
 		(uuid "fa0f40bf-6a61-4597-9fcb-dc7f61632526")
 	)
 	(junction
+		(at 76.2 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd65a020-1069-4d77-9aef-d4ab80777153")
+	)
+	(junction
 		(at 111.76 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5502,7 +5508,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 81.28) (xy 85.09 81.28)
+			(xy 71.12 81.28) (xy 76.2 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5852,6 +5858,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 81.28) (xy 85.09 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d2c6ded-b977-46e4-80dd-2391091dd707")
+	)
+	(wire
+		(pts
 			(xy 207.01 139.7) (xy 195.58 139.7)
 		)
 		(stroke
@@ -5909,6 +5925,16 @@
 			(type default)
 		)
 		(uuid "964d1062-5849-4483-bec6-3ae2f0f9f6e7")
+	)
+	(wire
+		(pts
+			(xy 76.2 81.28) (xy 76.2 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f39198-b9c3-4e0a-9fe1-345389c5e9e4")
 	)
 	(wire
 		(pts
@@ -11351,7 +11377,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 91.44 0)
+		(at 76.2 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11361,7 +11387,7 @@
 		(dnp no)
 		(uuid "c46e79d3-5348-4010-9035-c90601cd78cf")
 		(property "Reference" "#PWR023"
-			(at 76.2 97.79 0)
+			(at 76.2 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11372,7 +11398,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 95.758 0)
+			(at 76.2 94.488 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11383,7 +11409,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 91.44 0)
+			(at 76.2 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11394,7 +11420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 91.44 0)
+			(at 76.2 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11405,7 +11431,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 91.44 0)
+			(at 76.2 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
