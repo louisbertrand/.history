@@ -10438,6 +10438,104 @@
 		)
 	)
 	(symbol
+		(lib_name "LM2904_2")
+		(lib_id "Amplifier_Operational:LM2904")
+		(at 33.02 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
+		(property "Reference" "U7"
+			(at 35.814 62.992 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPH2502-VR"
+			(at 40.132 69.596 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+			(at 33.02 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
+			(at 33.02 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
+			(at 33.02 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "38eb398d-814e-464a-876d-0437ce40d857")
+		)
+		(pin "7"
+			(uuid "edf8011b-b1f7-41ab-aefa-64adeb088058")
+		)
+		(pin "6"
+			(uuid "a8e6a714-addc-4186-9c06-303694ce617a")
+		)
+		(pin "1"
+			(uuid "36225430-5992-4437-bed4-8650daf38455")
+		)
+		(pin "5"
+			(uuid "5953095e-1d91-4abf-958b-ad21e485f997")
+		)
+		(pin "3"
+			(uuid "8ba0d36b-9edf-4dc2-8d12-bc2eadcc6cef")
+		)
+		(pin "2"
+			(uuid "a9dff88f-86d6-480e-ae67-e12f62e6cadf")
+		)
+		(pin "8"
+			(uuid "e34272dc-be66-43ef-bd27-298cc7ccc799")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 210.82 132.08 90)
 		(unit 1)
