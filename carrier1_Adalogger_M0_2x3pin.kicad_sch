@@ -4657,10 +4657,10 @@
 	)
 	(text "TO BE DETERMINED"
 		(exclude_from_sim no)
-		(at 123.444 50.8 0)
+		(at 115.062 53.34 0)
 		(effects
 			(font
-				(size 3.81 3.81)
+				(size 2.54 2.54)
 			)
 		)
 		(uuid "4dc975f6-6578-497b-a4b6-271235063860")
