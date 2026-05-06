@@ -10419,10 +10419,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7dfad57f-f499-46a4-b133-a39026b5f719")
 		(property "Reference" "TP1"
-			(at 111.125 58.42 0)
+			(at 111.252 60.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
