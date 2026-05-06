@@ -5043,6 +5043,12 @@
 		(uuid "5f6fe775-8a23-4bfe-ab5b-4fefdce2f9e0")
 	)
 	(junction
+		(at 139.7 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "646d4ca3-9690-4e03-93c2-561193eceaee")
+	)
+	(junction
 		(at 83.82 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5765,6 +5771,16 @@
 			(type default)
 		)
 		(uuid "5678fd0a-7c26-41fa-89b5-4bb4ec01ec13")
+	)
+	(wire
+		(pts
+			(xy 139.7 78.74) (xy 142.24 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5933e030-0bca-4698-9fea-5a2122030ccb")
 	)
 	(wire
 		(pts
@@ -7181,6 +7197,30 @@
 		(uuid "ac269d2d-6eee-4bdf-a21f-48dcbf34049e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 152.9661 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BIASSET"
+		(shape input)
+		(at 142.24 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0d97d3b-c131-4376-acc4-1be48ff9c51e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.7242 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
