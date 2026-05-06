@@ -10441,7 +10441,7 @@
 		(lib_name "LM2904_2")
 		(lib_id "Amplifier_Operational:LM2904")
 		(at 33.02 66.04 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10449,7 +10449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
-		(property "Reference" "U7"
+		(property "Reference" "U2"
 			(at 35.814 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10529,8 +10529,8 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "U7")
-					(unit 1)
+					(reference "U2")
+					(unit 3)
 				)
 			)
 		)
