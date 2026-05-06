@@ -6925,6 +6925,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 135.89) (xy 91.44 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43573a86-59bc-403d-8f78-e4243bc76964")
+	)
+	(wire
+		(pts
 			(xy 121.92 180.34) (xy 121.92 175.26)
 		)
 		(stroke
@@ -15259,7 +15269,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 93.472 134.112 90)
+			(at 93.472 134.366 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15474,7 +15484,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 134.62 0)
+		(at 91.44 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15484,7 +15494,7 @@
 		(dnp no)
 		(uuid "d954af96-872a-40ef-b382-dd087c5d1f41")
 		(property "Reference" "#PWR026"
-			(at 91.44 140.97 0)
+			(at 91.44 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15495,7 +15505,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 138.938 0)
+			(at 91.44 140.208 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15506,7 +15516,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 134.62 0)
+			(at 91.44 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15517,7 +15527,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 134.62 0)
+			(at 91.44 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15528,7 +15538,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 134.62 0)
+			(at 91.44 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
