@@ -4637,7 +4637,7 @@
 	)
 	(text "TRANSIMPEDANCE AMP"
 		(exclude_from_sim no)
-		(at 125.222 97.79 0)
+		(at 124.968 97.282 0)
 		(effects
 			(font
 				(size 2.54 2.54)
