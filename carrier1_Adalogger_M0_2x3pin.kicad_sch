@@ -11726,7 +11726,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k0"
 			(at 62.23 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15737,7 +15737,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k0"
 			(at 74.93 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
