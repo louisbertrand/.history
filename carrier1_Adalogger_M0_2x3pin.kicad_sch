@@ -10055,7 +10055,7 @@
 		(dnp no)
 		(uuid "2f30550b-2570-4d08-b93a-2d816e1d2eb4")
 		(property "Reference" "U3"
-			(at 101.854 184.912 0)
+			(at 102.87 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14118,10 +14118,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bf0d0352-ab11-4c11-9ef3-dd5bb86e6a66")
 		(property "Reference" "U4"
-			(at 111.76 179.07 0)
+			(at 114.554 178.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
