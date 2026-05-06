@@ -6099,7 +6099,7 @@
 			)
 		)
 	)
-	(global_label "FASTPULSE1"
+	(global_label "REDLED"
 		(shape input)
 		(at 165.1 73.66 180)
 		(fields_autoplaced yes)
@@ -6111,7 +6111,7 @@
 		)
 		(uuid "44d3992d-674d-4473-b8aa-cbe01d07ca41")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 150.5639 73.66 0)
+			(at 154.9787 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
