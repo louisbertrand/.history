@@ -9667,7 +9667,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "1M0"
 			(at 91.44 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
