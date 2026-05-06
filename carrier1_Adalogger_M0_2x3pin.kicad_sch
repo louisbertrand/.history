@@ -6907,7 +6907,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 69.85) (xy 111.76 71.12)
+			(xy 111.76 73.66) (xy 111.76 74.93)
 		)
 		(stroke
 			(width 0)
@@ -6967,7 +6967,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 69.85) (xy 111.76 69.85)
+			(xy 113.03 73.66) (xy 111.76 73.66)
 		)
 		(stroke
 			(width 0)
@@ -8259,7 +8259,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 116.84 69.85 90)
+		(at 116.84 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8269,7 +8269,7 @@
 		(dnp no)
 		(uuid "00ca4a8d-a28c-45dc-9ae7-dbe5117d7fa7")
 		(property "Reference" "R10"
-			(at 117.094 67.564 90)
+			(at 117.094 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8279,7 +8279,7 @@
 			)
 		)
 		(property "Value" "1k0"
-			(at 116.84 72.136 90)
+			(at 116.84 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8289,7 +8289,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 116.84 71.628 90)
+			(at 116.84 75.438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8300,7 +8300,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 69.85 0)
+			(at 116.84 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8311,7 +8311,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 116.84 69.85 0)
+			(at 116.84 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12825,7 +12825,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 71.12 0)
+		(at 111.76 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12835,7 +12835,7 @@
 		(dnp no)
 		(uuid "95273b85-ecfa-4310-8364-59e890a9a728")
 		(property "Reference" "#PWR012"
-			(at 111.76 77.47 0)
+			(at 111.76 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12846,7 +12846,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 75.438 0)
+			(at 111.76 79.248 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12857,7 +12857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 71.12 0)
+			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12868,7 +12868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 71.12 0)
+			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12879,7 +12879,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 71.12 0)
+			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
