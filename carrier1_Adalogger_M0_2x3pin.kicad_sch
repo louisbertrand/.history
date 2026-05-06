@@ -6465,6 +6465,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 71.12) (xy 64.77 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ff9c04f-f333-46d2-9ba7-4447fdeca794")
+	)
+	(wire
+		(pts
 			(xy 83.82 76.2) (xy 85.09 76.2)
 		)
 		(stroke
@@ -7172,6 +7182,16 @@
 			(type default)
 		)
 		(uuid "b4572182-0641-4845-a935-79b060d5f4a5")
+	)
+	(wire
+		(pts
+			(xy 64.77 71.12) (xy 64.77 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b47ce547-6e01-4052-923c-cd095e1d8303")
 	)
 	(wire
 		(pts
@@ -10825,6 +10845,84 @@
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "U2")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 64.77 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51a7d022-e8bc-4ea8-abe9-71250416cb9f")
+		(property "Reference" "#PWR031"
+			(at 64.77 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 64.77 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 64.77 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "352131b6-5d26-4f5e-9a49-9f88d87912cf")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "#PWR031")
+					(unit 1)
 				)
 			)
 		)
