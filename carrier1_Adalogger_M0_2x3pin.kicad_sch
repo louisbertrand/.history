@@ -4677,7 +4677,7 @@
 	)
 	(text "(A7 Li-Poly) N.C."
 		(exclude_from_sim no)
-		(at 171.45 63.5 0)
+		(at 171.958 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
