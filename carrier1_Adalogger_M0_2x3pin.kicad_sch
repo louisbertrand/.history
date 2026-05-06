@@ -6223,7 +6223,7 @@
 			)
 		)
 	)
-	(global_label "BIASSET"
+	(global_label "FASTPULSE1"
 		(shape input)
 		(at 138.43 29.21 0)
 		(fields_autoplaced yes)
@@ -6235,7 +6235,7 @@
 		)
 		(uuid "ac269d2d-6eee-4bdf-a21f-48dcbf34049e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.9142 29.21 0)
+			(at 152.9661 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
