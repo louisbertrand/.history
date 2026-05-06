@@ -11449,6 +11449,110 @@
 		)
 	)
 	(symbol
+		(lib_name "LM2904_1")
+		(lib_id "Amplifier_Operational:LM2904")
+		(at 132.08 186.69 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "732092e0-d100-4173-b857-041c604c364f")
+		(property "Reference" "U7"
+			(at 134.874 183.642 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPH2502-VR"
+			(at 135.89 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+			(at 132.08 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
+			(at 132.08 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
+			(at 132.08 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "38eb398d-814e-464a-876d-0437ce40d859")
+		)
+		(pin "7"
+			(uuid "f056d39c-d94f-4e56-9619-3e690cc11431")
+		)
+		(pin "8"
+			(uuid "38a649a0-38ff-455a-817a-c6547d159be5")
+		)
+		(pin "6"
+			(uuid "04b33c26-3f49-4a4c-9656-f7f8b802afd6")
+		)
+		(pin "1"
+			(uuid "71f4a372-6890-46b9-b235-800a07bd146f")
+		)
+		(pin "5"
+			(uuid "43b36b1e-ff7d-4c43-a922-7a321724b5e7")
+		)
+		(pin "3"
+			(uuid "3bbccd23-9b88-4125-b704-b26048ae1f0c")
+		)
+		(pin "2"
+			(uuid "c5388d4d-93ce-41d8-9dfa-4d45310d4713")
+		)
+		(pin "8"
+			(uuid "23e8b1ae-adc0-42e4-b5dd-e23eb6163806")
+		)
+		(pin "4"
+			(uuid "45c97f50-9050-4275-8eb0-60649bdf1b96")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "U7")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 76.2 86.36 0)
 		(unit 1)
