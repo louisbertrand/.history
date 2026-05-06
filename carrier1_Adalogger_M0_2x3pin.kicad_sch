@@ -4635,9 +4635,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "VOLTAGE AMPLIFIER"
+	(text "TRANSIMPEDANCE AMP"
 		(exclude_from_sim no)
-		(at 122.682 97.79 0)
+		(at 125.222 97.79 0)
 		(effects
 			(font
 				(size 2.54 2.54)
