@@ -5462,16 +5462,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 76.2) (xy 68.58 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ef99458-dbdc-454b-b707-e7e70709983a")
-	)
-	(wire
-		(pts
 			(xy 104.14 63.5) (xy 104.14 71.12)
 		)
 		(stroke
