@@ -4696,12 +4696,12 @@
 		)
 		(uuid "8bf486a9-4491-46ba-a35b-d5877d5c88e0")
 	)
-	(text "TO BE DETERMINED"
+	(text "PULSE DETECT ONLY"
 		(exclude_from_sim no)
 		(at 110.998 16.256 0)
 		(effects
 			(font
-				(size 3.81 3.81)
+				(size 2.54 2.54)
 			)
 		)
 		(uuid "daa701e1-17d7-486c-b3de-23711763248d")
