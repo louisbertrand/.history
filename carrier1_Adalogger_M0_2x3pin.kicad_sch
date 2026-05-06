@@ -14110,8 +14110,8 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 133.35 190.5 0)
-		(unit 1)
+		(at 111.76 189.23 0)
+		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14120,8 +14120,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf0d0352-ab11-4c11-9ef3-dd5bb86e6a66")
-		(property "Reference" "U8"
-			(at 133.35 181.61 0)
+		(property "Reference" "U4"
+			(at 111.76 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14131,7 +14131,8 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 133.35 184.15 0)
+			(at 111.76 182.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14141,7 +14142,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 190.5 0)
+			(at 111.76 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14152,7 +14153,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 133.35 190.5 0)
+			(at 111.76 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14163,7 +14164,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 133.35 190.5 0)
+			(at 111.76 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14218,8 +14219,8 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "U8")
-					(unit 1)
+					(reference "U4")
+					(unit 7)
 				)
 			)
 		)
