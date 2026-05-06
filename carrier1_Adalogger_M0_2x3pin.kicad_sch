@@ -7799,10 +7799,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "10f93f42-d69a-4553-b0e8-fccc900c8055")
 		(property "Reference" "J5"
-			(at 219.71 74.93 0)
+			(at 219.456 78.486 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
