@@ -6630,12 +6630,6 @@
 		(uuid "ec92be09-d651-4afa-80ad-6c71984374f8")
 	)
 	(junction
-		(at 129.54 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef8c85fb-2c8e-4586-9f6c-f1bc08ef4123")
-	)
-	(junction
 		(at 83.82 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7697,7 +7691,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 114.3) (xy 129.54 114.3)
+			(xy 128.27 114.3) (xy 134.62 114.3)
 		)
 		(stroke
 			(width 0)
@@ -8014,26 +8008,6 @@
 			(type default)
 		)
 		(uuid "ae046946-5ae9-4a43-aa43-959249fbeb69")
-	)
-	(wire
-		(pts
-			(xy 129.54 114.3) (xy 129.54 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af334bef-96dd-4e6e-9f81-6fd3e06f9983")
-	)
-	(wire
-		(pts
-			(xy 129.54 114.3) (xy 134.62 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1f9051b-920b-4a76-9d88-7580aa8c3c5e")
 	)
 	(wire
 		(pts
@@ -8544,16 +8518,6 @@
 			(type default)
 		)
 		(uuid "fd9c03d9-a365-4d6a-b74c-49744661c68f")
-	)
-	(wire
-		(pts
-			(xy 130.81 120.65) (xy 129.54 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff1c74d8-19cd-4cd7-8747-c0c393ca094c")
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
