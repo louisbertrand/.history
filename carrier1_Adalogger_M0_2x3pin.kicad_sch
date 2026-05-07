@@ -13950,7 +13950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "916cc3d0-b7c1-432b-aadd-608dcbd50ab9")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 101.346 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14030,7 +14030,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
