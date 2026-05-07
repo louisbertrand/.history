@@ -6522,7 +6522,7 @@
 		(uuid "846b63f7-9a31-4bbb-b2ac-896135ed935c")
 	)
 	(junction
-		(at 76.2 113.03)
+		(at 76.2 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "89a86486-7675-430b-89af-08c9f6348ee7")
@@ -7625,7 +7625,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 120.65) (xy 76.2 120.65)
+			(xy 78.74 110.49) (xy 76.2 110.49)
 		)
 		(stroke
 			(width 0)
@@ -7855,7 +7855,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 113.03) (xy 76.2 120.65)
+			(xy 76.2 102.87) (xy 76.2 110.49)
 		)
 		(stroke
 			(width 0)
@@ -7945,7 +7945,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 115.57) (xy 73.66 113.03)
+			(xy 73.66 105.41) (xy 73.66 102.87)
 		)
 		(stroke
 			(width 0)
@@ -8365,7 +8365,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 113.03) (xy 76.2 113.03)
+			(xy 73.66 102.87) (xy 76.2 102.87)
 		)
 		(stroke
 			(width 0)
@@ -8525,7 +8525,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 113.03) (xy 78.74 113.03)
+			(xy 76.2 102.87) (xy 78.74 102.87)
 		)
 		(stroke
 			(width 0)
@@ -10015,7 +10015,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 82.55 120.65 90)
+		(at 82.55 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10025,7 +10025,7 @@
 		(dnp no)
 		(uuid "14d1f622-18ae-4ac6-bdda-6d1e7217f434")
 		(property "Reference" "R19"
-			(at 82.804 118.364 90)
+			(at 82.804 108.204 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10035,7 +10035,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 82.55 122.936 90)
+			(at 82.55 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10045,7 +10045,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 82.55 122.428 90)
+			(at 82.55 112.268 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10056,7 +10056,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 120.65 0)
+			(at 82.55 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10067,7 +10067,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 120.65 0)
+			(at 82.55 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13207,7 +13207,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 82.55 113.03 90)
+		(at 82.55 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13217,7 +13217,7 @@
 		(dnp no)
 		(uuid "7dcf77d6-4162-4609-a56c-672483e48b33")
 		(property "Reference" "C10"
-			(at 82.55 109.22 90)
+			(at 82.55 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13227,7 +13227,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 79.248 115.062 90)
+			(at 79.248 104.902 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13237,7 +13237,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 112.0648 0)
+			(at 86.36 101.9048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13248,7 +13248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 113.03 0)
+			(at 82.55 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13259,7 +13259,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 82.55 113.03 0)
+			(at 82.55 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16497,7 +16497,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 115.57 0)
+		(at 73.66 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16507,7 +16507,7 @@
 		(dnp no)
 		(uuid "ed3e1b8b-ece8-4e76-8e56-4a6be6c2646e")
 		(property "Reference" "#PWR031"
-			(at 73.66 121.92 0)
+			(at 73.66 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16518,7 +16518,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.66 119.888 0)
+			(at 73.66 109.728 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16529,7 +16529,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 115.57 0)
+			(at 73.66 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16540,7 +16540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 115.57 0)
+			(at 73.66 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16551,7 +16551,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 115.57 0)
+			(at 73.66 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
