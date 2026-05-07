@@ -10870,6 +10870,7 @@
 		(lib_name "OPA2356xxD_2")
 		(lib_id "Amplifier_Operational:OPA2356xxD")
 		(at 138.43 123.19 0)
+		(mirror x)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10879,7 +10880,7 @@
 		(dnp no)
 		(uuid "2eac5140-be23-4c43-b3a8-affc860e0ddf")
 		(property "Reference" "U6"
-			(at 140.208 119.634 0)
+			(at 140.208 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10889,7 +10890,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 142.748 127.508 0)
+			(at 142.748 118.872 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
