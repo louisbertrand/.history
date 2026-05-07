@@ -8495,6 +8495,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 78.74) (xy 203.2 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec2e0f7b-597a-4763-8844-6a1fd901ff80")
+	)
+	(wire
+		(pts
 			(xy 119.38 125.73) (xy 116.84 125.73)
 		)
 		(stroke
@@ -9118,6 +9128,30 @@
 		(uuid "bf17103e-5066-4f11-9752-7a2dd6708db2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 62.4938 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "TIAMPOUT"
+		(shape input)
+		(at 203.2 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ccadcd45-c912-4f37-84a9-7165bf624de9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.1962 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
