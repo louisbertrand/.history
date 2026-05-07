@@ -13623,6 +13623,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:OPA2356xxD")
 		(at 100.33 123.19 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13632,7 +13633,7 @@
 		(dnp no)
 		(uuid "916cc3d0-b7c1-432b-aadd-608dcbd50ab9")
 		(property "Reference" "U6"
-			(at 101.346 119.126 0)
+			(at 101.346 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13642,7 +13643,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 104.648 127.762 0)
+			(at 104.648 118.618 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
