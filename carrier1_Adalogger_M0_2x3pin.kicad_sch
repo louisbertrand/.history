@@ -13949,10 +13949,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "916cc3d0-b7c1-432b-aadd-608dcbd50ab9")
 		(property "Reference" "U7"
-			(at 100.33 113.03 0)
+			(at 101.346 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
