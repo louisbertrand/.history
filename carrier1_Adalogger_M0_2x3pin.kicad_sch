@@ -12019,7 +12019,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:OPA2356xxD")
-		(at 146.05 140.97 0)
+		(at 144.78 189.23 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12030,7 +12030,7 @@
 		(fields_autoplaced yes)
 		(uuid "619c2c7b-85e1-4d2a-ae0b-ab010b1cf624")
 		(property "Reference" "U7"
-			(at 144.78 139.6999 0)
+			(at 143.51 187.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12041,7 +12041,7 @@
 			)
 		)
 		(property "Value" "OPA2356xxD"
-			(at 144.78 142.2399 0)
+			(at 143.51 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12052,7 +12052,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 140.97 0)
+			(at 144.78 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12063,7 +12063,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa2356.pdf"
-			(at 146.05 140.97 0)
+			(at 144.78 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12074,7 +12074,7 @@
 			)
 		)
 		(property "Description" "Dual High Speed CMOS Operational Amplifiers, SOIC-8"
-			(at 146.05 140.97 0)
+			(at 144.78 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
