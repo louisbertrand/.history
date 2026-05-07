@@ -8937,7 +8937,7 @@
 			)
 		)
 	)
-	(global_label "VOLTAMPOUT"
+	(global_label "TIAMPOUT"
 		(shape input)
 		(at 149.86 123.19 0)
 		(fields_autoplaced yes)
@@ -8949,7 +8949,7 @@
 		)
 		(uuid "7d40d3c8-5ed9-40ac-ae8f-1eacc15dc849")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.6986 123.19 0)
+			(at 161.8562 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
