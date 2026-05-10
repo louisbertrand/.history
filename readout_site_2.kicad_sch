@@ -3046,7 +3046,7 @@
 		(uuid "6727e04e-b646-4dae-8922-f1be51b1e92f")
 	)
 	(junction
-		(at 158.75 109.22)
+		(at 157.48 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "721583b7-e550-47d4-88f9-4b19f83a01c3")
@@ -3165,7 +3165,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 109.22) (xy 160.02 109.22)
+			(xy 157.48 109.22) (xy 158.75 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3175,7 +3175,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 115.57) (xy 148.59 115.57)
+			(xy 144.78 115.57) (xy 147.32 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3395,7 +3395,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 115.57) (xy 158.75 109.22)
+			(xy 157.48 115.57) (xy 157.48 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3485,7 +3485,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 109.22) (xy 146.05 115.57)
+			(xy 144.78 109.22) (xy 144.78 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3535,7 +3535,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 109.22) (xy 146.05 109.22)
+			(xy 147.32 109.22) (xy 144.78 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3595,7 +3595,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 115.57) (xy 158.75 115.57)
+			(xy 154.94 115.57) (xy 157.48 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3625,7 +3625,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 109.22) (xy 156.21 109.22)
+			(xy 157.48 109.22) (xy 154.94 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5630,7 +5630,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 152.4 109.22 90)
+		(at 151.13 109.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5640,7 +5640,7 @@
 		(dnp no)
 		(uuid "91742a63-f2c8-43b0-923a-2d6145ef2d72")
 		(property "Reference" "C13"
-			(at 152.4 105.41 90)
+			(at 151.13 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5650,7 +5650,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 149.098 111.252 90)
+			(at 147.828 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5660,7 +5660,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 108.2548 0)
+			(at 154.94 108.2548 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +5671,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 109.22 0)
+			(at 151.13 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +5682,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 152.4 109.22 0)
+			(at 151.13 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6312,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 115.57 90)
+		(at 151.13 115.57 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6322,7 +6322,7 @@
 		(dnp no)
 		(uuid "d0e36f0b-6377-47e2-9c52-a130b6fe54a4")
 		(property "Reference" "R24"
-			(at 152.654 113.284 90)
+			(at 151.384 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6332,7 +6332,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 152.4 117.856 90)
+			(at 151.13 117.856 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6342,7 +6342,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 152.4 117.348 90)
+			(at 151.13 117.348 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6353,7 +6353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6364,7 +6364,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 152.4 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
