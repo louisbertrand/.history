@@ -3022,6 +3022,12 @@
 		(uuid "006ab290-2bf4-4a3b-b1c1-49682ae6855a")
 	)
 	(junction
+		(at 123.19 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04007b2a-09ff-4fcf-8106-19c0847526ad")
+	)
+	(junction
 		(at 99.06 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3110,12 +3116,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7d6275f-dcfb-4a95-9fc6-173fa7da2faa")
-	)
-	(junction
-		(at 123.19 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc5d9883-4807-447a-8227-83f8edf28656")
 	)
 	(wire
 		(pts
@@ -3309,7 +3309,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 106.68) (xy 123.19 106.68)
+			(xy 116.84 106.68) (xy 123.19 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3329,7 +3329,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 106.68) (xy 101.6 106.68)
+			(xy 109.22 106.68) (xy 101.6 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5416,7 +5416,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 106.68 90)
+		(at 113.03 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5426,7 +5426,7 @@
 		(dnp no)
 		(uuid "88c4b7fd-ad38-4621-97dc-3fad568392fe")
 		(property "Reference" "C10"
-			(at 115.57 102.87 90)
+			(at 113.03 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5436,7 +5436,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 112.268 108.712 90)
+			(at 117.348 108.966 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5446,7 +5446,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 105.7148 0)
+			(at 116.84 105.7148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 106.68 0)
+			(at 113.03 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5468,7 +5468,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 115.57 106.68 0)
+			(at 113.03 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
