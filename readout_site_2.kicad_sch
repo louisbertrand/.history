@@ -1508,10 +1508,10 @@
 		)
 		(uuid "9bebfdb5-3b9b-4ba1-af83-3bafeec4c6f2")
 	)
-	(text_box "READOUT SITE 1 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.5-B.\nBoth outputs are positive going pulses."
+	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.5-C.\nReadout is from the cathode with a series resistor\nbetween +VBIAS and cathode.\nCathode is a negative going pulse.\nFAST output is a positive going pulse."
 		(exclude_from_sim no)
-		(at 159.385 158.115 0)
-		(size 94.615 12.065)
+		(at 159.385 154.305 0)
+		(size 94.615 20.3044)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
