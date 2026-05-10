@@ -4951,6 +4951,17 @@
 		)
 		(uuid "2704d0ce-ae5d-4df8-8428-cedcb23e517c")
 	)
+	(text "(A7 Li-Poly) N.C."
+		(exclude_from_sim no)
+		(at 169.418 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "369f310b-8abf-4ff2-b1f1-5cf0e979b15a")
+	)
 	(text "TO BE DETERMINED"
 		(exclude_from_sim no)
 		(at 71.882 128.27 0)
