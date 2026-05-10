@@ -3064,12 +3064,6 @@
 		(uuid "90b3013f-ca22-42e0-b15f-1d84f594ae17")
 	)
 	(junction
-		(at 139.7 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e0f70b8-1de0-4d13-a806-b4a3f0e32c9f")
-	)
-	(junction
 		(at 209.55 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3116,6 +3110,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7d6275f-dcfb-4a95-9fc6-173fa7da2faa")
+	)
+	(junction
+		(at 139.7 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7b361c8-1df9-4295-ae10-6d900513aba7")
 	)
 	(wire
 		(pts
@@ -3179,7 +3179,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 127) (xy 166.37 127)
+			(xy 161.29 127) (xy 166.37 127)
 		)
 		(stroke
 			(width 0)
@@ -3459,7 +3459,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 129.54) (xy 142.24 129.54)
+			(xy 139.7 129.54) (xy 146.05 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5123,7 +5123,7 @@
 	(symbol
 		(lib_name "OPA2356xxD_2")
 		(lib_id "Amplifier_Operational:OPA2356xxD")
-		(at 149.86 127 0)
+		(at 153.67 127 0)
 		(mirror x)
 		(unit 2)
 		(body_style 1)
@@ -5134,7 +5134,7 @@
 		(dnp no)
 		(uuid "685edaec-d0ed-478a-a5f8-e9ac65bc5be8")
 		(property "Reference" "U7"
-			(at 151.892 123.698 0)
+			(at 155.702 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5144,7 +5144,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 155.194 131.064 0)
+			(at 159.004 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5154,7 +5154,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
-			(at 149.86 127 0)
+			(at 153.67 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5165,7 +5165,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa2354.pdf"
-			(at 149.86 127 0)
+			(at 153.67 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5176,7 +5176,7 @@
 			)
 		)
 		(property "Description" "Dual High Speed CMOS Operational Amplifiers, SOIC-8"
-			(at 149.86 127 0)
+			(at 153.67 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
