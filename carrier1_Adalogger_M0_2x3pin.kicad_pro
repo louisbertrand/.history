@@ -414,14 +414,9 @@
         "filename": "carrier1_Adalogger_M0_2x3pin.kicad_sch",
         "name": "Root",
         "uuid": "88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-      },
-      {
-        "filename": "readout1.kicad_sch",
-        "name": "READOUT1",
-        "uuid": "e6f2fc54-6a9e-41c2-9a3e-8759e268e1d2"
       }
     ],
-    "used_designators": "TP1,TP3,R6-12,R18,C3-5,C8,J1-2,#PWR7,#PWR11-12,#PWR17,#PWR22-23,#PWR30",
+    "used_designators": "TP1,TP3-5,R6-12,R18-24,J1-4,C3-5,C8,C10-13,#PWR7,#PWR11-12,#PWR15-17,#PWR22-23,#PWR25-27,#PWR30-31",
     "variants": []
   },
   "sheets": [
