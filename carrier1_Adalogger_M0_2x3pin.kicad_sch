@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "Carrier 1 Feather M0 Adaloggger")
-		(date "2026-04-26")
+		(date "2026-05-10")
 		(rev "A")
 		(comment 1 "BSD 2-Clause Licence")
 		(comment 2 "Louis Bertrand")
