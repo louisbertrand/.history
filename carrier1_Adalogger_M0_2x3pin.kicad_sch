@@ -5918,16 +5918,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 54.61) (xy 170.18 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b941cc09-18e0-4eb7-a55f-925d29a209ae")
-	)
-	(wire
-		(pts
 			(xy 30.48 162.56) (xy 30.48 171.45)
 		)
 		(stroke
@@ -6153,30 +6143,6 @@
 		(uuid "1281154a-d868-49f7-a174-722fc1224779")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 150.2614 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "REDLED"
-		(shape input)
-		(at 162.56 54.61 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "44d3992d-674d-4473-b8aa-cbe01d07ca41")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4387 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
