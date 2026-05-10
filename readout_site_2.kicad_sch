@@ -3173,7 +3173,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 124.46) (xy 166.37 124.46)
+			(xy 157.48 127) (xy 166.37 127)
 		)
 		(stroke
 			(width 0)
@@ -4035,7 +4035,7 @@
 	)
 	(global_label "TIAMPOUT1"
 		(shape input)
-		(at 166.37 124.46 0)
+		(at 166.37 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4045,7 +4045,7 @@
 		)
 		(uuid "92f3faee-0c85-431f-a508-5cd224fc1f8f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.5757 124.46 0)
+			(at 179.5757 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5067,7 +5067,7 @@
 	(symbol
 		(lib_name "OPA2356xxD_2")
 		(lib_id "Amplifier_Operational:OPA2356xxD")
-		(at 149.86 124.46 0)
+		(at 149.86 127 0)
 		(mirror x)
 		(unit 2)
 		(body_style 1)
@@ -5078,7 +5078,7 @@
 		(dnp no)
 		(uuid "685edaec-d0ed-478a-a5f8-e9ac65bc5be8")
 		(property "Reference" "U7"
-			(at 151.892 121.158 0)
+			(at 151.892 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5088,7 +5088,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 155.194 128.524 0)
+			(at 155.194 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5098,7 +5098,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
-			(at 149.86 124.46 0)
+			(at 149.86 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,7 +5109,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa2354.pdf"
-			(at 149.86 124.46 0)
+			(at 149.86 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5120,7 +5120,7 @@
 			)
 		)
 		(property "Description" "Dual High Speed CMOS Operational Amplifiers, SOIC-8"
-			(at 149.86 124.46 0)
+			(at 149.86 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6003,7 +6003,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 134.62 127 90)
+		(at 133.35 130.81 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6013,7 +6013,7 @@
 		(dnp no)
 		(uuid "cde79c44-c1b1-4ee9-b391-36c8349d0efd")
 		(property "Reference" "R22"
-			(at 134.874 124.714 90)
+			(at 133.604 128.524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6023,7 +6023,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 134.62 129.286 90)
+			(at 133.35 133.096 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6033,7 +6033,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 134.62 128.778 90)
+			(at 133.35 132.588 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6044,7 +6044,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 127 0)
+			(at 133.35 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6055,7 +6055,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 134.62 127 0)
+			(at 133.35 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
