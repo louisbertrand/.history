@@ -3064,6 +3064,12 @@
 		(uuid "90b3013f-ca22-42e0-b15f-1d84f594ae17")
 	)
 	(junction
+		(at 139.7 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e0f70b8-1de0-4d13-a806-b4a3f0e32c9f")
+	)
+	(junction
 		(at 209.55 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3443,6 +3449,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 129.54) (xy 142.24 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7670505a-bc46-4280-8f6d-8eff597e84a3")
+	)
+	(wire
+		(pts
 			(xy 129.54 44.45) (xy 139.7 44.45)
 		)
 		(stroke
@@ -3523,6 +3539,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 129.54) (xy 139.7 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b3ac623-fac3-4328-91ec-740dfbc9d5b9")
+	)
+	(wire
+		(pts
 			(xy 123.19 114.3) (xy 123.19 124.46)
 		)
 		(stroke
@@ -3530,6 +3556,16 @@
 			(type default)
 		)
 		(uuid "a1d96d90-0f88-4c17-b5a2-99dc01671dca")
+	)
+	(wire
+		(pts
+			(xy 137.16 129.54) (xy 139.7 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acc356df-96a0-4801-b830-d4c322a4a7ab")
 	)
 	(wire
 		(pts
@@ -4246,7 +4282,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k0"
 			(at 141.986 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
