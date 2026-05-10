@@ -1345,6 +1345,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "Connector:Conn_01x01_Pin"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
