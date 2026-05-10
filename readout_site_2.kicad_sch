@@ -1563,6 +1563,16 @@
 		)
 		(uuid "04c35d43-74b5-43fd-89fa-3c8c479d6db4")
 	)
+	(polyline
+		(pts
+			(xy 117.475 97.155) (xy 135.89 97.155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a032f89-3a2d-443f-a1bf-ed636a03f8f9")
+	)
 	(wire
 		(pts
 			(xy 194.31 125.73) (xy 195.58 125.73)
@@ -1802,6 +1812,16 @@
 			(type default)
 		)
 		(uuid "b773ad29-e85f-4d7f-ba7c-9b5e3cb86771")
+	)
+	(polyline
+		(pts
+			(xy 117.475 88.265) (xy 117.475 97.155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1631cba-9126-4fd5-84f2-222a97ba28e4")
 	)
 	(polyline
 		(pts
