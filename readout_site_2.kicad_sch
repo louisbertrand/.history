@@ -3355,7 +3355,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 139.7) (xy 81.28 137.16)
+			(xy 85.09 135.89) (xy 85.09 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3455,16 +3455,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 139.7) (xy 77.47 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96b7bd1d-36d2-47ed-b731-293653a9a6e7")
-	)
-	(wire
-		(pts
 			(xy 123.19 49.53) (xy 132.08 49.53)
 		)
 		(stroke
@@ -3542,16 +3532,6 @@
 			(type default)
 		)
 		(uuid "d1bac018-94b8-4f28-81b9-6763b603304b")
-	)
-	(wire
-		(pts
-			(xy 77.47 139.7) (xy 77.47 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4578854-ad06-4e84-b335-a10a7af742dd")
 	)
 	(wire
 		(pts
@@ -4306,7 +4286,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 77.47 140.97 0)
+		(at 85.09 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4316,7 +4296,7 @@
 		(dnp no)
 		(uuid "2678df61-9426-45a7-9619-3fdf72e9f777")
 		(property "Reference" "#PWR026"
-			(at 77.47 147.32 0)
+			(at 85.09 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4327,7 +4307,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 77.47 145.288 0)
+			(at 85.09 144.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4338,7 +4318,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 140.97 0)
+			(at 85.09 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4349,7 +4329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 140.97 0)
+			(at 85.09 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4360,7 +4340,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 77.47 140.97 0)
+			(at 85.09 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6479,7 +6459,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 81.28 133.35 180)
+		(at 85.09 132.08 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6489,7 +6469,7 @@
 		(dnp no)
 		(uuid "fd02e200-3583-4350-a32c-b6db2b38f3df")
 		(property "Reference" "C11"
-			(at 77.47 133.35 90)
+			(at 81.28 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6499,7 +6479,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 83.312 136.906 90)
+			(at 87.122 135.636 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6509,7 +6489,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.3148 129.54 0)
+			(at 84.1248 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6520,7 +6500,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 133.35 0)
+			(at 85.09 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6531,7 +6511,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 81.28 133.35 0)
+			(at 85.09 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
