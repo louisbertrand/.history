@@ -2515,7 +2515,7 @@
 	)
 	(text "READOUT SITE 1"
 		(exclude_from_sim no)
-		(at 105.41 26.416 0)
+		(at 97.028 24.638 0)
 		(effects
 			(font
 				(size 3.81 3.81)
