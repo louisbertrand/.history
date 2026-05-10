@@ -9878,7 +9878,7 @@
 	)
 	(sheet
 		(at 25.4 25.4)
-		(size 76.2 44.45)
+		(size 76.2 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9904,7 +9904,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 25.4 70.4346 0)
+			(at 25.4 64.0846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9923,8 +9923,8 @@
 		)
 	)
 	(sheet
-		(at 25.4 82.55)
-		(size 76.2 21.59)
+		(at 25.4 76.2)
+		(size 76.2 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9939,7 +9939,7 @@
 		)
 		(uuid "e6c86dbb-d107-4a83-a49f-67010ed495f4")
 		(property "Sheetname" "READOUT_SITE_2"
-			(at 25.4 81.8384 0)
+			(at 25.4 75.4884 0)
 			(show_name yes)
 			(do_not_autoplace no)
 			(effects
