@@ -2995,7 +2995,7 @@
 		)
 		(uuid "b600e473-6188-4439-ac57-9ab1f7488ad0")
 	)
-	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.13 (right).\nReadout is from the anode with a transimpedance amp\nwith mid-supply biasing.\nThe amplifier output is a negative going pulse.\nFAST output is a positive going pulse."
+	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.13 (right).\nReadout is from the anode with a transimpedance amp\nwith mid-supply biasing.\nThe TIA output (TP11) is a negative going pulse.\nFAST2 and TIAMPOUT1 outputs are positive going pulses."
 		(exclude_from_sim no)
 		(at 159.385 149.86 0)
 		(size 94.615 20.3044)
@@ -3022,12 +3022,6 @@
 		(uuid "006ab290-2bf4-4a3b-b1c1-49682ae6855a")
 	)
 	(junction
-		(at 123.19 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04007b2a-09ff-4fcf-8106-19c0847526ad")
-	)
-	(junction
 		(at 144.78 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3038,6 +3032,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a17dd6c-127c-449d-8767-345b12dee672")
+	)
+	(junction
+		(at 162.56 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a6077d6-c929-4dcc-92a8-f8e4e0891d68")
 	)
 	(junction
 		(at 99.06 127)
@@ -3056,6 +3056,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a265f4e-890e-4b89-9adc-ee3a4ef15a9b")
+	)
+	(junction
+		(at 123.19 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f93939a-cd42-476e-9769-959587f8a769")
 	)
 	(junction
 		(at 234.95 45.72)
@@ -3163,7 +3169,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 68.58) (xy 129.54 68.58)
+			(xy 123.19 59.69) (xy 129.54 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3303,7 +3309,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 66.04) (xy 129.54 66.04)
+			(xy 123.19 57.15) (xy 129.54 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3370,6 +3376,16 @@
 			(type default)
 		)
 		(uuid "5a17c9af-0814-47f9-8d9a-24fd181b9681")
+	)
+	(wire
+		(pts
+			(xy 162.56 109.22) (xy 165.1 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4c007d-ecca-486c-8d50-ab9addfe57a7")
 	)
 	(wire
 		(pts
@@ -3643,7 +3659,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 71.12) (xy 137.16 71.12)
+			(xy 123.19 62.23) (xy 137.16 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4189,7 +4205,7 @@
 	)
 	(global_label "+BIAS"
 		(shape input)
-		(at 129.54 66.04 0)
+		(at 129.54 57.15 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4199,7 +4215,7 @@
 		)
 		(uuid "a509f960-5570-4a54-9590-3950e0973df4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.2705 66.04 0)
+			(at 138.2705 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4261,7 +4277,7 @@
 	)
 	(global_label "TEMP"
 		(shape input)
-		(at 129.54 68.58 0)
+		(at 129.54 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4271,7 +4287,7 @@
 		)
 		(uuid "c34ea74f-7e58-4b3c-a999-9c05d23ca52e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.3632 68.58 0)
+			(at 137.3632 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5530,6 +5546,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 170.18 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79aebe3a-0551-487a-becc-bc09b7be2243")
+		(property "Reference" "TP12"
+			(at 169.672 106.426 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 169.545 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 170.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "675ed88c-d1d3-4287-9390-13686a920eb4")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "Conn_01x01_Pin_2")
 		(lib_id "Connector:Conn_01x01_Pin")
 		(at 129.54 36.83 270)
@@ -5853,7 +5946,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at 118.11 68.58 0)
+		(at 118.11 59.69 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5865,7 +5958,7 @@
 		(fields_autoplaced yes)
 		(uuid "94dac952-d809-4601-b721-74826de92a44")
 		(property "Reference" "J4"
-			(at 116.84 67.3099 0)
+			(at 116.84 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5876,7 +5969,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Socket"
-			(at 116.84 69.8499 0)
+			(at 116.84 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5887,7 +5980,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 118.11 68.58 0)
+			(at 118.11 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5898,7 +5991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 68.58 0)
+			(at 118.11 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5909,7 +6002,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 118.11 68.58 0)
+			(at 118.11 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6018,7 +6111,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 137.16 71.12 270)
+		(at 137.16 62.23 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6029,7 +6122,7 @@
 		(fields_autoplaced yes)
 		(uuid "ad93ab06-becd-4d84-886a-8685c36903f6")
 		(property "Reference" "#PWR016"
-			(at 133.35 71.12 0)
+			(at 133.35 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6040,7 +6133,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 140.97 71.1199 90)
+			(at 140.97 62.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6051,7 +6144,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 71.12 0)
+			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,7 +6155,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 71.12 0)
+			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6073,7 +6166,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 137.16 71.12 0)
+			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6090,6 +6183,83 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 130.81 106.68 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b951e9cc-ee01-4890-91b4-e4a428c054f1")
+		(property "Reference" "TP11"
+			(at 130.302 103.886 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 130.175 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f73b680-d43e-4cda-981f-4e1aa4f62451")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
+					(reference "TP11")
 					(unit 1)
 				)
 			)
