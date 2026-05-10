@@ -5009,7 +5009,7 @@
 		(uuid "01005541-ff2c-46af-9d93-1c793d6c11c8")
 	)
 	(junction
-		(at 181.61 148.59)
+		(at 25.4 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17eb5383-c4ae-49c1-aaa1-3dd87b92b7f0")
@@ -5063,7 +5063,7 @@
 		(uuid "706ac40f-1b7f-4205-841c-958d09a17071")
 	)
 	(junction
-		(at 193.04 139.7)
+		(at 36.83 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7942cb3e-0a7d-4b0d-af63-8f525efa7387")
@@ -5099,7 +5099,7 @@
 		(uuid "a151d988-c64f-42b4-8afd-249a35fbcf55")
 	)
 	(junction
-		(at 204.47 139.7)
+		(at 48.26 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a966ab68-5b61-472f-a32e-c263ce5d7db6")
@@ -5238,7 +5238,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 148.59) (xy 181.61 148.59)
+			(xy 30.48 171.45) (xy 25.4 171.45)
 		)
 		(stroke
 			(width 0)
@@ -5338,7 +5338,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 139.7) (xy 204.47 139.7)
+			(xy 58.42 162.56) (xy 48.26 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5458,7 +5458,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 144.78) (xy 214.63 139.7)
+			(xy 58.42 167.64) (xy 58.42 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5648,7 +5648,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 139.7) (xy 186.69 139.7)
+			(xy 36.83 162.56) (xy 30.48 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5678,7 +5678,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 148.59) (xy 181.61 149.86)
+			(xy 25.4 171.45) (xy 25.4 172.72)
 		)
 		(stroke
 			(width 0)
@@ -5928,7 +5928,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 139.7) (xy 186.69 148.59)
+			(xy 30.48 162.56) (xy 30.48 171.45)
 		)
 		(stroke
 			(width 0)
@@ -5968,7 +5968,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 146.05) (xy 181.61 148.59)
+			(xy 25.4 168.91) (xy 25.4 171.45)
 		)
 		(stroke
 			(width 0)
@@ -6088,7 +6088,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 139.7) (xy 204.47 139.7)
+			(xy 36.83 162.56) (xy 48.26 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6936,7 +6936,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 165.1 0)
+		(at 36.83 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6947,7 +6947,7 @@
 		(fields_autoplaced yes)
 		(uuid "245bbd9c-8884-46ef-80ec-8d96dc3b19bc")
 		(property "Reference" "#PWR014"
-			(at 193.04 171.45 0)
+			(at 36.83 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6958,7 +6958,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 170.18 0)
+			(at 36.83 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6969,7 +6969,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 165.1 0)
+			(at 36.83 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6980,7 +6980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 165.1 0)
+			(at 36.83 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6991,7 +6991,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 165.1 0)
+			(at 36.83 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7197,7 +7197,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 193.04 152.4 0)
+		(at 36.83 175.26 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7207,7 +7207,7 @@
 		(dnp no)
 		(uuid "2f30550b-2570-4d08-b93a-2d816e1d2eb4")
 		(property "Reference" "U3"
-			(at 195.58 143.51 0)
+			(at 39.37 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7217,7 +7217,7 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 196.342 155.956 0)
+			(at 40.132 178.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7228,7 +7228,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 152.4 0)
+			(at 36.83 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7239,7 +7239,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 193.04 152.4 0)
+			(at 36.83 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7250,7 +7250,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 193.04 152.4 0)
+			(at 36.83 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7472,7 +7472,7 @@
 	(symbol
 		(lib_name "LM2904_2")
 		(lib_id "Amplifier_Operational:LM2904")
-		(at 184.15 157.48 0)
+		(at 27.94 180.34 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7482,7 +7482,7 @@
 		(dnp no)
 		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
 		(property "Reference" "U2"
-			(at 184.404 157.734 0)
+			(at 28.194 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7492,7 +7492,7 @@
 			)
 		)
 		(property "Value" "TPH2502-VR"
-			(at 191.008 157.226 0)
+			(at 34.798 180.086 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7503,7 +7503,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
-			(at 184.15 157.48 0)
+			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7514,7 +7514,7 @@
 			)
 		)
 		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
-			(at 184.15 157.48 0)
+			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7525,7 +7525,7 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
-			(at 184.15 157.48 0)
+			(at 27.94 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7806,7 +7806,7 @@
 	(symbol
 		(lib_name "OPA2356xxD_1")
 		(lib_id "Amplifier_Operational:OPA2356xxD")
-		(at 237.49 153.67 0)
+		(at 81.28 176.53 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7817,7 +7817,7 @@
 		(fields_autoplaced yes)
 		(uuid "619c2c7b-85e1-4d2a-ae0b-ab010b1cf624")
 		(property "Reference" "U7"
-			(at 237.49 143.51 0)
+			(at 81.28 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7827,7 +7827,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 237.49 146.05 0)
+			(at 81.28 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7837,7 +7837,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
-			(at 237.49 153.67 0)
+			(at 81.28 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7848,7 +7848,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa2354.pdf"
-			(at 237.49 153.67 0)
+			(at 81.28 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7859,7 @@
 			)
 		)
 		(property "Description" "Dual High Speed CMOS Operational Amplifiers, SOIC-8"
-			(at 237.49 153.67 0)
+			(at 81.28 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8066,7 +8066,7 @@
 	(symbol
 		(lib_name "LM2904_5")
 		(lib_id "Amplifier_Operational:LM2904")
-		(at 217.17 152.4 0)
+		(at 60.96 175.26 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8076,7 +8076,7 @@
 		(dnp no)
 		(uuid "732092e0-d100-4173-b857-041c604c364f")
 		(property "Reference" "U6"
-			(at 219.964 149.352 0)
+			(at 63.754 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8086,7 +8086,7 @@
 			)
 		)
 		(property "Value" "TPH2502-VR"
-			(at 224.282 155.956 0)
+			(at 68.072 178.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8096,7 +8096,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
-			(at 217.17 152.4 0)
+			(at 60.96 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8107,7 +8107,7 @@
 			)
 		)
 		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
-			(at 217.17 152.4 0)
+			(at 60.96 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8118,7 +8118,7 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
-			(at 217.17 152.4 0)
+			(at 60.96 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8163,7 +8163,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 204.47 165.1 0)
+		(at 48.26 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8174,7 +8174,7 @@
 		(fields_autoplaced yes)
 		(uuid "77a3c1b1-f4ef-49f2-9704-83f1367be28e")
 		(property "Reference" "#PWR024"
-			(at 204.47 171.45 0)
+			(at 48.26 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8185,7 +8185,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 170.18 0)
+			(at 48.26 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8196,7 +8196,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 165.1 0)
+			(at 48.26 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8207,7 +8207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 165.1 0)
+			(at 48.26 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8218,7 +8218,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 165.1 0)
+			(at 48.26 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8800,7 +8800,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 181.61 165.1 0)
+		(at 25.4 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8811,7 +8811,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4108c56-05d3-4cf4-a1bb-fd0ebccf98be")
 		(property "Reference" "#PWR013"
-			(at 181.61 171.45 0)
+			(at 25.4 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8822,7 +8822,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 181.61 170.18 0)
+			(at 25.4 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8833,7 +8833,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 165.1 0)
+			(at 25.4 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8844,7 +8844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 165.1 0)
+			(at 25.4 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8855,7 +8855,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 181.61 165.1 0)
+			(at 25.4 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9237,7 +9237,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 204.47 152.4 0)
+		(at 48.26 175.26 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9247,7 +9247,7 @@
 		(dnp no)
 		(uuid "bf0d0352-ab11-4c11-9ef3-dd5bb86e6a66")
 		(property "Reference" "U4"
-			(at 207.264 143.256 0)
+			(at 51.054 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9257,7 +9257,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 204.47 146.05 0)
+			(at 48.26 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9268,7 +9268,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 152.4 0)
+			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9279,7 +9279,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 204.47 152.4 0)
+			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9290,7 +9290,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 204.47 152.4 0)
+			(at 48.26 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9525,7 +9525,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 181.61 146.05 0)
+		(at 25.4 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9536,7 +9536,7 @@
 		(fields_autoplaced yes)
 		(uuid "dceb4165-c495-420c-826b-e015818d6cb6")
 		(property "Reference" "#PWR029"
-			(at 181.61 149.86 0)
+			(at 25.4 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9547,7 +9547,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 181.61 140.97 0)
+			(at 25.4 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9557,7 +9557,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 146.05 0)
+			(at 25.4 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9568,7 +9568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 146.05 0)
+			(at 25.4 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9579,7 +9579,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 181.61 146.05 0)
+			(at 25.4 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
