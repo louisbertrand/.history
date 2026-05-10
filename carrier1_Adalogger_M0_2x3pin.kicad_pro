@@ -428,6 +428,10 @@
     [
       "88770d12-3bb1-4a9e-9e11-3b2129bffdad",
       "Root"
+    ],
+    [
+      "e6f2fc54-6a9e-41c2-9a3e-8759e268e1d2",
+      "READOUT1"
     ]
   ],
   "text_variables": {},
