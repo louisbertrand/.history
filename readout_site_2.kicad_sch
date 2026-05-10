@@ -1607,7 +1607,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "R1 POPULATED"
+	(text "R1 REMOVED"
 		(exclude_from_sim no)
 		(at 81.661 75.692 0)
 		(effects
