@@ -2509,7 +2509,7 @@
 	)
 	(text "READOUT SITE 1"
 		(exclude_from_sim no)
-		(at 51.308 98.298 0)
+		(at 124.968 29.718 0)
 		(effects
 			(font
 				(size 3.81 3.81)
@@ -2711,7 +2711,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 107.95) (xy 55.88 107.95)
+			(xy 123.19 39.37) (xy 129.54 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2781,7 +2781,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 118.11) (xy 55.88 118.11)
+			(xy 123.19 49.53) (xy 129.54 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2841,7 +2841,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 105.41) (xy 55.88 105.41)
+			(xy 123.19 36.83) (xy 129.54 36.83)
 		)
 		(stroke
 			(width 0)
@@ -2961,7 +2961,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 123.19) (xy 64.77 123.19)
+			(xy 123.19 54.61) (xy 138.43 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3021,7 +3021,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 110.49) (xy 58.42 111.76)
+			(xy 132.08 41.91) (xy 132.08 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3091,7 +3091,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 110.49) (xy 58.42 110.49)
+			(xy 123.19 41.91) (xy 132.08 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3161,7 +3161,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 120.65) (xy 55.88 120.65)
+			(xy 123.19 52.07) (xy 129.54 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3583,7 +3583,7 @@
 	)
 	(global_label "+BIAS"
 		(shape input)
-		(at 55.88 118.11 0)
+		(at 129.54 49.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3593,7 +3593,7 @@
 		)
 		(uuid "0853bca8-8edd-49bb-bf03-973e586d03bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.6105 118.11 0)
+			(at 138.2705 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3703,7 +3703,7 @@
 	)
 	(global_label "FAST"
 		(shape input)
-		(at 55.88 105.41 0)
+		(at 129.54 36.83 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3713,7 +3713,7 @@
 		)
 		(uuid "64275674-4402-4916-9630-53af9c3272f5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.2195 105.41 0)
+			(at 136.8795 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3727,7 +3727,7 @@
 	)
 	(global_label "TEMP"
 		(shape input)
-		(at 55.88 120.65 0)
+		(at 129.54 52.07 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3737,7 +3737,7 @@
 		)
 		(uuid "925faf43-26a6-4366-bbce-93fb80a2efe5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.7032 120.65 0)
+			(at 137.3632 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3751,7 +3751,7 @@
 	)
 	(global_label "ANODE"
 		(shape input)
-		(at 55.88 107.95 0)
+		(at 129.54 39.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3761,7 +3761,7 @@
 		)
 		(uuid "dd64aa82-73c2-4f21-b940-ad46a2e61cad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.0338 107.95 0)
+			(at 138.6938 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,7 +4204,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 111.76 0)
+		(at 132.08 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4214,7 +4214,7 @@
 		(dnp no)
 		(uuid "20461ab4-26aa-4e41-ba12-d0f9598c7066")
 		(property "Reference" "#PWR011"
-			(at 58.42 118.11 0)
+			(at 132.08 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4225,7 +4225,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 116.078 0)
+			(at 132.08 47.498 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4236,7 +4236,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 111.76 0)
+			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,7 +4247,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 111.76 0)
+			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4258,7 +4258,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 111.76 0)
+			(at 132.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4812,7 +4812,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at 44.45 107.95 0)
+		(at 118.11 39.37 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4824,7 +4824,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f97cfaf-f977-4082-b78f-0bc0a96febff")
 		(property "Reference" "J1"
-			(at 43.18 106.6799 0)
+			(at 116.84 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4835,7 +4835,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Socket"
-			(at 43.18 109.2199 0)
+			(at 116.84 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4846,7 +4846,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 44.45 107.95 0)
+			(at 118.11 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,7 +4857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 107.95 0)
+			(at 118.11 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4868,7 +4868,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 44.45 107.95 0)
+			(at 118.11 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,7 +5287,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at 44.45 120.65 0)
+		(at 118.11 52.07 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5299,7 +5299,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca08de26-98f4-4c61-836c-2c35beeeeb78")
 		(property "Reference" "J2"
-			(at 43.18 119.3799 0)
+			(at 116.84 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5310,7 +5310,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Socket"
-			(at 43.18 121.9199 0)
+			(at 116.84 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5321,7 +5321,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 44.45 120.65 0)
+			(at 118.11 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5332,7 +5332,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 120.65 0)
+			(at 118.11 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,7 +5343,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 44.45 120.65 0)
+			(at 118.11 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5452,7 +5452,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 64.77 123.19 270)
+		(at 138.43 54.61 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5463,7 +5463,7 @@
 		(fields_autoplaced yes)
 		(uuid "e40f32ba-a2ce-4c3f-92e3-3d478f29ef16")
 		(property "Reference" "#PWR07"
-			(at 60.96 123.19 0)
+			(at 134.62 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5474,7 +5474,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 68.58 123.1899 90)
+			(at 142.24 54.6099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5485,7 +5485,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 123.19 0)
+			(at 138.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5496,7 +5496,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 123.19 0)
+			(at 138.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5507,7 +5507,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 64.77 123.19 0)
+			(at 138.43 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
