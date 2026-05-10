@@ -1480,7 +1480,7 @@
 	)
 	(text "(READOUT1 PCB WITHOUT SERIES RESISTOR)"
 		(exclude_from_sim no)
-		(at 101.854 40.386 0)
+		(at 103.886 27.178 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1491,7 +1491,7 @@
 	)
 	(text "READOUT 1 SITE 2"
 		(exclude_from_sim no)
-		(at 124.206 35.306 0)
+		(at 126.238 22.098 0)
 		(effects
 			(font
 				(size 3.81 3.81)
