@@ -4045,7 +4045,7 @@
 			)
 		)
 	)
-	(global_label "FAST1"
+	(global_label "FAST2"
 		(shape input)
 		(at 179.07 45.72 180)
 		(fields_autoplaced yes)
