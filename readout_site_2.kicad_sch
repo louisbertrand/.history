@@ -6311,7 +6311,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "1k0"
 			(at 91.694 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
