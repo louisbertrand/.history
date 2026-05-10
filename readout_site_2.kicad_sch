@@ -2995,7 +2995,7 @@
 		)
 		(uuid "b600e473-6188-4439-ac57-9ab1f7488ad0")
 	)
-	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.13 (right).\nReadout is from the anode with a transimpedance amp\nwith mid-supply biasing.\nThe TIA output is a negative going pulse.\nFAST output is a positive going pulse."
+	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.13 (right).\nReadout is from the anode with a transimpedance amp\nwith mid-supply biasing.\nThe TIA output (TP11) is a negative going pulse.\nFAST2 and TIAMPOUT1 outputs are positive going pulses."
 		(exclude_from_sim no)
 		(at 159.385 149.86 0)
 		(size 94.615 20.3044)
