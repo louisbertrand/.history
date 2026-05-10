@@ -3082,6 +3082,12 @@
 		(uuid "a8fa4779-0fc9-420e-a455-250abe95ddeb")
 	)
 	(junction
+		(at 123.19 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac6de5b4-1e58-4142-9065-bf4f8ffc9326")
+	)
+	(junction
 		(at 123.19 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3656,6 +3662,16 @@
 			(type default)
 		)
 		(uuid "c1ccb434-e6d0-467f-b7cd-8acab7113b40")
+	)
+	(wire
+		(pts
+			(xy 123.19 124.46) (xy 135.89 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8224ecf-a4b0-442c-9898-dfc05b0ae85a")
 	)
 	(wire
 		(pts
@@ -4440,7 +4456,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 144.78 121.92 90)
+		(at 139.7 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4450,7 +4466,7 @@
 		(dnp no)
 		(uuid "24391ade-88c4-4a47-9f79-f1252edd1363")
 		(property "Reference" "R27"
-			(at 145.034 119.634 90)
+			(at 139.954 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4460,7 +4476,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 144.78 124.206 90)
+			(at 139.7 126.746 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4470,7 +4486,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 144.78 123.698 90)
+			(at 139.7 126.238 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4481,7 +4497,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 121.92 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4492,7 +4508,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 144.78 121.92 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
