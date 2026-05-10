@@ -7744,6 +7744,7 @@
 		)
 		(property "Value" "OPA2354xxD"
 			(at 81.28 168.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
