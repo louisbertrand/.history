@@ -4348,7 +4348,7 @@
 		(dnp no)
 		(uuid "3560883e-ae31-42a8-ac47-2d40b833ca99")
 		(property "Reference" "TP2"
-			(at 130.048 25.908 90)
+			(at 128.778 25.654 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
