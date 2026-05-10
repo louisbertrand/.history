@@ -2893,6 +2893,12 @@
 		(uuid "9237938e-2556-4090-aea3-e4135dbb899c")
 	)
 	(junction
+		(at 215.9 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94ab40ec-ae0a-498d-8129-45b95bd9559c")
+	)
+	(junction
 		(at 175.26 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3048,7 +3054,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 49.53) (xy 218.44 49.53)
+			(xy 209.55 49.53) (xy 215.9 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3398,6 +3404,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 49.53) (xy 218.44 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4758c1e-8249-42b8-a467-ee935fb9b448")
+	)
+	(wire
+		(pts
 			(xy 135.89 95.25) (xy 137.16 95.25)
 		)
 		(stroke
@@ -3515,6 +3531,16 @@
 			(type default)
 		)
 		(uuid "f0a6c1a6-0016-451c-89e3-0ce80fe73031")
+	)
+	(wire
+		(pts
+			(xy 215.9 45.72) (xy 215.9 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f13c2870-4353-4e97-bf08-290ef4dbf70b")
 	)
 	(wire
 		(pts
@@ -5620,7 +5646,7 @@
 		(dnp no)
 		(uuid "a3b9c17b-0e1c-4198-b386-3d48e9505e18")
 		(property "Reference" "TP3"
-			(at 213.106 41.148 0)
+			(at 215.9 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
