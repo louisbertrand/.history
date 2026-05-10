@@ -2847,7 +2847,7 @@
 	(text_box "READOUT SITE 1 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.5-B.\nBoth outputs are positive going pulses."
 		(exclude_from_sim no)
 		(at 60.325 156.21 0)
-		(size 35.56 14.1714)
+		(size 35.56 29.5052)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2858,7 +2858,7 @@
 		)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.905 1.905)
 			)
 			(justify left top)
 		)
