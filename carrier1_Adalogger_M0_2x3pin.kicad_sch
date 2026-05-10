@@ -6377,7 +6377,7 @@
 				)
 			)
 		)
-		(property "Value" "TPH2502-VR"
+		(property "Value" "OPA2354xxD"
 			(at 57.912 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7035,7 +7035,7 @@
 				)
 			)
 		)
-		(property "Value" "TPH2502-VR"
+		(property "Value" "OPA2354xxD"
 			(at 92.71 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
