@@ -4028,7 +4028,7 @@
 			)
 		)
 	)
-	(global_label "ANODE"
+	(global_label "ANODE1"
 		(shape input)
 		(at 134.62 40.64 0)
 		(fields_autoplaced yes)
@@ -4040,7 +4040,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 143.7738 40.64 0)
+			(at 144.9833 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
