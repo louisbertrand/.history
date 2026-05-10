@@ -4723,7 +4723,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k0"
 			(at 86.36 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
