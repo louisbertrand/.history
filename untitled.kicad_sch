@@ -2586,6 +2586,12 @@
 		(uuid "5b59e1ed-8717-4502-af0c-f192457fb950")
 	)
 	(junction
+		(at 190.5 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d7ceedf-2572-4b8a-bdad-1bfa42c4e8c5")
+	)
+	(junction
 		(at 207.01 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2620,6 +2626,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca432e03-d9ac-4d87-ab0c-f6375641c14d")
+	)
+	(junction
+		(at 209.55 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9863b3f-3109-4560-922e-ec3666c1b7aa")
 	)
 	(junction
 		(at 151.13 120.65)
@@ -2815,7 +2827,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 30.48) (xy 209.55 41.91)
+			(xy 209.55 30.48) (xy 209.55 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2945,6 +2957,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 39.37) (xy 209.55 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8203d240-80f2-442b-bf3e-7167946350eb")
+	)
+	(wire
+		(pts
 			(xy 193.04 114.3) (xy 196.85 114.3)
 		)
 		(stroke
@@ -2975,7 +2997,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 40.64) (xy 190.5 40.64)
+			(xy 196.85 39.37) (xy 190.5 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3045,16 +3067,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 40.64) (xy 190.5 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adb3f721-e7cb-4ce8-aba6-81cb35dd50b3")
-	)
-	(wire
-		(pts
 			(xy 138.43 125.73) (xy 143.51 125.73)
 		)
 		(stroke
@@ -3075,16 +3087,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 49.53) (xy 209.55 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6a0b9bc-31f5-4199-89c8-fa76e949ac37")
-	)
-	(wire
-		(pts
 			(xy 186.69 58.42) (xy 186.69 59.69)
 		)
 		(stroke
@@ -3095,7 +3097,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 40.64) (xy 209.55 40.64)
+			(xy 204.47 39.37) (xy 209.55 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3115,16 +3117,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 40.64) (xy 209.55 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf1be36d-bd27-41aa-9259-a932909cf7cd")
-	)
-	(wire
-		(pts
 			(xy 189.23 114.3) (xy 189.23 120.65)
 		)
 		(stroke
@@ -3135,13 +3127,13 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 41.91) (xy 190.5 49.53)
+			(xy 190.5 39.37) (xy 190.5 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dff4aea5-2fff-46ef-a87d-7b81bdf98ac6")
+		(uuid "d59e9068-8229-49f5-acf3-c357ca118bc7")
 	)
 	(wire
 		(pts
@@ -3255,7 +3247,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 30.48) (xy 190.5 41.91)
+			(xy 190.5 30.48) (xy 190.5 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5961,7 +5953,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 200.66 40.64 90)
+		(at 200.66 39.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5971,7 +5963,7 @@
 		(dnp no)
 		(uuid "f4ca0d05-16d4-440e-9b30-fb10819f092e")
 		(property "Reference" "R11"
-			(at 201.676 38.354 90)
+			(at 201.676 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5981,7 +5973,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 200.66 42.926 90)
+			(at 200.66 41.656 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5991,7 +5983,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 200.66 42.418 90)
+			(at 200.66 41.148 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,7 +5994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 40.64 0)
+			(at 200.66 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6013,7 +6005,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 200.66 40.64 0)
+			(at 200.66 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
