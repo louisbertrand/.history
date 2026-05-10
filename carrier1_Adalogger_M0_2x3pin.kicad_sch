@@ -4974,7 +4974,7 @@
 	)
 	(text "BIAS VOLTAGE"
 		(exclude_from_sim no)
-		(at 128.016 106.934 0)
+		(at 142.494 106.172 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5297,7 +5297,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 124.46) (xy 151.13 124.46)
+			(xy 146.05 124.46) (xy 151.13 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6153,7 +6153,7 @@
 	)
 	(global_label "~{BIASSHDN}"
 		(shape input)
-		(at 140.97 124.46 180)
+		(at 146.05 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6163,7 +6163,7 @@
 		)
 		(uuid "773f744f-3add-481f-a276-136c5da2a867")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.6714 124.46 0)
+			(at 133.7514 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
