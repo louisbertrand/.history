@@ -1469,11 +1469,12 @@
 	)
 	(text "READOUT 1\nR1 REMOVED"
 		(exclude_from_sim no)
-		(at 81.661 75.692 0)
+		(at 65.278 33.02 0)
 		(effects
 			(font
 				(size 2.54 2.54)
 			)
+			(justify left)
 		)
 		(uuid "466de511-b572-4142-819e-ae5d2999e14c")
 	)
