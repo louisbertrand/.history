@@ -3022,12 +3022,6 @@
 		(uuid "006ab290-2bf4-4a3b-b1c1-49682ae6855a")
 	)
 	(junction
-		(at 123.19 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04007b2a-09ff-4fcf-8106-19c0847526ad")
-	)
-	(junction
 		(at 144.78 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3038,6 +3032,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a17dd6c-127c-449d-8767-345b12dee672")
+	)
+	(junction
+		(at 162.56 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a6077d6-c929-4dcc-92a8-f8e4e0891d68")
 	)
 	(junction
 		(at 99.06 127)
@@ -3056,6 +3056,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a265f4e-890e-4b89-9adc-ee3a4ef15a9b")
+	)
+	(junction
+		(at 123.19 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f93939a-cd42-476e-9769-959587f8a769")
 	)
 	(junction
 		(at 234.95 45.72)
@@ -3373,6 +3379,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 109.22) (xy 165.1 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4c007d-ecca-486c-8d50-ab9addfe57a7")
+	)
+	(wire
+		(pts
 			(xy 101.6 106.68) (xy 101.6 114.3)
 		)
 		(stroke
@@ -3383,7 +3399,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 106.68) (xy 127 106.68)
+			(xy 123.19 106.68) (xy 125.73 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6174,7 +6190,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 132.08 106.68 180)
+		(at 130.81 106.68 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6184,7 +6200,7 @@
 		(dnp no)
 		(uuid "b951e9cc-ee01-4890-91b4-e4a428c054f1")
 		(property "Reference" "TP11"
-			(at 131.572 103.886 0)
+			(at 130.302 103.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6194,7 +6210,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 131.445 104.14 0)
+			(at 130.175 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6205,7 +6221,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 132.08 106.68 0)
+			(at 130.81 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6216,7 +6232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 106.68 0)
+			(at 130.81 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6227,7 +6243,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 132.08 106.68 0)
+			(at 130.81 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
