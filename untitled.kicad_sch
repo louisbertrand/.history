@@ -2697,7 +2697,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 43.18) (xy 134.62 43.18)
+			(xy 125.73 43.18) (xy 129.54 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2707,7 +2707,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 40.64) (xy 132.08 40.64)
+			(xy 125.73 40.64) (xy 134.62 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3047,7 +3047,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 38.1) (xy 132.08 38.1)
+			(xy 125.73 38.1) (xy 134.62 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3177,7 +3177,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 43.18) (xy 134.62 44.45)
+			(xy 129.54 43.18) (xy 129.54 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3637,7 +3637,7 @@
 	)
 	(global_label "ANODE"
 		(shape input)
-		(at 132.08 40.64 0)
+		(at 134.62 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3647,7 +3647,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 141.2338 40.64 0)
+			(at 143.7738 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3733,7 +3733,7 @@
 	)
 	(global_label "FAST"
 		(shape input)
-		(at 132.08 38.1 0)
+		(at 134.62 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3743,7 +3743,7 @@
 		)
 		(uuid "d87ac735-3602-4cd6-b580-0cfea5db53db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.4195 38.1 0)
+			(at 141.9595 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4260,7 +4260,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 134.62 44.45 0)
+		(at 129.54 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4270,7 +4270,7 @@
 		(dnp no)
 		(uuid "3482e01f-ad7b-4914-95c7-8b6573214ef8")
 		(property "Reference" "#PWR011"
-			(at 134.62 50.8 0)
+			(at 129.54 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4281,7 +4281,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 48.768 0)
+			(at 129.54 48.768 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,7 +4292,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 44.45 0)
+			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4303,7 +4303,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 44.45 0)
+			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4314,7 +4314,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 44.45 0)
+			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
