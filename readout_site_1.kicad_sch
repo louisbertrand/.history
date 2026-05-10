@@ -4004,7 +4004,7 @@
 			)
 		)
 	)
-	(global_label "ANODE1"
+	(global_label "ANODE"
 		(shape input)
 		(at 106.68 106.68 180)
 		(fields_autoplaced yes)
@@ -4016,7 +4016,7 @@
 		)
 		(uuid "24647a0b-618f-40ad-8ba1-dad1942ac1da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.3167 106.68 0)
+			(at 97.5262 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4028,7 +4028,7 @@
 			)
 		)
 	)
-	(global_label "ANODE1"
+	(global_label "ANODE"
 		(shape input)
 		(at 134.62 40.64 0)
 		(fields_autoplaced yes)
@@ -4040,7 +4040,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.9833 40.64 0)
+			(at 143.7738 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +4100,7 @@
 			)
 		)
 	)
-	(global_label "FAST1"
+	(global_label "FAST"
 		(shape input)
 		(at 179.07 49.53 180)
 		(fields_autoplaced yes)
@@ -4112,7 +4112,7 @@
 		)
 		(uuid "80964f4f-8bc8-48e1-b26d-3de7cc4b44ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.521 49.53 0)
+			(at 171.7305 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4124,7 +4124,7 @@
 			)
 		)
 	)
-	(global_label "FAST1"
+	(global_label "FAST"
 		(shape input)
 		(at 134.62 38.1 0)
 		(fields_autoplaced yes)
@@ -4136,7 +4136,7 @@
 		)
 		(uuid "d87ac735-3602-4cd6-b580-0cfea5db53db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 143.169 38.1 0)
+			(at 141.9595 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5583,7 +5583,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA2354xxD"
+		(property "Value" "TPH2502-VR"
 			(at 135.382 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5994,7 +5994,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA2354xxD"
+		(property "Value" "TPH2502-VR"
 			(at 173.482 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
