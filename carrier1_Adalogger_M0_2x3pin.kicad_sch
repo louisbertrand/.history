@@ -5039,6 +5039,12 @@
 		(uuid "1d08fb2f-4059-4486-be0b-60ee648f85c6")
 	)
 	(junction
+		(at 189.23 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2063f3ea-fa78-4a47-a1da-5f1723ba8bf5")
+	)
+	(junction
 		(at 177.8 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5061,12 +5067,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f6fe775-8a23-4bfe-ab5b-4fefdce2f9e0")
-	)
-	(junction
-		(at 189.23 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6348b9b6-d8dd-4025-8f1d-6a4828c8818a")
 	)
 	(junction
 		(at 163.83 138.43)
@@ -5123,13 +5123,19 @@
 		(uuid "d21d57ca-33e1-4447-9c02-a37caf4d6ece")
 	)
 	(junction
+		(at 209.55 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d26a4ab1-9d7a-4c18-8d94-d51c6bf470ed")
+	)
+	(junction
 		(at 149.86 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1f6b894-be8d-428d-8d3f-fddff12c84c4")
 	)
 	(junction
-		(at 198.12 121.92)
+		(at 199.39 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e9024966-9130-4766-a54b-506739c3b7a7")
@@ -5139,12 +5145,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea011a2c-8d3b-49a5-b73d-fffc1284a7d1")
-	)
-	(junction
-		(at 209.55 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb89b915-d862-4eef-ada6-22326432cac8")
 	)
 	(wire
 		(pts
@@ -5178,7 +5178,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 121.92) (xy 198.12 121.92)
+			(xy 189.23 121.92) (xy 199.39 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5288,7 +5288,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 121.92) (xy 198.12 121.92)
+			(xy 209.55 121.92) (xy 199.39 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5578,7 +5578,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 124.46) (xy 198.12 121.92)
+			(xy 199.39 124.46) (xy 199.39 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5808,7 +5808,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 132.08) (xy 198.12 134.62)
+			(xy 199.39 132.08) (xy 199.39 134.62)
 		)
 		(stroke
 			(width 0)
@@ -8992,7 +8992,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 198.12 128.27 0)
+		(at 199.39 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9003,7 +9003,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6741ade-776f-41f4-a830-becd01d2c56f")
 		(property "Reference" "C1"
-			(at 201.93 126.1109 0)
+			(at 203.2 126.1109 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9014,7 +9014,7 @@
 			)
 		)
 		(property "Value" "1uf"
-			(at 201.93 128.6509 0)
+			(at 203.2 128.6509 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9025,7 +9025,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 199.0852 132.08 0)
+			(at 200.3552 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9036,7 +9036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 128.27 0)
+			(at 199.39 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9047,7 +9047,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 198.12 128.27 0)
+			(at 199.39 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9637,7 +9637,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 134.62 0)
+		(at 199.39 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9648,7 +9648,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed88c8b8-1e48-4660-9680-5c6c7da592f3")
 		(property "Reference" "#PWR04"
-			(at 198.12 140.97 0)
+			(at 199.39 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9659,7 +9659,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 139.7 0)
+			(at 199.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9670,7 +9670,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 134.62 0)
+			(at 199.39 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9681,7 +9681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 134.62 0)
+			(at 199.39 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9692,7 +9692,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.12 134.62 0)
+			(at 199.39 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
