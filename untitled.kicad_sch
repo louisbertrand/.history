@@ -2586,12 +2586,6 @@
 		(uuid "5b59e1ed-8717-4502-af0c-f192457fb950")
 	)
 	(junction
-		(at 190.5 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "734f70d4-7a6f-43f6-b880-0a3b901edbd7")
-	)
-	(junction
 		(at 207.01 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2620,12 +2614,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bcf5c0dd-c205-4765-94de-38b1dc0daf15")
-	)
-	(junction
-		(at 209.55 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c89098ac-06d7-4328-813c-ea074f7d8a85")
 	)
 	(junction
 		(at 190.5 49.53)
@@ -2827,7 +2815,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 34.29) (xy 209.55 41.91)
+			(xy 209.55 30.48) (xy 209.55 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2917,7 +2905,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 34.29) (xy 209.55 34.29)
+			(xy 204.47 30.48) (xy 209.55 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2987,7 +2975,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 41.91) (xy 190.5 41.91)
+			(xy 196.85 40.64) (xy 190.5 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3057,6 +3045,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 40.64) (xy 190.5 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb3f721-e7cb-4ce8-aba6-81cb35dd50b3")
+	)
+	(wire
+		(pts
 			(xy 138.43 125.73) (xy 143.51 125.73)
 		)
 		(stroke
@@ -3097,7 +3095,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 41.91) (xy 209.55 41.91)
+			(xy 204.47 40.64) (xy 209.55 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3114,6 +3112,16 @@
 			(type default)
 		)
 		(uuid "cdb3651d-4180-4973-bf90-3cb2b2466bf4")
+	)
+	(wire
+		(pts
+			(xy 209.55 40.64) (xy 209.55 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf1be36d-bd27-41aa-9259-a932909cf7cd")
 	)
 	(wire
 		(pts
@@ -3227,7 +3235,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 34.29) (xy 190.5 34.29)
+			(xy 196.85 30.48) (xy 190.5 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3247,7 +3255,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 34.29) (xy 190.5 41.91)
+			(xy 190.5 30.48) (xy 190.5 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3938,7 +3946,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 34.29 90)
+		(at 200.66 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3948,7 +3956,7 @@
 		(dnp no)
 		(uuid "18e17baf-8de2-4fd8-99f4-d240f3667a4b")
 		(property "Reference" "C5"
-			(at 200.66 30.48 90)
+			(at 200.66 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3958,7 +3966,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 197.358 36.322 90)
+			(at 197.358 32.512 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3968,7 +3976,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 33.3248 0)
+			(at 204.47 29.5148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3979,7 +3987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 34.29 0)
+			(at 200.66 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3990,7 +3998,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 200.66 34.29 0)
+			(at 200.66 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5953,7 +5961,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 200.66 41.91 90)
+		(at 200.66 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5963,7 +5971,7 @@
 		(dnp no)
 		(uuid "f4ca0d05-16d4-440e-9b30-fb10819f092e")
 		(property "Reference" "R11"
-			(at 201.676 39.624 90)
+			(at 201.676 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5973,7 +5981,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 200.66 44.196 90)
+			(at 200.66 42.926 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5983,7 +5991,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 200.66 43.688 90)
+			(at 200.66 42.418 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5994,7 +6002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 41.91 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6005,7 +6013,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 200.66 41.91 0)
+			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
