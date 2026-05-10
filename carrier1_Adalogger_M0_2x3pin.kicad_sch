@@ -9924,7 +9924,7 @@
 	)
 	(sheet
 		(at 27.305 84.455)
-		(size 42.545 19.685)
+		(size 81.28 19.685)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
