@@ -4951,7 +4951,7 @@
 		)
 		(uuid "2704d0ce-ae5d-4df8-8428-cedcb23e517c")
 	)
-	(text "(A7 Li-Poly) N.C."
+	(text "(RED LED) N.C."
 		(exclude_from_sim no)
 		(at 169.418 54.61 0)
 		(effects
