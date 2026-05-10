@@ -6187,10 +6187,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "eed86674-804a-4adb-a9c2-78d20af50176")
 		(property "Reference" "U4"
-			(at 226.06 40.64 0)
+			(at 226.822 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6200,7 +6199,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 226.06 43.18 0)
+			(at 228.6 53.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
