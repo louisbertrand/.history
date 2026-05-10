@@ -2580,12 +2580,6 @@
 		(uuid "54174ca8-ca5c-44fe-8821-64c71793658d")
 	)
 	(junction
-		(at 186.69 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b59e1ed-8717-4502-af0c-f192457fb950")
-	)
-	(junction
 		(at 190.5 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2626,6 +2620,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca432e03-d9ac-4d87-ab0c-f6375641c14d")
+	)
+	(junction
+		(at 186.69 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3a61166-666f-4989-aca0-e8abf854259b")
 	)
 	(junction
 		(at 209.55 39.37)
@@ -3137,7 +3137,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 49.53) (xy 186.69 49.53)
+			(xy 179.07 49.53) (xy 186.69 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3709,7 +3709,7 @@
 	)
 	(global_label "FAST"
 		(shape input)
-		(at 180.34 49.53 180)
+		(at 179.07 49.53 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3719,7 +3719,7 @@
 		)
 		(uuid "80964f4f-8bc8-48e1-b26d-3de7cc4b44ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.0005 49.53 0)
+			(at 171.7305 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
