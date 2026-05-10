@@ -7280,7 +7280,7 @@
 		(dnp no)
 		(uuid "5a7e9050-423d-4a37-90ca-2bacea954e9e")
 		(property "Reference" "U5"
-			(at 62.23 166.878 0)
+			(at 62.23 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
