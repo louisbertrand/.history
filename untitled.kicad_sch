@@ -6199,7 +6199,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 228.6 53.086 0)
+			(at 228.854 53.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
