@@ -2815,9 +2815,9 @@
 		)
 		(uuid "02a2182c-ef5a-4e16-b992-327f5a52c650")
 	)
-	(text "VOLTAGE AMPLIFIER"
+	(text "R1 POPULATED"
 		(exclude_from_sim no)
-		(at 59.436 104.394 0)
+		(at 83.566 76.962 0)
 		(effects
 			(font
 				(size 2.54 2.54)
