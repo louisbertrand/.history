@@ -3040,12 +3040,6 @@
 		(uuid "6727e04e-b646-4dae-8922-f1be51b1e92f")
 	)
 	(junction
-		(at 123.19 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d7db960-b582-4044-8c74-fa59472c292e")
-	)
-	(junction
 		(at 158.75 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3056,6 +3050,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ff3253b-69b6-4343-b31b-2a19fa34bab5")
+	)
+	(junction
+		(at 123.19 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86dbc5e0-383d-4930-bde2-e2ea180806f3")
 	)
 	(junction
 		(at 85.09 127)
@@ -3117,7 +3117,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 106.68) (xy 123.19 116.84)
+			(xy 123.19 106.68) (xy 123.19 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3327,7 +3327,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 116.84) (xy 123.19 116.84)
+			(xy 121.92 114.3) (xy 123.19 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3447,16 +3447,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 116.84) (xy 123.19 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82cdc887-654e-411f-af92-a1444f8b8134")
-	)
-	(wire
-		(pts
 			(xy 215.9 41.91) (xy 215.9 45.72)
 		)
 		(stroke
@@ -3494,6 +3484,16 @@
 			(type default)
 		)
 		(uuid "96d9c71e-0842-4300-9661-4026e1298876")
+	)
+	(wire
+		(pts
+			(xy 123.19 114.3) (xy 123.19 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d96d90-0f88-4c17-b5a2-99dc01671dca")
 	)
 	(wire
 		(pts
@@ -5119,7 +5119,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 118.11 116.84 90)
+		(at 118.11 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5129,7 +5129,7 @@
 		(dnp no)
 		(uuid "757d42c0-94f2-468a-a335-40b247fe933c")
 		(property "Reference" "R21"
-			(at 118.364 114.554 90)
+			(at 118.364 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5139,7 +5139,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 118.11 119.126 90)
+			(at 118.11 116.586 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5149,7 +5149,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 118.11 118.618 90)
+			(at 118.11 116.078 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5160,7 +5160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 116.84 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5171,7 +5171,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 118.11 116.84 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
