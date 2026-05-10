@@ -2941,12 +2941,6 @@
 		(uuid "e4c4de65-8b2f-445b-9540-f96789543a81")
 	)
 	(junction
-		(at 234.95 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5d23cbc-1ced-468e-acaf-6ecd92d7bbcd")
-	)
-	(junction
 		(at 190.5 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3050,7 +3044,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 49.53) (xy 234.95 49.53)
+			(xy 233.68 49.53) (xy 241.3 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3240,16 +3234,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 45.72) (xy 234.95 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f925ca3-2f19-41cd-bcfa-7bf4c64d5aa0")
-	)
-	(wire
-		(pts
 			(xy 204.47 30.48) (xy 209.55 30.48)
 		)
 		(stroke
@@ -3307,16 +3291,6 @@
 			(type default)
 		)
 		(uuid "850edff2-a191-4de0-a1c4-7ad176e29f59")
-	)
-	(wire
-		(pts
-			(xy 234.95 49.53) (xy 241.3 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "852e50bc-1ec7-42aa-ae82-09217211d6e1")
 	)
 	(wire
 		(pts
@@ -5654,83 +5628,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 234.95 40.64 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9c6c9664-4c76-4e23-8dfe-e36d5b35c8cb")
-		(property "Reference" "TP4"
-			(at 234.95 39.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 232.41 41.275 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 234.95 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 234.95 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "80ca24f6-a15c-4ccb-a786-9b481f791b3a")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
