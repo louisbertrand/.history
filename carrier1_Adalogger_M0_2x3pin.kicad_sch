@@ -7270,7 +7270,7 @@
 	(symbol
 		(lib_name "LM2904_1")
 		(lib_id "Amplifier_Operational:LM2904")
-		(at 85.09 151.13 0)
+		(at 62.23 175.26 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7280,7 +7280,7 @@
 		(dnp no)
 		(uuid "5a7e9050-423d-4a37-90ca-2bacea954e9e")
 		(property "Reference" "U5"
-			(at 87.884 148.082 0)
+			(at 62.23 166.878 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7290,7 +7290,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 88.9 156.21 0)
+			(at 66.04 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7301,7 +7301,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
-			(at 85.09 151.13 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7312,7 +7312,7 @@
 			)
 		)
 		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
-			(at 85.09 151.13 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7323,7 +7323,7 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
-			(at 85.09 151.13 0)
+			(at 62.23 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
