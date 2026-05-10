@@ -3209,7 +3209,7 @@
 		(dnp no)
 		(uuid "685edaec-d0ed-478a-a5f8-e9ac65bc5be8")
 		(property "Reference" "U7"
-			(at 187.198 147.574 0)
+			(at 187.452 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3219,7 +3219,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 190.754 144.526 0)
+			(at 190.754 145.034 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
