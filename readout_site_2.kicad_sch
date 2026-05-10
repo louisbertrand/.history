@@ -6022,7 +6022,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k0"
 			(at 133.35 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
