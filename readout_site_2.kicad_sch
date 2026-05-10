@@ -2193,7 +2193,7 @@
 			)
 		)
 	)
-	(global_label "FAST"
+	(global_label "FAST2"
 		(shape input)
 		(at 129.54 44.45 0)
 		(fields_autoplaced yes)
@@ -2205,7 +2205,7 @@
 		)
 		(uuid "a6689f3a-4f77-4c62-a391-85dbf4576e58")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.8795 44.45 0)
+			(at 138.089 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
