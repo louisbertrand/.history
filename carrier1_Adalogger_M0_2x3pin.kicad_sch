@@ -4775,6 +4775,12 @@
 		(uuid "4d37d91b-3660-493e-8eda-3591c371af2e")
 	)
 	(junction
+		(at 25.4 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "545f8889-04e5-44a1-9544-c12e19ddb687")
+	)
+	(junction
 		(at 62.23 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4803,12 +4809,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "706ac40f-1b7f-4205-841c-958d09a17071")
-	)
-	(junction
-		(at 25.4 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7c9c7ef6-a8cc-4123-85d3-cdf998e1d559")
 	)
 	(junction
 		(at 97.79 106.68)
@@ -5098,7 +5098,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 161.29) (xy 25.4 172.72)
+			(xy 25.4 161.29) (xy 25.4 167.64)
 		)
 		(stroke
 			(width 0)
@@ -5455,6 +5455,16 @@
 			(type default)
 		)
 		(uuid "8daff6f7-46cc-4891-b473-1e67608edbad")
+	)
+	(wire
+		(pts
+			(xy 25.4 182.88) (xy 25.4 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f570ea5-3bea-45c7-91fe-cb3aecc5d26e")
 	)
 	(wire
 		(pts
@@ -7118,7 +7128,7 @@
 	(symbol
 		(lib_name "LM2904_2")
 		(lib_id "Amplifier_Operational:LM2904")
-		(at 27.94 180.34 0)
+		(at 27.94 175.26 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7128,7 +7138,7 @@
 		(dnp no)
 		(uuid "518573d4-3c86-4ff5-ad38-a1eeec167ac7")
 		(property "Reference" "U2"
-			(at 28.194 180.594 0)
+			(at 28.194 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7138,7 +7148,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 34.798 180.086 0)
+			(at 34.798 175.006 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7149,7 +7159,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
-			(at 27.94 180.34 0)
+			(at 27.94 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7160,7 +7170,7 @@
 			)
 		)
 		(property "Datasheet" "https://static.3peak.com/res/doc/ds/Datasheet_TPH2501-TPH2502-TPH2503-TPH2504.pdf"
-			(at 27.94 180.34 0)
+			(at 27.94 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7171,7 +7181,7 @@
 			)
 		)
 		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
-			(at 27.94 180.34 0)
+			(at 27.94 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
