@@ -3527,6 +3527,16 @@
 		)
 		(uuid "77d350d5-5a2e-4b7d-8d0e-55af4db050f7")
 	)
+	(polyline
+		(pts
+			(xy 81.915 80.01) (xy 81.915 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7824f1c9-ccd4-4923-825e-f1bc9c45fae2")
+	)
 	(wire
 		(pts
 			(xy 144.78 109.22) (xy 144.78 115.57)
