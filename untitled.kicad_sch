@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e52bf4e0-20b2-4a5e-9342-ad21886d557c")
+	(paper "USLetter")
+	(title_block
+		(title "Carrier 1 Feather M0 Adaloggger")
+		(rev "A")
+		(comment 1 "BSD 2-Clause Licence")
+		(comment 2 "Louis Bertrand")
+	)
+	(lib_symbols)
+)
