@@ -1510,7 +1510,7 @@
 	)
 	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.5-C.\nReadout is from the cathode with a series resistor\nbetween +VBIAS and cathode.\nCathode is a negative going pulse.\nFAST output is a positive going pulse."
 		(exclude_from_sim no)
-		(at 159.385 154.305 0)
+		(at 159.385 149.86 0)
 		(size 94.615 20.3044)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
