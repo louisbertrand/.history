@@ -4562,7 +4562,7 @@
 			)
 		)
 	)
-	(global_label "+BIAS"
+	(global_label "MINUSBIAS"
 		(shape input)
 		(at 50.8 158.75 0)
 		(fields_autoplaced yes)
@@ -4574,7 +4574,7 @@
 		)
 		(uuid "f7609b79-cb16-4c35-a4d8-88c180e7e921")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.5305 158.75 0)
+			(at 63.8848 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
