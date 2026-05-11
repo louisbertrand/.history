@@ -10103,7 +10103,7 @@
 		)
 	)
 	(sheet
-		(at 25.4 45.72)
+		(at 25.4 44.45)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10119,7 +10119,7 @@
 		)
 		(uuid "e6c86dbb-d107-4a83-a49f-67010ed495f4")
 		(property "Sheetname" "READOUT_SITE_2"
-			(at 25.4 45.0084 0)
+			(at 25.4 43.7384 0)
 			(show_name yes)
 			(do_not_autoplace no)
 			(effects
@@ -10130,7 +10130,7 @@
 			)
 		)
 		(property "Sheetfile" "readout_site_2.kicad_sch"
-			(at 25.4 59.0046 0)
+			(at 25.4 57.7346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
