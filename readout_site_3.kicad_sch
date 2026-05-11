@@ -4446,7 +4446,7 @@
 			)
 		)
 	)
-	(global_label "+BIAS"
+	(global_label "CATHODE3"
 		(shape input)
 		(at 129.54 57.15 0)
 		(fields_autoplaced yes)
@@ -4458,7 +4458,7 @@
 		)
 		(uuid "56b6c144-43f6-42de-8fb8-8a5e994753c0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.2705 57.15 0)
+			(at 142.1409 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
