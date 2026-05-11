@@ -3166,6 +3166,16 @@
 		)
 		(uuid "896b6c76-75db-437f-9030-f37fb65278b7")
 	)
+	(text "(FROM BENCH SUPPLY)"
+		(exclude_from_sim no)
+		(at 53.086 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b66f5a4a-b15c-4fd0-8ee5-8d1fcca17098")
+	)
 	(text "TRANSIMPEDANCE AMP"
 		(exclude_from_sim no)
 		(at 107.188 98.298 0)
