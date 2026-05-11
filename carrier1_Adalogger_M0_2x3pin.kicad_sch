@@ -8948,16 +8948,16 @@
 			)
 		)
 		(pin "2"
-			(uuid "525854e6-8e1a-4a97-a446-e85053faec7e")
+			(uuid "525854e6-8e1a-4a97-a446-e85053faec7f")
 		)
 		(pin "3"
-			(uuid "4cc8162b-e14e-42ee-b85e-2797ec625ed2")
+			(uuid "4cc8162b-e14e-42ee-b85e-2797ec625ed3")
 		)
 		(pin "5"
-			(uuid "8b716d80-5ccb-4caa-8b64-32e83d1b6176")
+			(uuid "8b716d80-5ccb-4caa-8b64-32e83d1b6177")
 		)
 		(pin "6"
-			(uuid "73e1866b-4fc0-46be-8c4a-5a8e1f332261")
+			(uuid "73e1866b-4fc0-46be-8c4a-5a8e1f332262")
 		)
 		(pin "4"
 			(uuid "bf197017-6846-4cd6-b623-4551a3c0e738")
@@ -8966,10 +8966,10 @@
 			(uuid "d9de9821-6b67-420c-8c58-a23d2e057d25")
 		)
 		(pin "7"
-			(uuid "43841bc4-776d-4748-ab67-d93cb8d9b177")
+			(uuid "43841bc4-776d-4748-ab67-d93cb8d9b178")
 		)
 		(pin "1"
-			(uuid "7b3896db-7a56-4f88-a69c-bb4f6086f194")
+			(uuid "7b3896db-7a56-4f88-a69c-bb4f6086f195")
 		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
