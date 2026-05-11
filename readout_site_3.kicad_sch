@@ -2987,7 +2987,7 @@
 	)
 	(text "READOUT 2 TBD"
 		(exclude_from_sim no)
-		(at 65.024 35.052 0)
+		(at 95.504 76.2 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -3832,7 +3832,7 @@
 		(uuid "fd2a8be0-553a-406e-b399-cb6d9bb2f26f")
 	)
 	(image
-		(at 55.88 66.04)
+		(at 50.165 40.64)
 		(uuid "41129d47-a64d-4f33-b382-6fcf879fb86e")
 		(data "iVBORw0KGgoAAAANSUhEUgAAA2MAAAKICAIAAAByp7WrAAAAA3NCSVQICAjb4U/gAAAAGXRFWHRT"
 			"b2Z0d2FyZQBnbm9tZS1zY3JlZW5zaG907wO/PgAAIABJREFUeJzt3U9oXGfeL/iToWHgTW+C553O"
