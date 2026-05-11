@@ -4502,7 +4502,7 @@
 			)
 		)
 	)
-	(global_label "TIAMPOUT1"
+	(global_label "TIAMPOUT3"
 		(shape input)
 		(at 168.91 121.92 0)
 		(fields_autoplaced yes)
