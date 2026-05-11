@@ -3126,7 +3126,7 @@
 	)
 	(text "READOUT 1\nR1 REMOVED"
 		(exclude_from_sim no)
-		(at 65.278 33.02 0)
+		(at 66.294 26.416 0)
 		(effects
 			(font
 				(size 2.54 2.54)
