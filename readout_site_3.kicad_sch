@@ -2996,7 +2996,7 @@
 		)
 		(uuid "34d91fa3-ce77-4892-a8a9-9403a236338d")
 	)
-	(text "(READOUT1 PCB WITHOUT SERIES RESISTOR AND CAPACITOR)"
+	(text "(READOUT2 PCB. NO SERIES RESISTOR.)"
 		(exclude_from_sim no)
 		(at 103.886 27.178 0)
 		(effects
