@@ -6049,7 +6049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c61a2c33-0ccd-4636-91cc-f3cd7fdae407")
-		(property "Reference" "R34"
+		(property "Reference" "R32"
 			(at 153.924 108.204 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6111,7 +6111,7 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/54ec545c-277c-4c5b-a3bd-8ae8e0b203e3"
-					(reference "R34")
+					(reference "R32")
 					(unit 1)
 				)
 			)
