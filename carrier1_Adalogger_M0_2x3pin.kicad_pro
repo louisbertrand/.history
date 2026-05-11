@@ -416,7 +416,7 @@
         "uuid": "88770d12-3bb1-4a9e-9e11-3b2129bffdad"
       }
     ],
-    "used_designators": "U8-10,TP13-18,R28-36,J5-7,C12,C14-16,#PWR35-43",
+    "used_designators": "U8-10,TP13-18,R28-36,J5-7,C12,C14-16,#PWR35-45",
     "variants": []
   },
   "sheets": [
@@ -431,6 +431,10 @@
     [
       "e6c86dbb-d107-4a83-a49f-67010ed495f4",
       "READOUT_SITE_2"
+    ],
+    [
+      "54ec545c-277c-4c5b-a3bd-8ae8e0b203e3",
+      "READOUT_SITE_3"
     ]
   ],
   "text_variables": {},
