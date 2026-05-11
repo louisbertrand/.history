@@ -3261,12 +3261,6 @@
 		(uuid "47b002ff-d772-4b44-bb7f-1761e58c7213")
 	)
 	(junction
-		(at 139.7 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "489d5659-c2dd-4b79-8d9b-1a7b362c76d4")
-	)
-	(junction
 		(at 162.56 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3344,7 +3338,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 129.54) (xy 129.54 129.54)
+			(xy 128.27 147.32) (xy 129.54 147.32)
 		)
 		(stroke
 			(width 0)
@@ -3424,17 +3418,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 129.54) (xy 146.05 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dc30d47-6214-4f9f-ad07-4b3816434452")
-	)
-	(wire
-		(pts
-			(xy 139.7 139.7) (xy 139.7 140.97)
+			(xy 139.7 157.48) (xy 139.7 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3834,7 +3818,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 129.54) (xy 139.7 132.08)
+			(xy 139.7 147.32) (xy 139.7 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3964,7 +3948,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 129.54) (xy 139.7 129.54)
+			(xy 137.16 147.32) (xy 139.7 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4622,7 +4606,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 128.27 129.54 90)
+		(at 128.27 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4633,7 +4617,7 @@
 		(fields_autoplaced yes)
 		(uuid "02077656-c609-407e-bcda-a6c7aaa43092")
 		(property "Reference" "#PWR038"
-			(at 132.08 129.54 0)
+			(at 132.08 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4644,7 +4628,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 124.46 129.5399 90)
+			(at 124.46 147.3199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4655,7 +4639,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 129.54 0)
+			(at 128.27 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4666,7 +4650,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 129.54 0)
+			(at 128.27 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4677,7 +4661,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 128.27 129.54 0)
+			(at 128.27 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5255,7 +5239,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 135.89 180)
+		(at 139.7 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5265,7 +5249,7 @@
 		(dnp no)
 		(uuid "5f8ee5af-3fa0-4b61-818c-e775facf45d3")
 		(property "Reference" "R33"
-			(at 137.414 135.636 90)
+			(at 137.414 153.416 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5275,7 +5259,7 @@
 			)
 		)
 		(property "Value" "1k0"
-			(at 141.986 135.89 90)
+			(at 141.986 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5285,7 +5269,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 141.478 135.89 90)
+			(at 141.478 153.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5296,7 +5280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 135.89 0)
+			(at 139.7 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5307,7 +5291,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 139.7 135.89 0)
+			(at 139.7 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7188,7 +7172,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 140.97 0)
+		(at 139.7 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7198,7 +7182,7 @@
 		(dnp no)
 		(uuid "ef16ba40-df12-496c-b597-a36069d012a9")
 		(property "Reference" "#PWR041"
-			(at 139.7 147.32 0)
+			(at 139.7 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7209,7 +7193,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 145.288 0)
+			(at 139.7 163.068 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +7204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 140.97 0)
+			(at 139.7 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +7215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 140.97 0)
+			(at 139.7 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,7 +7226,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 140.97 0)
+			(at 139.7 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7266,7 +7250,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 133.35 129.54 270)
+		(at 133.35 147.32 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7276,7 +7260,7 @@
 		(dnp no)
 		(uuid "f3b81f68-86ef-436c-bfad-99763c17db87")
 		(property "Reference" "R31"
-			(at 133.096 131.826 90)
+			(at 133.096 149.606 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7286,7 +7270,7 @@
 			)
 		)
 		(property "Value" "1k0"
-			(at 133.35 127.254 90)
+			(at 133.35 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7296,7 +7280,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 133.35 127.762 90)
+			(at 133.35 145.542 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7307,7 +7291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 129.54 0)
+			(at 133.35 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7318,7 +7302,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 133.35 129.54 0)
+			(at 133.35 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
