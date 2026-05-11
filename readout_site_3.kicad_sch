@@ -2985,7 +2985,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "READOUT 2 TBD"
+	(text "READOUT 2\nNEGATIVE BIAS"
 		(exclude_from_sim no)
 		(at 95.504 76.2 0)
 		(effects
