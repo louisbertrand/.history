@@ -3124,9 +3124,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "READOUT 1\nR1 REMOVED\nC1 REMOVED"
+	(text "READOUT 2 TBD"
 		(exclude_from_sim no)
-		(at 66.294 26.416 0)
+		(at 65.024 35.052 0)
 		(effects
 			(font
 				(size 2.54 2.54)
