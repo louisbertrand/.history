@@ -5013,16 +5013,16 @@
 		(uuid "9614a2bf-a45c-4855-a7cd-3c95e45b95e4")
 	)
 	(junction
-		(at 59.69 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98cad920-5190-4ec8-82d3-04b6a08af03e")
-	)
-	(junction
 		(at 161.29 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a151d988-c64f-42b4-8afd-249a35fbcf55")
+	)
+	(junction
+		(at 59.69 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aef29a53-1687-4731-9cc6-1cde90d0d7d3")
 	)
 	(junction
 		(at 48.26 161.29)
@@ -5442,7 +5442,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 161.29) (xy 59.69 161.29)
+			(xy 69.85 161.29) (xy 59.69 161.29)
 		)
 		(stroke
 			(width 0)
@@ -5722,7 +5722,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 168.91) (xy 78.74 161.29)
+			(xy 69.85 168.91) (xy 69.85 161.29)
 		)
 		(stroke
 			(width 0)
@@ -5922,7 +5922,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 184.15) (xy 78.74 187.96)
+			(xy 69.85 184.15) (xy 69.85 187.96)
 		)
 		(stroke
 			(width 0)
@@ -5992,7 +5992,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 161.29) (xy 48.26 161.29)
+			(xy 48.26 161.29) (xy 59.69 161.29)
 		)
 		(stroke
 			(width 0)
@@ -7193,7 +7193,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 187.96 0)
+		(at 69.85 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7204,7 +7204,7 @@
 		(fields_autoplaced yes)
 		(uuid "342bbc05-e51b-428d-8609-d482f9b9a2e5")
 		(property "Reference" "#PWR032"
-			(at 78.74 194.31 0)
+			(at 69.85 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7215,7 +7215,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 193.04 0)
+			(at 69.85 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7226,7 +7226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 187.96 0)
+			(at 69.85 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7237,7 +7237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 187.96 0)
+			(at 69.85 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7248,7 +7248,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 187.96 0)
+			(at 69.85 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7870,7 +7870,7 @@
 	(symbol
 		(lib_name "OPA2356xxD_1")
 		(lib_id "Amplifier_Operational:OPA2356xxD")
-		(at 81.28 176.53 0)
+		(at 72.39 176.53 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7881,7 +7881,7 @@
 		(fields_autoplaced yes)
 		(uuid "619c2c7b-85e1-4d2a-ae0b-ab010b1cf624")
 		(property "Reference" "U7"
-			(at 81.28 166.37 0)
+			(at 72.39 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7891,7 +7891,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 81.28 168.91 0)
+			(at 72.39 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7902,7 +7902,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
-			(at 81.28 176.53 0)
+			(at 72.39 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7913,7 +7913,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa2354.pdf"
-			(at 81.28 176.53 0)
+			(at 72.39 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,7 +7924,7 @@
 			)
 		)
 		(property "Description" "Dual High Speed CMOS Operational Amplifiers, SOIC-8"
-			(at 81.28 176.53 0)
+			(at 72.39 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
