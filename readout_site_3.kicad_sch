@@ -3450,6 +3450,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 156.21) (xy 50.8 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "350aca7f-dc6d-4559-bc85-c3440c1e8ce4")
+	)
+	(wire
+		(pts
 			(xy 85.09 135.89) (xy 85.09 138.43)
 		)
 		(stroke
@@ -3487,6 +3497,16 @@
 			(type default)
 		)
 		(uuid "40d7e952-ab7d-42e3-9ff3-f5c2b595c9ae")
+	)
+	(wire
+		(pts
+			(xy 44.45 156.21) (xy 50.8 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42ddf6b6-0f38-4100-b020-87459ae4f443")
 	)
 	(wire
 		(pts
@@ -3780,6 +3800,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 151.13) (xy 54.61 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b478bef3-e363-43ff-a2a4-218bad06b80d")
+	)
+	(wire
+		(pts
 			(xy 82.55 127) (xy 85.09 127)
 		)
 		(stroke
@@ -3977,6 +4007,16 @@
 			(type default)
 		)
 		(uuid "ecfb953c-2826-46ce-9b9f-d3c12a641b9e")
+	)
+	(wire
+		(pts
+			(xy 50.8 151.13) (xy 54.61 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee917c0e-77c5-442c-9d65-12fa277f8886")
 	)
 	(wire
 		(pts
@@ -6329,7 +6369,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 152.4 0)
+		(at 54.61 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6339,7 +6379,7 @@
 		(dnp no)
 		(uuid "bbd83c6d-e77d-4965-a74b-5d6767499b04")
 		(property "Reference" "#PWR043"
-			(at 57.15 158.75 0)
+			(at 54.61 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6350,7 +6390,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 156.718 0)
+			(at 54.61 157.988 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,7 +6401,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 152.4 0)
+			(at 54.61 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6372,7 +6412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 152.4 0)
+			(at 54.61 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6383,7 +6423,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 152.4 0)
+			(at 54.61 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
