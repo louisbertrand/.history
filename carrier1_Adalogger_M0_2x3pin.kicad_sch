@@ -6738,6 +6738,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 40.64) (xy 171.45 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee480eeb-7bfc-4da1-babc-5475704ac83c")
+	)
+	(wire
+		(pts
 			(xy 104.14 111.76) (xy 107.95 111.76)
 		)
 		(stroke
@@ -7048,17 +7058,17 @@
 	)
 	(global_label "~{RST}"
 		(shape input)
-		(at 177.8 40.64 180)
+		(at 171.45 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "bb6c840f-50d0-4a3a-b339-f5c5054a436a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.3677 40.64 0)
+			(at 177.8823 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7066,7 +7076,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
