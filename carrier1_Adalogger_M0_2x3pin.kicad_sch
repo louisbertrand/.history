@@ -6864,7 +6864,7 @@
 	)
 	(global_label "TIAMPOUT3"
 		(shape input)
-		(at 203.2 67.31 0)
+		(at 200.66 64.77 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6874,7 +6874,7 @@
 		)
 		(uuid "f7a7fab8-a393-4f0a-a2a9-d483763cbdca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.4057 67.31 0)
+			(at 213.8657 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
