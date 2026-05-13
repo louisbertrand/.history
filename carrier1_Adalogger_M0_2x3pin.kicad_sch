@@ -5663,6 +5663,12 @@
 		(uuid "a151d988-c64f-42b4-8afd-249a35fbcf55")
 	)
 	(junction
+		(at 227.33 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2cb89d8-27c9-4e79-9a39-62288577d8bc")
+	)
+	(junction
 		(at 158.75 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5852,7 +5858,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 25.4) (xy 227.33 27.94)
+			(xy 227.33 24.13) (xy 227.33 25.4)
 		)
 		(stroke
 			(width 0)
@@ -6049,6 +6055,16 @@
 			(type default)
 		)
 		(uuid "41b8fdd8-b3f7-4289-b139-8baf14f7d813")
+	)
+	(wire
+		(pts
+			(xy 227.33 25.4) (xy 227.33 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "430ae540-be59-4555-a7d3-7c844963cd1f")
 	)
 	(wire
 		(pts
@@ -6709,6 +6725,16 @@
 			(type default)
 		)
 		(uuid "f3f223fc-a489-4948-8a28-6005aa2a605b")
+	)
+	(wire
+		(pts
+			(xy 204.47 25.4) (xy 227.33 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f82ff281-4d3c-468d-8e0c-cd1be4ddb2f8")
 	)
 	(wire
 		(pts
@@ -8440,7 +8466,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 227.33 25.4 0)
+		(at 227.33 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8451,7 +8477,7 @@
 		(fields_autoplaced yes)
 		(uuid "444b79f2-8d48-41e2-8ca2-df33cd8696a3")
 		(property "Reference" "#PWR015"
-			(at 227.33 29.21 0)
+			(at 227.33 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8462,7 +8488,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 227.33 20.32 0)
+			(at 227.33 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8472,7 +8498,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 227.33 25.4 0)
+			(at 227.33 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8483,7 +8509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 25.4 0)
+			(at 227.33 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8494,7 +8520,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 227.33 25.4 0)
+			(at 227.33 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
