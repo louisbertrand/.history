@@ -9679,7 +9679,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 82.55 175.26 0)
+		(at 81.28 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9689,7 +9689,7 @@
 		(dnp no)
 		(uuid "66df5c71-9ce2-41ed-b58e-823f3aca3ba1")
 		(property "Reference" "C21"
-			(at 83.058 173.482 0)
+			(at 81.788 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9700,7 +9700,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 86.36 176.5299 0)
+			(at 85.09 176.5299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9712,7 +9712,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.5152 179.07 0)
+			(at 82.2452 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9723,7 +9723,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 175.26 0)
+			(at 81.28 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9734,7 +9734,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 82.55 175.26 0)
+			(at 81.28 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
