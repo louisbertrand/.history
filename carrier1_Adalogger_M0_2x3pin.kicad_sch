@@ -7052,19 +7052,19 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "BTNA"
 		(shape input)
-		(at 246.38 40.64 180)
+		(at 241.3 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "9a302b33-037d-4913-9a55-6ee34133c57c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 239.8267 40.64 0)
+			(at 248.9419 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7072,7 +7072,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
