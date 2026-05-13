@@ -5675,7 +5675,13 @@
 		(uuid "a2cb89d8-27c9-4e79-9a39-62288577d8bc")
 	)
 	(junction
-		(at 82.55 166.37)
+		(at 69.85 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4ef82fc-c9fb-4309-a8b3-813ff71c8f88")
+	)
+	(junction
+		(at 81.28 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a91c052d-8445-46c6-ad2a-246bfe439bae")
@@ -5685,12 +5691,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6e6d256-e559-43e0-8bf9-923db8d118d7")
-	)
-	(junction
-		(at 69.85 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf1f0169-a29a-4ef3-a902-bc858ae09fd6")
 	)
 	(junction
 		(at 48.26 161.29)
@@ -5717,7 +5717,7 @@
 		(uuid "e1f6b894-be8d-428d-8d3f-fddff12c84c4")
 	)
 	(junction
-		(at 82.55 184.15)
+		(at 81.28 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e252ac18-71b1-4602-9bb3-3f9889202d34")
@@ -5902,7 +5902,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 184.15) (xy 82.55 187.96)
+			(xy 81.28 184.15) (xy 81.28 187.96)
 		)
 		(stroke
 			(width 0)
@@ -6282,7 +6282,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 167.64) (xy 82.55 166.37)
+			(xy 81.28 167.64) (xy 81.28 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6292,7 +6292,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 179.07) (xy 86.36 184.15)
+			(xy 85.09 179.07) (xy 85.09 184.15)
 		)
 		(stroke
 			(width 0)
@@ -6342,7 +6342,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 166.37) (xy 82.55 161.29)
+			(xy 81.28 166.37) (xy 81.28 161.29)
 		)
 		(stroke
 			(width 0)
@@ -6412,7 +6412,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 182.88) (xy 82.55 184.15)
+			(xy 81.28 182.88) (xy 81.28 184.15)
 		)
 		(stroke
 			(width 0)
@@ -6422,7 +6422,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 171.45) (xy 86.36 166.37)
+			(xy 85.09 171.45) (xy 85.09 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6582,7 +6582,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 166.37) (xy 82.55 166.37)
+			(xy 85.09 166.37) (xy 81.28 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6902,7 +6902,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 161.29) (xy 69.85 161.29)
+			(xy 81.28 161.29) (xy 69.85 161.29)
 		)
 		(stroke
 			(width 0)
@@ -6962,7 +6962,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 184.15) (xy 86.36 184.15)
+			(xy 81.28 184.15) (xy 85.09 184.15)
 		)
 		(stroke
 			(width 0)
@@ -9905,7 +9905,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 86.36 175.26 0)
+		(at 85.09 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9915,7 +9915,7 @@
 		(dnp no)
 		(uuid "66df5c71-9ce2-41ed-b58e-823f3aca3ba1")
 		(property "Reference" "C21"
-			(at 86.868 173.482 0)
+			(at 85.598 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9926,7 +9926,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 90.17 176.5299 0)
+			(at 88.9 176.5299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9938,7 +9938,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.3252 179.07 0)
+			(at 86.0552 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9949,7 +9949,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 175.26 0)
+			(at 85.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9960,7 +9960,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 86.36 175.26 0)
+			(at 85.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9987,7 +9987,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 82.55 187.96 0)
+		(at 81.28 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9998,7 +9998,7 @@
 		(fields_autoplaced yes)
 		(uuid "68358422-00ed-4d0d-a8b4-7b1f98a0c557")
 		(property "Reference" "#PWR044"
-			(at 82.55 194.31 0)
+			(at 81.28 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10009,7 +10009,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.55 193.04 0)
+			(at 81.28 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10020,7 +10020,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 187.96 0)
+			(at 81.28 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10031,7 +10031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 187.96 0)
+			(at 81.28 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10042,7 +10042,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 82.55 187.96 0)
+			(at 81.28 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11047,7 +11047,7 @@
 	(symbol
 		(lib_name "OPA2356xxD_1")
 		(lib_id "Amplifier_Operational:OPA2356xxD")
-		(at 85.09 175.26 0)
+		(at 83.82 175.26 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11058,7 +11058,7 @@
 		(fields_autoplaced yes)
 		(uuid "a3ceebb4-f7c2-4d3a-9c3b-b170ec408acb")
 		(property "Reference" "U8"
-			(at 85.09 165.1 0)
+			(at 83.82 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11068,7 +11068,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 85.09 167.64 0)
+			(at 83.82 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11079,7 +11079,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
-			(at 85.09 175.26 0)
+			(at 83.82 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11090,7 +11090,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa2354.pdf"
-			(at 85.09 175.26 0)
+			(at 83.82 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11101,7 +11101,7 @@
 			)
 		)
 		(property "Description" "Dual High Speed CMOS Operational Amplifiers, SOIC-8"
-			(at 85.09 175.26 0)
+			(at 83.82 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
