@@ -6118,6 +6118,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 45.72) (xy 143.51 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47558ffa-cf88-40cb-9a30-b302e5e53adb")
+	)
+	(wire
+		(pts
 			(xy 48.26 161.29) (xy 48.26 162.56)
 		)
 		(stroke
@@ -6135,6 +6145,16 @@
 			(type default)
 		)
 		(uuid "4cc28776-4b3e-4127-88bb-5be4016b2685")
+	)
+	(wire
+		(pts
+			(xy 135.89 40.64) (xy 143.51 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eaca1e4-1a93-4f16-a5bc-3ff078dce175")
 	)
 	(wire
 		(pts
@@ -6425,6 +6445,16 @@
 			(type default)
 		)
 		(uuid "88cbf236-107f-4679-ae59-0790ee04ce2a")
+	)
+	(wire
+		(pts
+			(xy 135.89 43.18) (xy 143.51 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a6c6474-6b41-45a8-8794-a6738d9ed1b7")
 	)
 	(wire
 		(pts
@@ -6988,7 +7018,7 @@
 	)
 	(global_label "BTNA"
 		(shape input)
-		(at 143.51 40.64 180)
+		(at 135.89 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6998,7 +7028,7 @@
 		)
 		(uuid "4571f7e3-7e77-4fbb-b5fe-d829d537ed11")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.8681 40.64 0)
+			(at 128.2481 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7204,7 +7234,7 @@
 	)
 	(global_label "BTNB"
 		(shape input)
-		(at 143.51 43.18 180)
+		(at 135.89 43.18 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7214,7 +7244,7 @@
 		)
 		(uuid "b437aa81-a627-4a14-8479-0b537f617548")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.6867 43.18 0)
+			(at 128.0667 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7426,7 @@
 	)
 	(global_label "BTNC"
 		(shape input)
-		(at 143.51 45.72 180)
+		(at 135.89 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7406,7 +7436,7 @@
 		)
 		(uuid "fc4d73fe-99cb-4249-ac42-cb13c8f0210e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.6867 45.72 0)
+			(at 128.0667 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
