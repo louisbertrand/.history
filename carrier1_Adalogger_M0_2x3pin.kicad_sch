@@ -5511,14 +5511,14 @@
 		)
 		(uuid "369f310b-8abf-4ff2-b1f1-5cf0e979b15a")
 	)
-	(text "(RED LED) N.C."
+	(text "N.C."
 		(exclude_from_sim no)
-		(at 190.246 51.308 0)
+		(at 169.926 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "40fb8bed-e6d9-4cba-8ecb-827ed36ec13f")
 	)
