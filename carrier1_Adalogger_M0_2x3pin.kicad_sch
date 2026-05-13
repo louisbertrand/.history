@@ -5754,6 +5754,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 49.53) (xy 222.25 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2242cdb7-e7f3-49f4-b284-57ef4f623c47")
+	)
+	(wire
+		(pts
 			(xy 222.25 130.81) (xy 222.25 121.92)
 		)
 		(stroke
@@ -6424,7 +6434,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 52.07) (xy 223.52 52.07)
+			(xy 222.25 49.53) (xy 223.52 49.53)
 		)
 		(stroke
 			(width 0)
@@ -6836,7 +6846,7 @@
 	)
 	(global_label "VOLTAMPOUT1"
 		(shape input)
-		(at 223.52 52.07 0)
+		(at 223.52 49.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6846,7 +6856,7 @@
 		)
 		(uuid "e0676c1c-8628-48e6-81be-f0c8011c73cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 239.5681 52.07 0)
+			(at 239.5681 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
