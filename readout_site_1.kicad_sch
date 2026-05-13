@@ -3717,6 +3717,12 @@
 		(uuid "685b3c72-36ec-43ca-87be-bce90f99a21a")
 	)
 	(junction
+		(at 50.8 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72f01c10-5e87-4e21-819f-f00b7dba637f")
+	)
+	(junction
 		(at 68.58 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3924,7 +3930,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 167.64) (xy 40.64 167.64)
+			(xy 38.1 162.56) (xy 40.64 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5291,6 +5297,16 @@
 			(type default)
 		)
 		(uuid "df50a5aa-0434-40f2-a5ad-c4a7c2269650")
+	)
+	(wire
+		(pts
+			(xy 48.26 162.56) (xy 50.8 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df545c9f-d0c1-4d03-aa5d-48038cd5f180")
 	)
 	(wire
 		(pts
@@ -7173,7 +7189,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 44.45 167.64 90)
+		(at 44.45 162.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7183,7 +7199,7 @@
 		(dnp no)
 		(uuid "3ca4aca4-f2e2-4af7-ae1a-0b9ef9bfd123")
 		(property "Reference" "R40"
-			(at 44.704 165.354 90)
+			(at 44.704 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7193,7 +7209,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 44.45 169.926 90)
+			(at 44.45 164.846 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7203,7 +7219,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 44.45 169.418 90)
+			(at 44.45 164.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7214,7 +7230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 167.64 0)
+			(at 44.45 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7225,7 +7241,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 44.45 167.64 0)
+			(at 44.45 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9156,7 +9172,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 38.1 167.64 0)
+		(at 38.1 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9166,7 +9182,7 @@
 		(dnp no)
 		(uuid "9247b026-4c67-4cf7-a48d-036a0302e909")
 		(property "Reference" "#PWR059"
-			(at 38.1 173.99 0)
+			(at 38.1 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9177,7 +9193,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 34.036 169.418 0)
+			(at 34.036 164.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9187,7 +9203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 167.64 0)
+			(at 38.1 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9198,7 +9214,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 167.64 0)
+			(at 38.1 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9209,7 +9225,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 38.1 167.64 0)
+			(at 38.1 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
