@@ -10322,10 +10322,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6b54f0ac-7448-40eb-9a31-d8d6334a6ae2")
 		(property "Reference" "A1"
-			(at 158.3533 93.98 0)
+			(at 168.402 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10336,7 +10335,7 @@
 			)
 		)
 		(property "Value" "Adafruit_Feather_M0_Adalogger"
-			(at 158.3533 96.52 0)
+			(at 163.068 93.218 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
