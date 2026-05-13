@@ -5534,7 +5534,7 @@
 		)
 		(uuid "c02a1368-5b9d-49bf-94ba-a55f951b9025")
 	)
-	(text_box "MAX5026 Boost Converter\nSee App Note Maxim (Analog)1831\n\"Low-Noise APD Bias Circuit\" (Jan 07, 2003)\n/BIASSHDN is Arduino D12 (default to H=enable)\nVoltage adjustment by altering VADJ through resistors.\nSee spreadsheet to determine starting values.\nTrimpots on sockets to measure actual values."
+	(text_box "MAX5026 Boost Converter\nSee App Note Maxim (Analog)1831\n\"Low-Noise APD Bias Circuit\" (Jan 07, 2003)\n/ ~{BIASSHDN }is Arduino D12 (default to H=enable)\nVoltage adjustment by altering VADJ through resistors.\nSee spreadsheet to determine starting values.\nTrimpots on sockets to measure actual values."
 		(exclude_from_sim yes)
 		(at 66.675 130.81 0)
 		(size 59.69 16.2161)
