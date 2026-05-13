@@ -9687,10 +9687,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "66df5c71-9ce2-41ed-b58e-823f3aca3ba1")
 		(property "Reference" "C21"
-			(at 86.36 173.9899 0)
+			(at 83.058 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
