@@ -6279,6 +6279,30 @@
 			)
 		)
 	)
+	(global_label "FASTAMPOUT1"
+		(shape input)
+		(at 105.41 190.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6ec731d6-9a2f-4ed9-8cd0-f23ac51a6bb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.3976 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FAST1"
 		(shape input)
 		(at 38.1 180.34 180)
