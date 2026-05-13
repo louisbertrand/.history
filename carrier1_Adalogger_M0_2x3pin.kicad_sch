@@ -6642,16 +6642,6 @@
 		)
 		(uuid "fd9c03d9-a365-4d6a-b74c-49744661c68f")
 	)
-	(label "AMPIN1"
-		(at 210.82 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a66e9cea-71e1-4f6b-88e9-fe452791a4f5")
-	)
 	(global_label "FASTPULSE1"
 		(shape input)
 		(at 162.56 41.91 180)
