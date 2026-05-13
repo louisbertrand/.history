@@ -6326,6 +6326,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 24.13) (xy 198.12 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b40623-af36-47af-bb87-63f1f5d7c94a")
+	)
+	(wire
+		(pts
 			(xy 92.71 115.57) (xy 92.71 111.76)
 		)
 		(stroke
@@ -6636,6 +6646,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 24.13) (xy 185.42 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e12512f5-e30e-4c0a-8557-cbd506e93b96")
+	)
+	(wire
+		(pts
 			(xy 60.96 116.84) (xy 68.58 116.84)
 		)
 		(stroke
@@ -6716,7 +6736,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 22.86) (xy 185.42 29.21)
+			(xy 185.42 22.86) (xy 185.42 24.13)
 		)
 		(stroke
 			(width 0)
@@ -7643,7 +7663,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 196.85 27.94 0)
+		(at 198.12 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7654,7 +7674,7 @@
 		(fields_autoplaced yes)
 		(uuid "190b1ecd-ffde-4403-9408-50f9f2ce356a")
 		(property "Reference" "C19"
-			(at 200.66 26.6699 0)
+			(at 201.93 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7665,7 +7685,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 200.66 29.2099 0)
+			(at 201.93 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7676,7 +7696,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 197.8152 31.75 0)
+			(at 199.0852 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7687,7 +7707,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 27.94 0)
+			(at 198.12 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7698,7 +7718,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 196.85 27.94 0)
+			(at 198.12 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
