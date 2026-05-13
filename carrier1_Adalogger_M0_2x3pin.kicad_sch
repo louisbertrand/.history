@@ -5579,6 +5579,12 @@
 		(uuid "1d08fb2f-4059-4486-be0b-60ee648f85c6")
 	)
 	(junction
+		(at 57.15 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f8696b5-8c58-4436-bc31-3b056eb8ba82")
+	)
+	(junction
 		(at 72.39 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5589,12 +5595,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26e4921e-4f56-4723-9fea-90bbd777d7c6")
-	)
-	(junction
-		(at 57.15 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2911b2af-b56d-45aa-ac5b-f6f1450d0941")
 	)
 	(junction
 		(at 156.21 95.25)
@@ -5619,12 +5619,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d37d91b-3660-493e-8eda-3591c371af2e")
-	)
-	(junction
-		(at 25.4 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "545f8889-04e5-44a1-9544-c12e19ddb687")
 	)
 	(junction
 		(at 186.69 115.57)
@@ -5733,6 +5727,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d26a4ab1-9d7a-4c18-8d94-d51c6bf470ed")
+	)
+	(junction
+		(at 25.4 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df2a8817-22b1-4110-9b3f-f1a6a0e3b22b")
 	)
 	(junction
 		(at 33.02 102.87)
