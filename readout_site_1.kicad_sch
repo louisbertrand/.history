@@ -2834,7 +2834,7 @@
 		)
 		(uuid "3fed8abc-eaab-4c32-a98e-833d61b84399")
 	)
-	(text "VOLTAGE AMPLIFIER"
+	(text "ANODE VOLTAGE AMPLIFIER"
 		(exclude_from_sim no)
 		(at 150.622 78.74 0)
 		(effects
