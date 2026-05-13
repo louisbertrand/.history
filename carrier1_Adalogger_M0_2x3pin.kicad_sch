@@ -5663,6 +5663,12 @@
 		(uuid "a151d988-c64f-42b4-8afd-249a35fbcf55")
 	)
 	(junction
+		(at 185.42 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6e6d256-e559-43e0-8bf9-923db8d118d7")
+	)
+	(junction
 		(at 69.85 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
