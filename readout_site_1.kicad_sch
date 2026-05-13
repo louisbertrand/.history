@@ -4793,7 +4793,7 @@
 			)
 		)
 	)
-	(global_label "ANODE1"
+	(global_label "FAST1"
 		(shape input)
 		(at 120.65 99.06 180)
 		(fields_autoplaced yes)
@@ -4805,7 +4805,7 @@
 		)
 		(uuid "24647a0b-618f-40ad-8ba1-dad1942ac1da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.2867 99.06 0)
+			(at 112.101 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
