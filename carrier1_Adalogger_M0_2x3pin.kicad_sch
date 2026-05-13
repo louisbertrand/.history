@@ -6894,6 +6894,30 @@
 			)
 		)
 	)
+	(global_label "BTNA"
+		(shape input)
+		(at 241.3 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23be6397-a881-4cf9-bb51-5b5a7eeffc6b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.9419 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SDA"
 		(shape input)
 		(at 214.63 35.56 180)
@@ -7027,6 +7051,30 @@
 		(uuid "6905581d-894f-4102-9f13-8a3d7c5539f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 184.4742 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BTNA"
+		(shape input)
+		(at 241.3 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b4eedfb-fbc5-44eb-bca7-0d72428e8f21")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.9419 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
