@@ -7060,7 +7060,7 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "~{RST}"
 		(shape input)
 		(at 214.63 43.18 180)
 		(fields_autoplaced yes)
@@ -7072,7 +7072,7 @@
 		)
 		(uuid "d4eab1a5-0e07-4fdd-a082-cb40da4516ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.1372 43.18 0)
+			(at 208.1977 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
