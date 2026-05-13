@@ -416,7 +416,7 @@
         "uuid": "88770d12-3bb1-4a9e-9e11-3b2129bffdad"
       }
     ],
-    "used_designators": "C21-26",
+    "used_designators": "#PWR25,C21-26",
     "variants": []
   },
   "sheets": [
