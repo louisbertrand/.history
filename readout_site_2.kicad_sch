@@ -4338,7 +4338,7 @@
 			"AAAAAElFTkSuQmCC"
 		)
 	)
-	(global_label "TIAMPOUT1"
+	(global_label "TIAMPOUT2"
 		(shape input)
 		(at 166.37 127 0)
 		(fields_autoplaced yes)
