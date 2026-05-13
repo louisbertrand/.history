@@ -3651,12 +3651,6 @@
 		(uuid "30ba0fcd-3335-4b98-8faa-9c25fbb93b54")
 	)
 	(junction
-		(at 50.8 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34f5f4ae-5ce7-4081-898a-485624c42c6c")
-	)
-	(junction
 		(at 209.55 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3967,16 +3961,6 @@
 			(type default)
 		)
 		(uuid "08f536ec-77b4-46a0-8590-01f33c3d2310")
-	)
-	(wire
-		(pts
-			(xy 50.8 168.91) (xy 50.8 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0921db58-ab28-4cf6-82d8-8cbecde75f2c")
 	)
 	(wire
 		(pts
@@ -4407,16 +4391,6 @@
 			(type default)
 		)
 		(uuid "41589e08-da19-4541-8255-049a0e6dcb24")
-	)
-	(wire
-		(pts
-			(xy 59.69 168.91) (xy 50.8 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45ed020b-5a1d-4fcd-bbc4-7f484d5cb83e")
 	)
 	(wire
 		(pts
@@ -5130,7 +5104,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 162.56) (xy 50.8 168.91)
+			(xy 50.8 162.56) (xy 50.8 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6160,85 +6134,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 63.5 168.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0690374e-ff1c-4432-b9de-ef76eb744c4c")
-		(property "Reference" "R41"
-			(at 61.214 166.624 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "500"
-			(at 60.96 171.196 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
-			(at 63.5 170.688 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 63.5 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a9ed9ff0-e0e9-40d5-9e6f-79289011b922")
-		)
-		(pin "1"
-			(uuid "6864f602-f171-4edc-a345-99e51c3a0470")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
-					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 163.83 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -6467,85 +6362,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
 					(reference "R42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 63.5 162.56 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e51646a-f5af-4ebc-8c4d-b6f3b5277d06")
-		(property "Reference" "C28"
-			(at 63.5 158.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10pf"
-			(at 60.198 164.592 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 161.5948 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 63.5 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "756a60f9-c24b-4345-89a0-637909d5cabc")
-		)
-		(pin "2"
-			(uuid "49601dae-3789-4e58-a195-bf8f7cb5517e")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
-					(reference "C28")
 					(unit 1)
 				)
 			)
