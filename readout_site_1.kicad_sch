@@ -3093,7 +3093,7 @@
 		)
 		(uuid "b05fcc7b-6d67-4f07-a262-197e4def5403")
 	)
-	(text "FAST VOLTAGE AMPLIFIER"
+	(text "ANODE VOLTAGE AMPLIFIER"
 		(exclude_from_sim no)
 		(at 164.592 118.11 0)
 		(effects
