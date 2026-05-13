@@ -3556,7 +3556,7 @@
 	)
 	(text "(JP1 ANODE TO GND)"
 		(exclude_from_sim no)
-		(at 55.88 148.844 0)
+		(at 54.61 149.606 0)
 		(effects
 			(font
 				(size 1.27 1.27)
