@@ -4865,7 +4865,7 @@
 			)
 		)
 	)
-	(global_label "VOLTAMPOUT1"
+	(global_label "FASTAMPOUT1"
 		(shape input)
 		(at 191.77 96.52 0)
 		(fields_autoplaced yes)
@@ -4877,7 +4877,7 @@
 		)
 		(uuid "56a08966-29bd-43f8-b075-eddec2b50d80")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.8181 96.52 0)
+			(at 207.7576 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
