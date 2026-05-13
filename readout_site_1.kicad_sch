@@ -10112,7 +10112,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54SW")
-		(at 87.63 191.77 0)
+		(at 100.33 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10123,7 +10123,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7f5715d-1173-4e03-80e4-2641aa66dc96")
 		(property "Reference" "D3"
-			(at 87.63 185.42 0)
+			(at 100.33 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10133,7 +10133,7 @@
 			)
 		)
 		(property "Value" "BAT54SW"
-			(at 87.63 187.96 0)
+			(at 100.33 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10143,7 +10143,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 89.535 188.595 0)
+			(at 102.235 140.335 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10155,7 +10155,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 84.582 191.77 0)
+			(at 97.282 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10166,7 +10166,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 87.63 191.77 0)
+			(at 100.33 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
