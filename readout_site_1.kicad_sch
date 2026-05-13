@@ -11063,7 +11063,7 @@
 				)
 			)
 		)
-		(property "Value" "10pf"
+		(property "Value" "10nF"
 			(at 79.502 191.77 90)
 			(show_name no)
 			(do_not_autoplace no)
