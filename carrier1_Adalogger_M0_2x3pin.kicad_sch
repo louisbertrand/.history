@@ -5669,6 +5669,12 @@
 		(uuid "846b63f7-9a31-4bbb-b2ac-896135ed935c")
 	)
 	(junction
+		(at 25.4 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b328f2f-36e2-4c6a-9d2a-9fa693cab09f")
+	)
+	(junction
 		(at 186.69 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5757,6 +5763,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea011a2c-8d3b-49a5-b73d-fffc1284a7d1")
+	)
+	(junction
+		(at 25.4 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efa64966-e588-4981-ba4e-8bd9b30f30f3")
 	)
 	(junction
 		(at 87.63 161.29)
@@ -6008,6 +6020,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 166.37) (xy 25.4 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2218f44e-11ba-4dc0-afb0-92c31812ddfc")
+	)
+	(wire
+		(pts
 			(xy 222.25 130.81) (xy 222.25 121.92)
 		)
 		(stroke
@@ -6108,7 +6130,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 161.29) (xy 25.4 167.64)
+			(xy 25.4 161.29) (xy 25.4 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6388,6 +6410,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 184.15) (xy 25.4 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61ed8c94-264b-46e5-9743-e57b4e01c4c5")
+	)
+	(wire
+		(pts
 			(xy 92.71 123.19) (xy 92.71 124.46)
 		)
 		(stroke
@@ -6465,6 +6497,16 @@
 			(type default)
 		)
 		(uuid "6d78f1ee-4141-40c2-a21b-5b787cb816fd")
+	)
+	(wire
+		(pts
+			(xy 25.4 184.15) (xy 25.4 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e6c25fc-02d5-4251-9c10-bf40e2d9ec81")
 	)
 	(wire
 		(pts
@@ -6728,7 +6770,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 182.88) (xy 25.4 187.96)
+			(xy 25.4 182.88) (xy 25.4 184.15)
 		)
 		(stroke
 			(width 0)
@@ -6855,6 +6897,16 @@
 			(type default)
 		)
 		(uuid "a4be82a6-1774-46bd-889a-3fa0fb79282c")
+	)
+	(wire
+		(pts
+			(xy 29.21 179.07) (xy 29.21 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e9843b-f477-451f-ae56-21422798bc89")
 	)
 	(wire
 		(pts
@@ -7198,6 +7250,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 171.45) (xy 29.21 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef9d0620-846d-4fa2-94ca-5096cc5f0d89")
+	)
+	(wire
+		(pts
 			(xy 139.7 81.28) (xy 143.51 81.28)
 		)
 		(stroke
@@ -7275,6 +7337,16 @@
 			(type default)
 		)
 		(uuid "fda00b1c-5362-40e0-9f7f-4d12d0f31dd4")
+	)
+	(wire
+		(pts
+			(xy 25.4 166.37) (xy 25.4 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3de808-ba9c-4b8f-b285-f79ef02a5580")
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
