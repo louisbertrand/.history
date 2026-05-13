@@ -9066,7 +9066,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "1M0"
 			(at 200.66 41.656 90)
 			(show_name no)
 			(do_not_autoplace no)
