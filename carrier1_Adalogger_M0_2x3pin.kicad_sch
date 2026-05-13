@@ -10309,12 +10309,12 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Bridged"
-			(at 172.72 91.694 0)
+			(at 172.974 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
 			)
 		)
