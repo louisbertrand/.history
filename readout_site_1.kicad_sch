@@ -9860,7 +9860,7 @@
 				)
 			)
 		)
-		(property "Value" "10pf"
+		(property "Value" "10pF"
 			(at 52.832 188.722 90)
 			(show_name no)
 			(do_not_autoplace no)
