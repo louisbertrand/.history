@@ -5526,7 +5526,7 @@
 	)
 	(text "Adafruit 128x64 OLED FeatherWing\nSH1107 Controller"
 		(exclude_from_sim no)
-		(at 224.536 21.59 0)
+		(at 224.536 15.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
