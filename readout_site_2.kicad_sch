@@ -3502,6 +3502,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 140.97) (xy 81.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "493b6fac-a2c0-4950-bca4-bf02a2e9dce0")
+	)
+	(wire
+		(pts
 			(xy 109.22 106.68) (xy 101.6 106.68)
 		)
 		(stroke
@@ -3922,6 +3932,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 137.16) (xy 99.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4dce139-60cd-4e23-95e1-f7c1326af97c")
+	)
+	(wire
+		(pts
 			(xy 234.95 45.72) (xy 241.3 45.72)
 		)
 		(stroke
@@ -3932,6 +3952,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 139.7) (xy 99.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb5c22eb-6df9-47fd-9936-724e4c5e970e")
+	)
+	(wire
+		(pts
 			(xy 85.09 127) (xy 85.09 128.27)
 		)
 		(stroke
@@ -3939,16 +3969,6 @@
 			(type default)
 		)
 		(uuid "ebb3f76e-6e06-42cd-bf14-4de2602f5c1c")
-	)
-	(wire
-		(pts
-			(xy 99.06 138.43) (xy 99.06 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5a139dc-1f97-48a9-bd32-8509ae03b1a9")
 	)
 	(wire
 		(pts
@@ -5436,7 +5456,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 81.28 139.7 0)
+		(at 81.28 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5446,7 +5466,7 @@
 		(dnp no)
 		(uuid "76d36661-fc3e-4c66-8da6-25bd33b5e2a3")
 		(property "Reference" "#PWR053"
-			(at 81.28 146.05 0)
+			(at 81.28 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5477,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 77.216 141.478 0)
+			(at 77.216 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5467,7 +5487,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 139.7 0)
+			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5478,7 +5498,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 139.7 0)
+			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5489,7 +5509,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 81.28 139.7 0)
+			(at 81.28 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
