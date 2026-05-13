@@ -5754,16 +5754,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 49.53) (xy 222.25 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2242cdb7-e7f3-49f4-b284-57ef4f623c47")
-	)
-	(wire
-		(pts
 			(xy 222.25 130.81) (xy 222.25 121.92)
 		)
 		(stroke
@@ -6434,16 +6424,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 49.53) (xy 223.52 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac5f4ac7-6c60-4033-a436-5bb66ae514e6")
-	)
-	(wire
-		(pts
 			(xy 36.83 161.29) (xy 36.83 162.56)
 		)
 		(stroke
@@ -6524,7 +6504,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 62.23) (xy 223.52 62.23)
+			(xy 222.25 62.23) (xy 231.14 62.23)
 		)
 		(stroke
 			(width 0)
@@ -6822,7 +6802,7 @@
 	)
 	(global_label "FASTAMPOUT1"
 		(shape input)
-		(at 223.52 62.23 0)
+		(at 231.14 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6832,7 +6812,7 @@
 		)
 		(uuid "ccadcd45-c912-4f37-84a9-7165bf624de9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 239.5076 62.23 0)
+			(at 247.1276 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
