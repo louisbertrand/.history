@@ -8472,7 +8472,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 128.27 44.45 0)
+		(at 129.54 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8480,10 +8480,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dedcb945-c873-46e5-955e-210ad9de611d")
 		(property "Reference" "#PWR011"
-			(at 128.27 50.8 0)
+			(at 129.54 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8494,7 +8493,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 128.27 49.53 0)
+			(at 133.35 46.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8504,7 +8503,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 44.45 0)
+			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8515,7 +8514,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 44.45 0)
+			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8526,7 +8525,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 128.27 44.45 0)
+			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
