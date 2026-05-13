@@ -3072,6 +3072,16 @@
 		)
 		(uuid "3fed8abc-eaab-4c32-a98e-833d61b84399")
 	)
+	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = ANODE TO GD FOR FAST ONLY"
+		(exclude_from_sim no)
+		(at 157.48 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "41b0901d-092f-402d-9a75-385890efa114")
+	)
 	(text "ANODE VOLTAGE AMPLIFIER"
 		(exclude_from_sim no)
 		(at 164.592 71.12 0)
