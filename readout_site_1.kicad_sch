@@ -11447,7 +11447,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 77.47 187.96 180)
+		(at 77.47 189.23 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11457,7 +11457,7 @@
 		(dnp no)
 		(uuid "f8be4334-33de-4092-8127-83dad8d043c9")
 		(property "Reference" "C29"
-			(at 73.66 187.96 90)
+			(at 73.66 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11467,7 +11467,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 79.502 191.77 90)
+			(at 79.502 193.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11477,7 +11477,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.5048 184.15 0)
+			(at 76.5048 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11488,7 +11488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 187.96 0)
+			(at 77.47 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11499,7 +11499,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 77.47 187.96 0)
+			(at 77.47 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
