@@ -5591,6 +5591,12 @@
 		(uuid "2bfebe76-3f1d-4e28-8167-c6196bb341cb")
 	)
 	(junction
+		(at 69.85 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b7c359a-8583-475d-9f5d-4c8873fcc9d7")
+	)
+	(junction
 		(at 60.96 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6230,6 +6236,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 179.07) (xy 73.66 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a5019cf-3e59-4fd7-a8e8-d812ede26c9e")
+	)
+	(wire
+		(pts
 			(xy 82.55 167.64) (xy 82.55 166.37)
 		)
 		(stroke
@@ -6410,7 +6426,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 182.88) (xy 69.85 187.96)
+			(xy 69.85 182.88) (xy 69.85 184.15)
 		)
 		(stroke
 			(width 0)
@@ -6830,6 +6846,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 184.15) (xy 69.85 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c614a57e-f91b-44b5-a7ff-68fb8b7e0ce2")
+	)
+	(wire
+		(pts
 			(xy 182.88 130.81) (xy 186.69 130.81)
 		)
 		(stroke
@@ -7027,6 +7053,16 @@
 			(type default)
 		)
 		(uuid "fd9c03d9-a365-4d6a-b74c-49744661c68f")
+	)
+	(wire
+		(pts
+			(xy 73.66 184.15) (xy 69.85 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fda00b1c-5362-40e0-9f7f-4d12d0f31dd4")
 	)
 	(global_label "FASTPULSE1"
 		(shape input)
@@ -7813,7 +7849,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 73.66 176.53 0)
+		(at 73.66 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7823,7 +7859,7 @@
 		(dnp no)
 		(uuid "0ca462f5-e0af-4b09-a6c8-dab606afd4db")
 		(property "Reference" "C22"
-			(at 74.168 174.752 0)
+			(at 74.168 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7834,7 +7870,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 77.47 177.7999 0)
+			(at 77.47 176.5299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7846,7 +7882,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.6252 180.34 0)
+			(at 74.6252 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7857,7 +7893,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 176.53 0)
+			(at 73.66 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,7 +7904,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 73.66 176.53 0)
+			(at 73.66 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
