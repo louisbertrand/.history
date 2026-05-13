@@ -3074,11 +3074,12 @@
 	)
 	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = ANODE TO GD FOR FAST ONLY"
 		(exclude_from_sim no)
-		(at 157.48 31.75 0)
+		(at 146.558 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "41b0901d-092f-402d-9a75-385890efa114")
 	)
