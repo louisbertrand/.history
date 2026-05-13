@@ -10741,7 +10741,7 @@
 	)
 	(symbol
 		(lib_id "Display_Graphic:ER_OLEDM0.91_1x-I2C")
-		(at 232.41 50.8 0)
+		(at 231.14 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10752,7 +10752,7 @@
 		(fields_autoplaced yes)
 		(uuid "defe0563-4f1a-43a5-b2f7-9ef960381f21")
 		(property "Reference" "U6"
-			(at 241.3 49.5299 0)
+			(at 240.03 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10763,7 +10763,7 @@
 			)
 		)
 		(property "Value" "ER_OLEDM0.91_1x-I2C"
-			(at 241.3 52.0699 0)
+			(at 240.03 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10774,7 +10774,7 @@
 			)
 		)
 		(property "Footprint" "Display:ER_OLEDM0.91_1x-I2C"
-			(at 250.444 63.5 0)
+			(at 249.174 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10785,7 +10785,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-OLEDM0.91-1_Datasheet.pdf"
-			(at 275.082 65.532 0)
+			(at 273.812 66.802 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10796,7 +10796,7 @@
 			)
 		)
 		(property "Description" "SSD1306 OLED module, 0.91 inch, 128x32, I2C"
-			(at 259.08 67.564 0)
+			(at 257.81 68.834 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
