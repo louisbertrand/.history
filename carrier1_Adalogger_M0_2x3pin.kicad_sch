@@ -4224,8 +4224,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "A"
-				(at -10.16 29.21 0)
+			(property "Reference" "A1"
+				(at 12.192 -29.464 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4236,7 +4236,7 @@
 				)
 			)
 			(property "Value" "Adafruit_Feather_M0_Adalogger"
-				(at 2.54 -31.75 0)
+				(at 6.858 -32.258 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4590,6 +4590,24 @@
 					(at 0 -33.02 90)
 					(length 2.54)
 					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 -33.02 90)
+					(length 2.54)
 					(name "GND"
 						(effects
 							(font
@@ -10462,6 +10480,9 @@
 		)
 		(pin "7"
 			(uuid "8452b989-81ff-4c57-96bf-84de3e944e52")
+		)
+		(pin "16"
+			(uuid "0a6f7879-9cab-4efc-92bf-7cc4cd0f224c")
 		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
