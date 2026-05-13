@@ -7046,6 +7046,30 @@
 			)
 		)
 	)
+	(global_label "~{RST}"
+		(shape input)
+		(at 177.8 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb6c840f-50d0-4a3a-b339-f5c5054a436a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.3677 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "FASTAMPOUT1"
 		(shape input)
 		(at 173.99 60.96 0)
