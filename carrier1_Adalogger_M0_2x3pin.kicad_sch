@@ -6905,7 +6905,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 167.386 97.028 0)
+			(at 171.45 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7741,7 +7741,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3e7a7aab-ff1c-4833-8687-e5e58a056049")
 		(property "Reference" "#PWR06"
 			(at 182.88 101.6 0)
@@ -7755,7 +7754,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 100.33 0)
+			(at 182.88 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
