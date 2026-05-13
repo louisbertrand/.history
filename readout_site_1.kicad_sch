@@ -3544,16 +3544,6 @@
 		)
 		(uuid "41b0901d-092f-402d-9a75-385890efa114")
 	)
-	(text "FAST VOLTAGE AMPLIFIER"
-		(exclude_from_sim no)
-		(at 82.042 150.622 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "53ffd9dd-7fde-4a55-80f2-b69ead27ffbc")
-	)
 	(text "(JP1 ANODE TO GND)"
 		(exclude_from_sim no)
 		(at 202.438 79.248 0)
@@ -3566,7 +3556,7 @@
 	)
 	(text "(JP1 ANODE TO GND)"
 		(exclude_from_sim no)
-		(at 81.788 154.178 0)
+		(at 55.88 148.844 0)
 		(effects
 			(font
 				(size 1.27 1.27)
