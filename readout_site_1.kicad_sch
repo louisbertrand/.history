@@ -8228,22 +8228,22 @@
 			(uuid "bac27f50-b759-4f19-b26e-c4d9969e807a")
 		)
 		(pin "1"
-			(uuid "71f4a372-6890-46b9-b235-800a07bd1471")
+			(uuid "71f4a372-6890-46b9-b235-800a07bd1470")
 		)
 		(pin "5"
 			(uuid "b1e45e24-78cc-4f93-b0d5-6f0df6af1645")
 		)
 		(pin "3"
-			(uuid "3bbccd23-9b88-4125-b704-b26048ae1f0e")
+			(uuid "3bbccd23-9b88-4125-b704-b26048ae1f0d")
 		)
 		(pin "2"
-			(uuid "c5388d4d-93ce-41d8-9dfa-4d45310d4715")
+			(uuid "c5388d4d-93ce-41d8-9dfa-4d45310d4714")
 		)
 		(pin "8"
-			(uuid "23e8b1ae-adc0-42e4-b5dd-e23eb6163808")
+			(uuid "23e8b1ae-adc0-42e4-b5dd-e23eb6163807")
 		)
 		(pin "4"
-			(uuid "45c97f50-9050-4275-8eb0-60649bdf1b97")
+			(uuid "45c97f50-9050-4275-8eb0-60649bdf1b96")
 		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
@@ -8934,19 +8934,19 @@
 			)
 		)
 		(pin "4"
-			(uuid "38eb398d-814e-464a-876d-0437ce40d858")
+			(uuid "38eb398d-814e-464a-876d-0437ce40d857")
 		)
 		(pin "7"
-			(uuid "edf8011b-b1f7-41ab-aefa-64adeb088059")
+			(uuid "edf8011b-b1f7-41ab-aefa-64adeb088058")
 		)
 		(pin "6"
-			(uuid "a8e6a714-addc-4186-9c06-303694ce617b")
+			(uuid "a8e6a714-addc-4186-9c06-303694ce617a")
 		)
 		(pin "1"
 			(uuid "a6ef654e-b794-4bf4-85b7-627a56c2a5a2")
 		)
 		(pin "5"
-			(uuid "5953095e-1d91-4abf-958b-ad21e485f998")
+			(uuid "5953095e-1d91-4abf-958b-ad21e485f997")
 		)
 		(pin "3"
 			(uuid "7d8485f0-8f13-4d82-9ec9-8531f702dba1")
@@ -8955,7 +8955,7 @@
 			(uuid "e94d85cf-8b0d-40fa-b217-c64b895aef9f")
 		)
 		(pin "8"
-			(uuid "e34272dc-be66-43ef-bd27-298cc7ccc79a")
+			(uuid "e34272dc-be66-43ef-bd27-298cc7ccc799")
 		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
