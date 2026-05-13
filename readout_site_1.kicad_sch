@@ -4746,7 +4746,7 @@
 	)
 	(global_label "ANODE1"
 		(shape input)
-		(at 149.86 40.64 0)
+		(at 156.21 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4756,7 +4756,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.2233 40.64 0)
+			(at 166.5733 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8345,7 +8345,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_3_Open")
-		(at 146.05 40.64 270)
+		(at 148.59 40.64 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8356,7 +8356,7 @@
 		(fields_autoplaced yes)
 		(uuid "e66f4391-7138-4867-9194-3487fce462bf")
 		(property "Reference" "JP1"
-			(at 148.59 39.3699 90)
+			(at 151.13 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8367,7 +8367,7 @@
 			)
 		)
 		(property "Value" "Jumper_3_Open"
-			(at 148.59 41.9099 90)
+			(at 151.13 41.9099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8378,7 +8378,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 40.64 0)
+			(at 148.59 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8389,7 +8389,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 40.64 0)
+			(at 138.43 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8400,7 +8400,7 @@
 			)
 		)
 		(property "Description" "Jumper, 3-pole, both open"
-			(at 133.35 40.64 0)
+			(at 135.89 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8411,7 +8411,7 @@
 			)
 		)
 		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
-			(at 128.27 40.64 0)
+			(at 130.81 40.64 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8422,7 +8422,7 @@
 			)
 		)
 		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
-			(at 125.73 39.37 0)
+			(at 128.27 39.37 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
