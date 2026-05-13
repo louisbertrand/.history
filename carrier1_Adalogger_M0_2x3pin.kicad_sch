@@ -6848,7 +6848,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 175.26 95.25 0)
+		(at 165.1 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6858,7 +6858,7 @@
 		(dnp no)
 		(uuid "127a4d74-6e93-483c-ac31-16560fa15dab")
 		(property "Reference" "#PWR058"
-			(at 175.26 101.6 0)
+			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6869,7 +6869,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 171.196 97.028 0)
+			(at 161.036 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6879,7 +6879,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 95.25 0)
+			(at 165.1 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6890,7 +6890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 95.25 0)
+			(at 165.1 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6901,7 +6901,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 175.26 95.25 0)
+			(at 165.1 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10253,7 +10253,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 170.18 92.71 0)
+		(at 176.53 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10264,7 +10264,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd343ba7-1a0c-45da-85f5-d0ad89f09408")
 		(property "Reference" "JP2"
-			(at 170.18 86.36 0)
+			(at 176.53 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10274,7 +10274,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Bridged"
-			(at 170.18 88.9 0)
+			(at 176.53 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10284,7 +10284,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged2Bar_RoundedPad1.0x1.5mm"
-			(at 170.18 92.71 0)
+			(at 176.53 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10295,7 +10295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 99.06 0)
+			(at 176.53 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10306,7 +10306,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 170.18 97.79 0)
+			(at 176.53 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
