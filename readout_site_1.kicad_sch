@@ -4464,6 +4464,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 118.11) (xy 85.09 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcac16e7-5d62-4e73-8b7f-dee0ed7af3eb")
+	)
+	(wire
+		(pts
 			(xy 132.08 33.02) (xy 132.08 40.64)
 		)
 		(stroke
@@ -8071,7 +8081,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 82.55 120.65 0)
+		(at 83.82 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8081,7 +8091,7 @@
 		(dnp no)
 		(uuid "c091ed90-8cb4-4f3d-9e70-ebca18776dea")
 		(property "Reference" "#PWR051"
-			(at 82.55 127 0)
+			(at 83.82 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8092,7 +8102,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 78.486 122.428 0)
+			(at 79.756 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8102,7 +8112,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 120.65 0)
+			(at 83.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8113,7 +8123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 120.65 0)
+			(at 83.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8124,7 +8134,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 82.55 120.65 0)
+			(at 83.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
