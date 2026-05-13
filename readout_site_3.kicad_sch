@@ -3160,9 +3160,9 @@
 		)
 		(uuid "b66f5a4a-b15c-4fd0-8ee5-8d1fcca17098")
 	)
-	(text "TRANSIMPEDANCE AMP"
+	(text "PEAK AND HOLD DETECTOR\n(physicsopenlab.org)"
 		(exclude_from_sim no)
-		(at 58.928 132.588 0)
+		(at 58.928 123.952 0)
 		(effects
 			(font
 				(size 2.54 2.54)
