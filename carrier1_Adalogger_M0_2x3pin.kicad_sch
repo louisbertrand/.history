@@ -6944,17 +6944,17 @@
 	)
 	(global_label "BTNA"
 		(shape input)
-		(at 133.35 36.83 0)
+		(at 143.51 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4571f7e3-7e77-4fbb-b5fe-d829d537ed11")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.9919 36.83 0)
+			(at 135.8681 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6962,7 +6962,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
