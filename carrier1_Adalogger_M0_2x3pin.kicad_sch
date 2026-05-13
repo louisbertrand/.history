@@ -5515,7 +5515,7 @@
 	)
 	(text "(D9=A7 Li-Poly)"
 		(exclude_from_sim no)
-		(at 127.508 45.72 0)
+		(at 128.27 45.974 0)
 		(effects
 			(font
 				(size 1.27 1.27)
