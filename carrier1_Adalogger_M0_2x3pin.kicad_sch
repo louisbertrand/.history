@@ -7202,7 +7202,7 @@
 			)
 		)
 	)
-	(global_label "BTNA"
+	(global_label "BTNB"
 		(shape input)
 		(at 143.51 43.18 180)
 		(fields_autoplaced yes)
@@ -7214,7 +7214,7 @@
 		)
 		(uuid "b437aa81-a627-4a14-8479-0b537f617548")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.8681 43.18 0)
+			(at 135.6867 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
