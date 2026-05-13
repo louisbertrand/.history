@@ -5526,7 +5526,7 @@
 	)
 	(text "Adafruit 128x64 OLED FeatherWing\nSH1107 Controller"
 		(exclude_from_sim no)
-		(at 206.756 17.78 0)
+		(at 224.536 21.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5852,7 +5852,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 21.59) (xy 209.55 24.13)
+			(xy 227.33 25.4) (xy 227.33 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6552,7 +6552,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 49.53) (xy 209.55 50.8)
+			(xy 227.33 53.34) (xy 227.33 54.61)
 		)
 		(stroke
 			(width 0)
@@ -7278,7 +7278,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 50.8 0)
+		(at 227.33 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7288,7 +7288,7 @@
 		(dnp no)
 		(uuid "0f354a2d-6026-47d7-9a73-aba5a728696d")
 		(property "Reference" "#PWR012"
-			(at 209.55 57.15 0)
+			(at 227.33 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,7 +7299,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 55.118 0)
+			(at 227.33 58.928 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7309,7 +7309,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 50.8 0)
+			(at 227.33 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7320,7 +7320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 50.8 0)
+			(at 227.33 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7331,7 +7331,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 50.8 0)
+			(at 227.33 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8286,7 +8286,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 186.69 29.21 0)
+		(at 204.47 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8296,7 +8296,7 @@
 		(dnp no)
 		(uuid "374c32a6-16d0-4b75-80f9-e0a9378c4a42")
 		(property "Reference" "#PWR023"
-			(at 186.69 35.56 0)
+			(at 204.47 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8307,7 +8307,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 33.528 0)
+			(at 204.47 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8317,7 +8317,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 29.21 0)
+			(at 204.47 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8328,7 +8328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 29.21 0)
+			(at 204.47 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8339,7 +8339,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 186.69 29.21 0)
+			(at 204.47 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8440,7 +8440,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 209.55 21.59 0)
+		(at 227.33 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8451,7 +8451,7 @@
 		(fields_autoplaced yes)
 		(uuid "444b79f2-8d48-41e2-8ca2-df33cd8696a3")
 		(property "Reference" "#PWR015"
-			(at 209.55 25.4 0)
+			(at 227.33 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8462,7 +8462,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 209.55 16.51 0)
+			(at 227.33 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8472,7 +8472,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 21.59 0)
+			(at 227.33 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8483,7 +8483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 21.59 0)
+			(at 227.33 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8494,7 +8494,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 209.55 21.59 0)
+			(at 227.33 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10014,7 +10014,7 @@
 	)
 	(symbol
 		(lib_id "Display_Graphic:EA_DOGS104B-A")
-		(at 209.55 36.83 0)
+		(at 227.33 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10025,7 +10025,7 @@
 		(fields_autoplaced yes)
 		(uuid "9880d3a6-d624-4224-8517-a911f86687d1")
 		(property "Reference" "U6"
-			(at 211.6933 21.59 0)
+			(at 229.4733 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10036,7 +10036,7 @@
 			)
 		)
 		(property "Value" "FeatherWing 128x64 OLED"
-			(at 211.6933 24.13 0)
+			(at 229.4733 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10047,7 +10047,7 @@
 			)
 		)
 		(property "Footprint" "Display:FeatherWing 128x64 OLED"
-			(at 209.55 52.07 0)
+			(at 227.33 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10058,7 +10058,7 @@
 			)
 		)
 		(property "Datasheet" "https://learn.adafruit.com/adafruit-128x64-oled-featherwing"
-			(at 219.71 44.45 0)
+			(at 237.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10069,7 +10069,7 @@
 			)
 		)
 		(property "Description" "OLED 128x64 Graphic Display Monochrome, +3.3V VDD, I2C"
-			(at 209.296 48.26 0)
+			(at 227.076 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10114,7 +10114,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 186.69 25.4 0)
+		(at 204.47 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10125,7 +10125,7 @@
 		(fields_autoplaced yes)
 		(uuid "99e56c3e-b5b3-4790-b687-dab24ba09669")
 		(property "Reference" "C20"
-			(at 190.5 24.1299 0)
+			(at 208.28 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10136,7 +10136,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 190.5 26.6699 0)
+			(at 208.28 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10147,7 +10147,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.6552 29.21 0)
+			(at 205.4352 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10158,7 +10158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 25.4 0)
+			(at 204.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10169,7 +10169,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 186.69 25.4 0)
+			(at 204.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
