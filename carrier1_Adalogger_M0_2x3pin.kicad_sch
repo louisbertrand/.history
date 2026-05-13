@@ -7008,7 +7008,7 @@
 			)
 		)
 	)
-	(global_label "FASTPULSE1"
+	(global_label "FASTPULSE2"
 		(shape input)
 		(at 134.62 50.8 180)
 		(fields_autoplaced yes)
