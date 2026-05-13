@@ -5561,7 +5561,7 @@
 		(uuid "01005541-ff2c-46af-9d93-1c793d6c11c8")
 	)
 	(junction
-		(at 48.26 187.96)
+		(at 49.53 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04f97963-deef-4528-b6f1-4162a9b4e56b")
@@ -5585,7 +5585,13 @@
 		(uuid "2063f3ea-fa78-4a47-a1da-5f1723ba8bf5")
 	)
 	(junction
-		(at 48.26 161.29)
+		(at 64.77 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26e4921e-4f56-4723-9fea-90bbd777d7c6")
+	)
+	(junction
+		(at 49.53 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2911b2af-b56d-45aa-ac5b-f6f1450d0941")
@@ -5639,7 +5645,7 @@
 		(uuid "5f6fe775-8a23-4bfe-ab5b-4fefdce2f9e0")
 	)
 	(junction
-		(at 48.26 162.56)
+		(at 49.53 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6216b376-7c02-4134-bd70-5f0084d9d81c")
@@ -5657,22 +5663,16 @@
 		(uuid "706ac40f-1b7f-4205-841c-958d09a17071")
 	)
 	(junction
+		(at 36.83 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83e5c063-b7cd-40ee-b498-0b6d1d0f8d98")
+	)
+	(junction
 		(at 222.25 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "846b63f7-9a31-4bbb-b2ac-896135ed935c")
-	)
-	(junction
-		(at 64.77 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "88d9cbec-af94-4bee-89b3-bece748953ae")
-	)
-	(junction
-		(at 36.83 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8aca567f-7084-43e0-a304-78384c6759e6")
 	)
 	(junction
 		(at 186.69 123.19)
@@ -6216,7 +6216,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 161.29) (xy 48.26 162.56)
+			(xy 49.53 161.29) (xy 49.53 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6296,7 +6296,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 179.07) (xy 57.15 187.96)
+			(xy 58.42 179.07) (xy 58.42 187.96)
 		)
 		(stroke
 			(width 0)
@@ -6566,7 +6566,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 171.45) (xy 57.15 162.56)
+			(xy 58.42 171.45) (xy 58.42 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6646,7 +6646,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 162.56) (xy 48.26 162.56)
+			(xy 58.42 162.56) (xy 49.53 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6876,7 +6876,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 187.96) (xy 48.26 187.96)
+			(xy 58.42 187.96) (xy 49.53 187.96)
 		)
 		(stroke
 			(width 0)
@@ -7176,7 +7176,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 161.29) (xy 48.26 161.29)
+			(xy 36.83 161.29) (xy 49.53 161.29)
 		)
 		(stroke
 			(width 0)
@@ -7186,7 +7186,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 161.29) (xy 64.77 161.29)
+			(xy 49.53 161.29) (xy 64.77 161.29)
 		)
 		(stroke
 			(width 0)
@@ -10351,7 +10351,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 187.96 0)
+		(at 49.53 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10362,7 +10362,7 @@
 		(fields_autoplaced yes)
 		(uuid "77a3c1b1-f4ef-49f2-9704-83f1367be28e")
 		(property "Reference" "#PWR024"
-			(at 48.26 194.31 0)
+			(at 49.53 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10373,7 +10373,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.26 193.04 0)
+			(at 49.53 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10384,7 +10384,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 187.96 0)
+			(at 49.53 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10395,7 +10395,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 187.96 0)
+			(at 49.53 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10406,7 +10406,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 187.96 0)
+			(at 49.53 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10911,7 +10911,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 57.15 175.26 0)
+		(at 58.42 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10921,7 +10921,7 @@
 		(dnp no)
 		(uuid "8ae975a8-891f-43a9-89af-e80d335ffe5c")
 		(property "Reference" "C24"
-			(at 57.658 173.482 0)
+			(at 58.928 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10932,7 +10932,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 60.96 176.5299 0)
+			(at 62.23 176.5299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10944,7 +10944,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.1152 179.07 0)
+			(at 59.3852 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10955,7 +10955,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 175.26 0)
+			(at 58.42 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10966,7 +10966,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 57.15 175.26 0)
+			(at 58.42 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12058,7 +12058,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 48.26 175.26 0)
+		(at 49.53 175.26 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12068,7 +12068,7 @@
 		(dnp no)
 		(uuid "bf0d0352-ab11-4c11-9ef3-dd5bb86e6a66")
 		(property "Reference" "U4"
-			(at 51.054 166.116 0)
+			(at 52.324 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12078,7 +12078,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 48.26 168.91 0)
+			(at 49.53 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12089,7 +12089,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 175.26 0)
+			(at 49.53 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12100,7 +12100,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 48.26 175.26 0)
+			(at 49.53 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12111,7 +12111,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 48.26 175.26 0)
+			(at 49.53 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
