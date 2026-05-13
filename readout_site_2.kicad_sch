@@ -2942,6 +2942,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR08"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDA"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDA_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDA_1_1"
+				(text "A"
+					(at 0 -1.778 0)
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "READOUT 1\nR1 REMOVED"
 		(exclude_from_sim no)
@@ -3088,6 +3211,12 @@
 		(uuid "90b3013f-ca22-42e0-b15f-1d84f594ae17")
 	)
 	(junction
+		(at 85.09 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1d36297-47b4-4e3a-9624-070c359af7ef")
+	)
+	(junction
 		(at 209.55 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3189,6 +3318,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 49.53) (xy 129.54 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dddee7b-5696-4d73-8d23-f37b3e48e72c")
+	)
+	(wire
+		(pts
 			(xy 144.78 115.57) (xy 147.32 115.57)
 		)
 		(stroke
@@ -3246,6 +3385,16 @@
 			(type default)
 		)
 		(uuid "1fa052f8-8a33-42d6-8321-22db2ce4435e")
+	)
+	(wire
+		(pts
+			(xy 85.09 135.89) (xy 85.09 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23406787-12cb-4416-9abe-70318aaaf32f")
 	)
 	(wire
 		(pts
@@ -3349,6 +3498,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 49.53) (xy 129.54 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4350b732-fea2-461e-a995-e1219f94d438")
+	)
+	(wire
+		(pts
 			(xy 116.84 106.68) (xy 123.19 106.68)
 		)
 		(stroke
@@ -3359,13 +3518,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 49.53) (xy 132.08 50.8)
+			(xy 81.28 140.97) (xy 81.28 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4e668f94-71b2-468a-8602-d7ccce5fa7e0")
+		(uuid "493b6fac-a2c0-4950-bca4-bf02a2e9dce0")
 	)
 	(wire
 		(pts
@@ -3436,16 +3595,6 @@
 			(type default)
 		)
 		(uuid "6c380766-e5f5-4550-ab3c-448955667215")
-	)
-	(wire
-		(pts
-			(xy 85.09 135.89) (xy 85.09 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c4bda3a-c8b4-420e-bb47-b313d5b8ac47")
 	)
 	(wire
 		(pts
@@ -3559,16 +3708,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 139.7) (xy 139.7 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a18fdca-846c-4ed6-836f-5e9b2b8c4ee3")
-	)
-	(wire
-		(pts
 			(xy 101.6 121.92) (xy 104.14 121.92)
 		)
 		(stroke
@@ -3599,6 +3738,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 139.7) (xy 139.7 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fa47d9b-56bb-4e23-948c-617eaff6fdd6")
+	)
+	(wire
+		(pts
 			(xy 154.94 115.57) (xy 162.56 115.57)
 		)
 		(stroke
@@ -3609,16 +3758,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 49.53) (xy 132.08 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96d9c71e-0842-4300-9661-4026e1298876")
-	)
-	(wire
-		(pts
 			(xy 139.7 129.54) (xy 139.7 132.08)
 		)
 		(stroke
@@ -3626,6 +3765,16 @@
 			(type default)
 		)
 		(uuid "9b3ac623-fac3-4328-91ec-740dfbc9d5b9")
+	)
+	(wire
+		(pts
+			(xy 85.09 139.7) (xy 99.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c7dc06e-d194-4c82-9bd0-219d68e56b74")
 	)
 	(wire
 		(pts
@@ -3799,6 +3948,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 137.16) (xy 99.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4dce139-60cd-4e23-95e1-f7c1326af97c")
+	)
+	(wire
+		(pts
 			(xy 234.95 45.72) (xy 241.3 45.72)
 		)
 		(stroke
@@ -3809,6 +3968,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 139.7) (xy 85.09 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb5c22eb-6df9-47fd-9936-724e4c5e970e")
+	)
+	(wire
+		(pts
 			(xy 85.09 127) (xy 85.09 128.27)
 		)
 		(stroke
@@ -3816,16 +3985,6 @@
 			(type default)
 		)
 		(uuid "ebb3f76e-6e06-42cd-bf14-4de2602f5c1c")
-	)
-	(wire
-		(pts
-			(xy 99.06 138.43) (xy 99.06 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5a139dc-1f97-48a9-bd32-8509ae03b1a9")
 	)
 	(wire
 		(pts
@@ -4608,84 +4767,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 85.09 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2678df61-9426-45a7-9619-3fdf72e9f777")
-		(property "Reference" "#PWR026"
-			(at 85.09 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 85.09 142.748 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 85.09 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5da04ad-3dc5-470a-b53b-f9e4c3d6b44a")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "74xx:74HC04")
 		(at 199.39 45.72 0)
 		(unit 2)
@@ -4880,84 +4961,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 99.06 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "31f8bc32-f7bf-40a8-8e76-1322687e4d1b")
-		(property "Reference" "#PWR025"
-			(at 99.06 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 99.06 142.748 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ed73b8c-5a35-4775-b01a-76aac54887f1")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 91.44 127 90)
 		(unit 1)
@@ -5108,6 +5111,83 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
 					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 139.7 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "508c2b39-9d5e-4a04-b7d1-b282560742a9")
+		(property "Reference" "#PWR054"
+			(at 139.7 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 135.636 142.748 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 139.7 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33af2b6f-7d46-4e90-aafd-ac930e6d4ea3")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -5468,6 +5548,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDA")
+		(at 81.28 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76d36661-fc3e-4c66-8da6-25bd33b5e2a3")
+		(property "Reference" "#PWR053"
+			(at 81.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 77.216 142.748 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 81.28 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34367c8f-d4f1-41a7-b257-8c1ad8cfec26")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 185.42 55.88 0)
 		(unit 1)
@@ -5617,6 +5774,83 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
 					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 129.54 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "811999d1-5277-4c1f-9c23-dd8fd4dd9f47")
+		(property "Reference" "#PWR052"
+			(at 129.54 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 133.858 52.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 129.54 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20c75f83-d5ae-4159-b54e-adfab655b250")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -6773,162 +7007,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
 					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 139.7 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f86efcb0-7742-4f24-819e-b59a89ba511b")
-		(property "Reference" "#PWR031"
-			(at 139.7 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.7 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "298693be-72c1-4009-9475-d515b2631613")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 132.08 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f93ad2c9-a302-42bc-964a-6fce5c86fca7")
-		(property "Reference" "#PWR015"
-			(at 132.08 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 55.118 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 132.08 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66925551-abd9-4021-8756-8b6bb47466a1")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
-					(reference "#PWR015")
 					(unit 1)
 				)
 			)
