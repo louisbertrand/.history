@@ -5542,12 +5542,12 @@
 		)
 		(uuid "8bf486a9-4491-46ba-a35b-d5877d5c88e0")
 	)
-	(text "(RED LED) N.C."
+	(text "(DISABLE ONBOARD 3V3 REG)"
 		(exclude_from_sim no)
-		(at 189.992 49.022 0)
+		(at 186.436 47.244 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
 			(justify right)
 		)
