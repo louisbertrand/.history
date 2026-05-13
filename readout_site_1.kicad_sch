@@ -9692,10 +9692,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b0ee0620-b86a-42fa-aae0-3109f462c9da")
 		(property "Reference" "Q1"
-			(at 83.82 189.2299 0)
+			(at 94.488 192.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9706,7 +9705,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 83.82 191.7699 0)
+			(at 96.266 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
