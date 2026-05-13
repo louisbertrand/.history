@@ -5824,6 +5824,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 57.15) (xy 212.09 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31d6abfc-68a5-4ca0-99fa-9968456525dc")
+	)
+	(wire
+		(pts
 			(xy 222.25 115.57) (xy 219.71 115.57)
 		)
 		(stroke
@@ -6094,7 +6104,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 57.15) (xy 217.17 57.15)
+			(xy 195.58 57.15) (xy 212.09 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6354,6 +6364,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 57.15) (xy 218.44 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f7b4e34-e834-4f46-b24e-3d7085def55c")
+	)
+	(wire
+		(pts
 			(xy 59.69 182.88) (xy 59.69 187.96)
 		)
 		(stroke
@@ -6434,6 +6454,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 52.07) (xy 220.98 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac5f4ac7-6c60-4033-a436-5bb66ae514e6")
+	)
+	(wire
+		(pts
 			(xy 36.83 161.29) (xy 36.83 162.56)
 		)
 		(stroke
@@ -6511,6 +6541,16 @@
 			(type default)
 		)
 		(uuid "ca3e18e0-392b-4831-9271-14c559326b1c")
+	)
+	(wire
+		(pts
+			(xy 222.25 62.23) (xy 220.98 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbc3048c-9918-44af-ab4c-df5230d0c3ed")
 	)
 	(wire
 		(pts
@@ -9802,7 +9842,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_3_Open")
-		(at 220.98 57.15 270)
+		(at 222.25 57.15 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9813,7 +9853,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6bc56dc-385b-41f3-a5b6-4ba6e9b1836b")
 		(property "Reference" "JP3"
-			(at 223.52 55.8799 90)
+			(at 224.79 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9824,7 +9864,7 @@
 			)
 		)
 		(property "Value" "Jumper_3_Open"
-			(at 223.52 58.4199 90)
+			(at 224.79 58.4199 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9836,7 +9876,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 57.15 0)
+			(at 222.25 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9847,7 +9887,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 57.15 0)
+			(at 212.09 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9858,7 +9898,7 @@
 			)
 		)
 		(property "Description" "Jumper, 3-pole, both open"
-			(at 208.28 57.15 0)
+			(at 209.55 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9869,7 +9909,7 @@
 			)
 		)
 		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
-			(at 203.2 57.15 0)
+			(at 204.47 57.15 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -9880,7 +9920,7 @@
 			)
 		)
 		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
-			(at 200.66 55.88 0)
+			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
