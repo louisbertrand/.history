@@ -6672,7 +6672,7 @@
 	)
 	(global_label "TIAMPOUT2"
 		(shape input)
-		(at 203.2 64.77 0)
+		(at 200.66 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6682,7 +6682,7 @@
 		)
 		(uuid "48a7a046-21da-4729-9af0-6c4e9b253fe2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.4057 64.77 0)
+			(at 213.8657 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6792,7 +6792,7 @@
 	)
 	(global_label "FASTAMPOUT1"
 		(shape input)
-		(at 231.14 62.23 0)
+		(at 200.66 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6802,7 +6802,7 @@
 		)
 		(uuid "ccadcd45-c912-4f37-84a9-7165bf624de9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.1276 62.23 0)
+			(at 216.6476 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6816,7 +6816,7 @@
 	)
 	(global_label "VOLTAMPOUT1"
 		(shape input)
-		(at 223.52 49.53 0)
+		(at 200.66 57.15 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6826,7 +6826,7 @@
 		)
 		(uuid "e0676c1c-8628-48e6-81be-f0c8011c73cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 239.5681 49.53 0)
+			(at 216.7081 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
