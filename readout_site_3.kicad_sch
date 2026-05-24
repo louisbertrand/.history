@@ -5068,7 +5068,7 @@
 				)
 			)
 		)
-		(property "Value" "1M0"
+		(property "Value" "100k"
 			(at 200.66 37.846 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5078,7 +5078,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
 			(at 200.66 37.338 90)
 			(hide yes)
 			(show_name no)
@@ -5238,7 +5238,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal"
 			(at 187.198 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -7212,7 +7212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" ""
 			(at 204.47 25.7048 0)
 			(hide yes)
 			(show_name no)
