@@ -3894,12 +3894,6 @@
 		(uuid "ab29ff63-bc23-4e9b-82ef-3b3340ea2514")
 	)
 	(junction
-		(at 121.92 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac021e6c-1912-4ddb-b023-c8c5dab2bd98")
-	)
-	(junction
 		(at 146.05 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3934,12 +3928,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f92b7b67-0b53-4736-8f10-c84c20943d0c")
-	)
-	(junction
-		(at 100.33 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ffeefdfc-be41-4fdb-9caa-5e805c6d6dea")
 	)
 	(wire
 		(pts
@@ -4423,16 +4411,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 99.06) (xy 124.46 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c54c991-a634-44f9-ad55-cab49462e538")
-	)
-	(wire
-		(pts
 			(xy 233.68 45.72) (xy 234.95 45.72)
 		)
 		(stroke
@@ -4710,16 +4688,6 @@
 			(type default)
 		)
 		(uuid "e99729bb-3dc2-4fbf-ae7c-6b710e108d1f")
-	)
-	(wire
-		(pts
-			(xy 69.85 99.06) (xy 124.46 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecfb953c-2826-46ce-9b9f-d3c12a641b9e")
 	)
 	(wire
 		(pts
@@ -5025,7 +4993,7 @@
 	)
 	(global_label "CATHODE3"
 		(shape input)
-		(at 69.85 99.06 180)
+		(at 67.31 100.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5035,7 +5003,7 @@
 		)
 		(uuid "14b864db-39ea-48ea-9692-7a82b7cbf24a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.2491 99.06 0)
+			(at 54.7091 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
