@@ -5917,7 +5917,7 @@
 		)
 		(uuid "c02a1368-5b9d-49bf-94ba-a55f951b9025")
 	)
-	(text "BIAS VOLTAGE"
+	(text "(EXCLUDE FROM FIRST PASS PCB)"
 		(exclude_from_sim no)
 		(at 73.66 98.806 0)
 		(effects
