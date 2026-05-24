@@ -3838,6 +3838,17 @@
 		)
 		(uuid "1ca79837-99b6-4cc6-9147-89e034321ca4")
 	)
+	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = ANODE TO GND FOR FAST ONLY"
+		(exclude_from_sim no)
+		(at 15.24 109.982 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2a1a55f7-8137-4bd2-adaf-c383a96a26a9")
+	)
 	(text "PULSE DETECT ONLY"
 		(exclude_from_sim no)
 		(at 208.28 22.098 0)
