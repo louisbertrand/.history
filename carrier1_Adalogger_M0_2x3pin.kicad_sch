@@ -5825,11 +5825,12 @@
 		(start 16.51 88.9)
 		(end 134.62 149.86)
 		(stroke
-			(width 0)
-			(type default)
+			(width 0.127)
+			(type solid)
 		)
 		(fill
-			(type none)
+			(type color)
+			(color 0 0 0 0)
 		)
 		(uuid "fac7702c-85a9-446d-a9c0-1a968e2f1ddf")
 	)
