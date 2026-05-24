@@ -3792,6 +3792,12 @@
 		(uuid "5f93939a-cd42-476e-9769-959587f8a769")
 	)
 	(junction
+		(at 60.96 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63deb8a9-97af-47e6-a3ba-1bb7d6007c1b")
+	)
+	(junction
 		(at 234.95 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4006,6 +4012,16 @@
 			(type default)
 		)
 		(uuid "23406787-12cb-4416-9abe-70318aaaf32f")
+	)
+	(wire
+		(pts
+			(xy 60.96 121.92) (xy 60.96 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2451c5dd-ce00-429e-9cdf-7dbb5973b9f5")
 	)
 	(wire
 		(pts
@@ -4359,6 +4375,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 121.92) (xy 101.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c7bd9f9-a091-425e-b3f9-3de77fd6a9b5")
+	)
+	(wire
+		(pts
 			(xy 215.9 41.91) (xy 215.9 45.72)
 		)
 		(stroke
@@ -4539,7 +4565,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 121.92) (xy 101.6 121.92)
+			(xy 39.37 121.92) (xy 60.96 121.92)
 		)
 		(stroke
 			(width 0)
@@ -7780,7 +7806,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54SW")
-		(at 60.96 133.35 0)
+		(at 60.96 129.54 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7791,7 +7817,7 @@
 		(dnp no)
 		(uuid "d43955d2-99d3-4284-97f3-ece39dd7fe9d")
 		(property "Reference" "D4"
-			(at 60.96 139.7 0)
+			(at 60.96 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7801,7 +7827,7 @@
 			)
 		)
 		(property "Value" "BAT54SW"
-			(at 60.96 137.16 0)
+			(at 60.96 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7811,7 +7837,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 62.865 136.525 0)
+			(at 62.865 132.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7823,7 +7849,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 57.912 133.35 0)
+			(at 57.912 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7834,7 +7860,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 60.96 133.35 0)
+			(at 60.96 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
