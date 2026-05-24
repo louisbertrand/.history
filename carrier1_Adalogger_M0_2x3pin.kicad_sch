@@ -7905,16 +7905,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 80.01) (xy 240.03 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0085deb-6f54-4eac-9bb3-5396994389c7")
-	)
-	(wire
-		(pts
 			(xy 115.57 171.45) (xy 115.57 166.37)
 		)
 		(stroke
@@ -10967,6 +10957,7 @@
 		(uuid "43bd727f-eb20-4035-b110-227d0a05fb7a")
 		(property "Reference" "C32"
 			(at 240.284 83.058 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
