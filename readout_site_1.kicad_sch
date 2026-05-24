@@ -4561,16 +4561,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 35.56) (xy 148.59 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23eb22f4-4605-4ef8-99f0-9f65d47c44fa")
-	)
-	(wire
-		(pts
 			(xy 96.52 109.22) (xy 100.33 109.22)
 		)
 		(stroke
@@ -4651,7 +4641,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 27.94) (xy 152.4 35.56)
+			(xy 148.59 27.94) (xy 148.59 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4771,7 +4761,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 27.94) (xy 157.48 27.94)
+			(xy 148.59 27.94) (xy 153.67 27.94)
 		)
 		(stroke
 			(width 0)
@@ -5098,6 +5088,16 @@
 			(type default)
 		)
 		(uuid "6f925ca3-2f19-41cd-bcfa-7bf4c64d5aa0")
+	)
+	(wire
+		(pts
+			(xy 157.48 34.29) (xy 153.67 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7090c6ff-0e5a-45a3-a48c-0ece00f19560")
 	)
 	(wire
 		(pts
@@ -5951,6 +5951,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 27.94) (xy 157.48 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2dea0a5-5886-42b3-a2da-fc84988fcb01")
+	)
+	(wire
+		(pts
 			(xy 102.87 162.56) (xy 102.87 175.26)
 		)
 		(stroke
@@ -6431,7 +6441,7 @@
 	)
 	(global_label "ANODE1"
 		(shape input)
-		(at 157.48 27.94 0)
+		(at 157.48 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6441,7 +6451,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.8433 27.94 0)
+			(at 167.8433 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
