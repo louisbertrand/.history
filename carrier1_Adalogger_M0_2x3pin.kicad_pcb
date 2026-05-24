@@ -20369,7 +20369,7 @@
 	(footprint "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "e94ac33e-40bf-4446-8e21-863079ce5243")
-		(at -16.825 99.26)
+		(at -13 99.26)
 		(descr "SO, 14 Pin (https://www.st.com/resource/en/datasheet/l6491.pdf)")
 		(tags "SO SO")
 		(property "Reference" "U4"
