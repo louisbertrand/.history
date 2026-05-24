@@ -5944,6 +5944,12 @@
 		(uuid "2063f3ea-fa78-4a47-a1da-5f1723ba8bf5")
 	)
 	(junction
+		(at 251.46 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21b0a5c4-19c4-46c9-93b9-7c4f9e89b3eb")
+	)
+	(junction
 		(at 111.76 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6172,12 +6178,6 @@
 		(uuid "f3840061-f70c-4e36-96c5-ecb12e29d843")
 	)
 	(junction
-		(at 251.46 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f41b9c2a-f710-4287-870e-cd18e611a297")
-	)
-	(junction
 		(at 40.64 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6195,7 +6195,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 77.47) (xy 251.46 82.55)
+			(xy 251.46 77.47) (xy 251.46 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6905,7 +6905,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 90.17) (xy 240.03 91.44)
+			(xy 240.03 88.9) (xy 240.03 91.44)
 		)
 		(stroke
 			(width 0)
@@ -6975,7 +6975,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 91.44) (xy 251.46 90.17)
+			(xy 251.46 91.44) (xy 251.46 88.9)
 		)
 		(stroke
 			(width 0)
@@ -7915,7 +7915,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 80.01) (xy 240.03 82.55)
+			(xy 240.03 80.01) (xy 240.03 81.28)
 		)
 		(stroke
 			(width 0)
@@ -10966,7 +10966,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 240.03 86.36 0)
+		(at 240.03 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10976,7 +10976,7 @@
 		(dnp no)
 		(uuid "43bd727f-eb20-4035-b110-227d0a05fb7a")
 		(property "Reference" "C32"
-			(at 240.284 84.328 0)
+			(at 240.284 83.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10987,7 +10987,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 240.792 88.646 0)
+			(at 240.792 87.376 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10998,7 +10998,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 240.9952 90.17 0)
+			(at 240.9952 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11009,7 +11009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 86.36 0)
+			(at 240.03 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11020,7 +11020,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 240.03 86.36 0)
+			(at 240.03 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13126,7 +13126,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 251.46 86.36 0)
+		(at 251.46 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13137,7 +13137,7 @@
 		(fields_autoplaced yes)
 		(uuid "88d49a52-ef5b-431b-8158-fdb1b447759b")
 		(property "Reference" "C31"
-			(at 255.27 85.0899 0)
+			(at 255.27 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13148,7 +13148,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 255.27 87.6299 0)
+			(at 255.27 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13159,7 +13159,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 252.4252 90.17 0)
+			(at 252.4252 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13170,7 +13170,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 86.36 0)
+			(at 251.46 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13181,7 +13181,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 251.46 86.36 0)
+			(at 251.46 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
