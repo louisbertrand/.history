@@ -5824,7 +5824,7 @@
 				)
 			)
 		)
-		(property "Value" "10pf"
+		(property "Value" "100nf"
 			(at 126.492 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
