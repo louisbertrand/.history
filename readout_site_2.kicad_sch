@@ -7071,7 +7071,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 40.894 138.43 0)
+			(at 41.402 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
