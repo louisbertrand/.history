@@ -3430,6 +3430,12 @@
 		(uuid "2b214eb5-358b-4b33-94f0-74313aef6a16")
 	)
 	(junction
+		(at 52.07 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c93427e-df33-4d40-8dc5-d0935d5dbd81")
+	)
+	(junction
 		(at 48.26 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3859,7 +3865,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 134.62) (xy 52.07 139.7)
+			(xy 52.07 134.62) (xy 52.07 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4106,6 +4112,26 @@
 			(type default)
 		)
 		(uuid "a1d96d90-0f88-4c17-b5a2-99dc01671dca")
+	)
+	(wire
+		(pts
+			(xy 52.07 137.16) (xy 52.07 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa423d94-c66f-478a-a1fe-e8f7625f3b0c")
+	)
+	(wire
+		(pts
+			(xy 48.26 137.16) (xy 52.07 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aafc85c8-3646-41ad-bfef-2ef1cf320f38")
 	)
 	(wire
 		(pts
@@ -7045,7 +7071,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 36.576 137.414 0)
+			(at 40.894 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
