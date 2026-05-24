@@ -3669,6 +3669,16 @@
 		)
 		(uuid "473a75ac-2ac4-4f1e-8f8a-351116c75feb")
 	)
+	(text "VIN PROTECTION\nREF TAOE CH.4X 3RD ED TIA\n(FILE: 4xp3_TIA.PDF)"
+		(exclude_from_sim no)
+		(at 38.354 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "75285138-74b4-4b84-bd9a-bcb6bb9f3b8c")
+	)
 	(text "READOUT 1 SITE 2"
 		(exclude_from_sim no)
 		(at 126.238 22.098 0)
