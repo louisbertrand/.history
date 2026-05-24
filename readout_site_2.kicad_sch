@@ -3711,7 +3711,7 @@
 	)
 	(text "ALTERNATIVE SCHOTTKY\n(FASTER, ONE LESS COMPONENT)"
 		(exclude_from_sim no)
-		(at 60.96 141.986 0)
+		(at 61.214 141.732 0)
 		(effects
 			(font
 				(size 0.762 0.762)
