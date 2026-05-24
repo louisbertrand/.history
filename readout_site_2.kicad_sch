@@ -3424,6 +3424,12 @@
 		(uuid "2a265f4e-890e-4b89-9adc-ee3a4ef15a9b")
 	)
 	(junction
+		(at 52.07 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b214eb5-358b-4b33-94f0-74313aef6a16")
+	)
+	(junction
 		(at 123.19 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3446,12 +3452,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ff3253b-69b6-4343-b31b-2a19fa34bab5")
-	)
-	(junction
-		(at 52.07 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e47728c-c2e3-45df-99df-a84f8a69a53b")
 	)
 	(junction
 		(at 85.09 127)
@@ -3547,7 +3547,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 121.92) (xy 52.07 123.19)
+			(xy 52.07 121.92) (xy 52.07 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6885,7 +6885,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 45.72 130.81 0)
+		(at 45.72 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6895,7 +6895,7 @@
 		(dnp no)
 		(uuid "ca2e8e80-c85d-4344-9ea6-02fd422793eb")
 		(property "Reference" "Q2"
-			(at 42.672 127 0)
+			(at 42.672 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6906,7 +6906,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 36.576 136.144 0)
+			(at 36.576 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6917,7 +6917,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 50.8 132.715 0)
+			(at 50.8 133.985 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6930,7 +6930,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 45.72 130.81 0)
+			(at 45.72 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6942,7 +6942,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 45.72 130.81 0)
+			(at 45.72 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6953,7 +6953,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 45.72 130.81 0)
+			(at 45.72 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6964,7 +6964,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 45.72 130.81 0)
+			(at 45.72 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7313,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 54.61 128.27 180)
+		(at 54.61 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7323,7 +7323,7 @@
 		(dnp no)
 		(uuid "ddd5c60b-20fb-4d82-86b8-302b6c27dd75")
 		(property "Reference" "Q3"
-			(at 56.388 132.842 0)
+			(at 56.388 134.112 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7334,7 +7334,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 49.53 129.5399 0)
+			(at 49.53 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +7346,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 49.53 126.365 0)
+			(at 49.53 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7359,7 +7359,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 54.61 128.27 0)
+			(at 54.61 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7371,7 +7371,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 54.61 128.27 0)
+			(at 54.61 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7382,7 +7382,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 54.61 128.27 0)
+			(at 54.61 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7393,7 +7393,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 54.61 128.27 0)
+			(at 54.61 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
