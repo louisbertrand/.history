@@ -7781,6 +7781,7 @@
 	(symbol
 		(lib_id "Diode:BAT54SW")
 		(at 60.96 133.35 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7788,10 +7789,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d43955d2-99d3-4284-97f3-ece39dd7fe9d")
 		(property "Reference" "D4"
-			(at 60.96 127 0)
+			(at 60.96 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7801,7 +7801,7 @@
 			)
 		)
 		(property "Value" "BAT54SW"
-			(at 60.96 129.54 0)
+			(at 60.96 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7811,7 +7811,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 62.865 130.175 0)
+			(at 62.865 136.525 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
