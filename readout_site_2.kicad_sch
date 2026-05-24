@@ -7295,10 +7295,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ddd5c60b-20fb-4d82-86b8-302b6c27dd75")
 		(property "Reference" "Q3"
-			(at 50.8 128.2699 0)
+			(at 57.658 132.842 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
