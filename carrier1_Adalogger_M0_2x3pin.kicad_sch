@@ -13147,7 +13147,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "1u"
 			(at 255.27 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
