@@ -3890,7 +3890,7 @@
 		)
 		(uuid "738430b9-97bd-4df0-b7c8-fb4d4826405e")
 	)
-	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
+	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
 		(at 8.89 173.482 0)
 		(effects
@@ -6465,7 +6465,7 @@
 	)
 	(global_label "FAST1"
 		(shape input)
-		(at 38.1 180.34 180)
+		(at 22.86 165.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6475,7 +6475,7 @@
 		)
 		(uuid "76418e45-1880-440b-bfc2-86cd15499493")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.551 180.34 0)
+			(at 14.311 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
