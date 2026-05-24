@@ -3892,7 +3892,7 @@
 	)
 	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
-		(at 8.89 173.482 0)
+		(at 16.764 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4086,6 +4086,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "685b3c72-36ec-43ca-87be-bce90f99a21a")
+	)
+	(junction
+		(at 43.18 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e951b2b-7531-4478-9c47-4894534533ca")
 	)
 	(junction
 		(at 91.44 185.42)
@@ -5262,6 +5268,16 @@
 			(type default)
 		)
 		(uuid "8db0a4ef-9a9a-4cfb-a005-96376b44ddb7")
+	)
+	(wire
+		(pts
+			(xy 38.1 180.34) (xy 43.18 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f618271-5aea-4c61-a1b3-62e868f46ace")
 	)
 	(wire
 		(pts
