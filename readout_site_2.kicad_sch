@@ -5805,7 +5805,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 130.81 138.43 90)
+		(at 130.81 138.43 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5815,7 +5815,7 @@
 		(dnp no)
 		(uuid "2d3aeb71-e44c-4649-95ff-e0a8f442dab3")
 		(property "Reference" "C34"
-			(at 130.81 134.62 90)
+			(at 127 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5825,7 +5825,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 127.508 140.462 90)
+			(at 132.842 141.732 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5835,7 +5835,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 137.4648 0)
+			(at 129.8448 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
