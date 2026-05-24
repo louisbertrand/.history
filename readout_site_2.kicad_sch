@@ -3836,6 +3836,12 @@
 		(uuid "7ff3253b-69b6-4343-b31b-2a19fa34bab5")
 	)
 	(junction
+		(at 133.35 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86931930-de41-49da-8a98-6a5f3807b349")
+	)
+	(junction
 		(at 85.09 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4097,7 +4103,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 130.81) (xy 133.35 130.81)
+			(xy 130.81 129.54) (xy 133.35 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4484,16 +4490,6 @@
 			(type default)
 		)
 		(uuid "84e67b15-0814-402e-8d4c-8cb4da330f06")
-	)
-	(wire
-		(pts
-			(xy 133.35 130.81) (xy 133.35 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84f1de75-1119-4e9d-bd55-fbdb3c766375")
 	)
 	(wire
 		(pts
@@ -7408,7 +7404,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 130.81 130.81 90)
+		(at 130.81 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7419,7 +7415,7 @@
 		(fields_autoplaced yes)
 		(uuid "962bf054-3fac-45e0-8642-a8c3201efeb0")
 		(property "Reference" "#PWR034"
-			(at 134.62 130.81 0)
+			(at 134.62 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7430,7 +7426,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 127 130.8099 90)
+			(at 127 129.5399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7441,7 +7437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 130.81 0)
+			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7452,7 +7448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 130.81 0)
+			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7463,7 +7459,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 130.81 130.81 0)
+			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
