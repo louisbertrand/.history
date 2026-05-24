@@ -3913,7 +3913,7 @@
 	)
 	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
-		(at 156.21 47.752 0)
+		(at 160.02 45.212 0)
 		(effects
 			(font
 				(size 1.27 1.27)
