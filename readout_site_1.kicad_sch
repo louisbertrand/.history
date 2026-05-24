@@ -3911,7 +3911,7 @@
 		)
 		(uuid "b05fcc7b-6d67-4f07-a262-197e4def5403")
 	)
-	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
+	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO DGND"
 		(exclude_from_sim no)
 		(at 162.56 41.148 0)
 		(effects
