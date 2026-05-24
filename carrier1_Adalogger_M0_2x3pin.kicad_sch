@@ -9922,7 +9922,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AZ1117-3.3")
-		(at 228.6 81.28 0)
+		(at 226.06 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9933,7 +9933,7 @@
 		(fields_autoplaced yes)
 		(uuid "20d35ac9-adc0-4c60-9449-6679d048b567")
 		(property "Reference" "U12"
-			(at 228.6 74.93 0)
+			(at 226.06 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9943,7 +9943,7 @@
 			)
 		)
 		(property "Value" "AZ1117-3.3"
-			(at 228.6 77.47 0)
+			(at 226.06 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9953,7 +9953,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 228.6 74.93 0)
+			(at 226.06 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9965,7 +9965,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1117.pdf"
-			(at 228.6 81.28 0)
+			(at 226.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9976,7 +9976,7 @@
 			)
 		)
 		(property "Description" "1A 20V Fixed LDO Linear Regulator, 3.3V, SOT-89/SOT-223/TO-220/TO-252/TO-263"
-			(at 228.6 81.28 0)
+			(at 226.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
