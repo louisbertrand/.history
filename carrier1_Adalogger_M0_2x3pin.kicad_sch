@@ -5962,6 +5962,12 @@
 		(uuid "2c2ad3c5-8354-4a41-bb72-77200318eb0c")
 	)
 	(junction
+		(at 251.46 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35442be3-deee-45f5-8052-60cfb5eb84ab")
+	)
+	(junction
 		(at 87.63 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6601,7 +6607,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 88.9) (xy 227.33 88.9)
+			(xy 229.87 80.01) (xy 251.46 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6668,16 +6674,6 @@
 			(type default)
 		)
 		(uuid "3df1d969-21f7-419f-9817-a239ce207592")
-	)
-	(wire
-		(pts
-			(xy 242.57 88.9) (xy 251.46 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ebc5296-a523-4bf3-bb2e-28b85daf52ef")
 	)
 	(wire
 		(pts
@@ -10014,7 +10010,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AZ1117-3.3")
-		(at 233.68 74.93 0)
+		(at 233.68 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10025,7 +10021,7 @@
 		(fields_autoplaced yes)
 		(uuid "20d35ac9-adc0-4c60-9449-6679d048b567")
 		(property "Reference" "U12"
-			(at 233.68 68.58 0)
+			(at 233.68 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10035,7 +10031,7 @@
 			)
 		)
 		(property "Value" "AZ1117-3.3"
-			(at 233.68 71.12 0)
+			(at 233.68 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10045,7 +10041,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 233.68 68.58 0)
+			(at 233.68 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10057,7 +10053,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1117.pdf"
-			(at 233.68 74.93 0)
+			(at 233.68 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10068,7 +10064,7 @@
 			)
 		)
 		(property "Description" "1A 20V Fixed LDO Linear Regulator, 3.3V, SOT-89/SOT-223/TO-220/TO-252/TO-263"
-			(at 233.68 74.93 0)
+			(at 233.68 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
