@@ -7817,7 +7817,7 @@
 		(dnp no)
 		(uuid "d43955d2-99d3-4284-97f3-ece39dd7fe9d")
 		(property "Reference" "D4"
-			(at 60.96 135.89 0)
+			(at 56.642 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7827,7 +7827,7 @@
 			)
 		)
 		(property "Value" "BAT54SW"
-			(at 60.96 133.35 0)
+			(at 66.04 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
