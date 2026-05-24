@@ -3913,7 +3913,7 @@
 	)
 	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
-		(at 162.56 41.91 0)
+		(at 162.56 41.148 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6465,7 +6465,7 @@
 	)
 	(global_label "FAST1"
 		(shape input)
-		(at 171.45 45.72 180)
+		(at 171.45 44.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6475,7 +6475,7 @@
 		)
 		(uuid "80964f4f-8bc8-48e1-b26d-3de7cc4b44ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.901 45.72 0)
+			(at 162.901 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
