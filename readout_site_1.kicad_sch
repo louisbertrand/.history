@@ -3932,7 +3932,7 @@
 		)
 		(uuid "f16e27e4-9cdf-41b8-a913-148d0d349907")
 	)
-	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
+	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
 		(at 136.398 96.012 0)
 		(effects
