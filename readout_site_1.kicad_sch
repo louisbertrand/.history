@@ -3861,7 +3861,7 @@
 	)
 	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = ANODE TO GND FOR FAST ONLY"
 		(exclude_from_sim no)
-		(at 146.558 31.75 0)
+		(at 143.002 23.368 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4561,6 +4561,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 35.56) (xy 148.59 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23eb22f4-4605-4ef8-99f0-9f65d47c44fa")
+	)
+	(wire
+		(pts
 			(xy 96.52 109.22) (xy 100.33 109.22)
 		)
 		(stroke
@@ -4638,6 +4648,16 @@
 			(type default)
 		)
 		(uuid "2c05604c-454c-42a1-9f43-4106d2c9469d")
+	)
+	(wire
+		(pts
+			(xy 152.4 27.94) (xy 152.4 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd9017b-c413-4761-b6e4-44cf6de649f2")
 	)
 	(wire
 		(pts
@@ -4751,7 +4771,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 35.56) (xy 156.21 35.56)
+			(xy 152.4 27.94) (xy 157.48 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6411,7 +6431,7 @@
 	)
 	(global_label "ANODE1"
 		(shape input)
-		(at 156.21 35.56 0)
+		(at 157.48 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6421,7 +6441,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.5733 35.56 0)
+			(at 167.8433 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
