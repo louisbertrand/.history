@@ -3911,7 +3911,7 @@
 		)
 		(uuid "b05fcc7b-6d67-4f07-a262-197e4def5403")
 	)
-	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
+	(text "1-2 = FAST1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
 		(at 160.02 45.212 0)
 		(effects
@@ -4206,12 +4206,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cbeb4579-6e83-4d93-acc0-a18ffbc3415e")
-	)
-	(junction
-		(at 185.42 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3a61166-666f-4989-aca0-e8abf854259b")
 	)
 	(junction
 		(at 72.39 109.22)
@@ -5732,16 +5726,6 @@
 			(type default)
 		)
 		(uuid "df545c9f-d0c1-4d03-aa5d-48038cd5f180")
-	)
-	(wire
-		(pts
-			(xy 179.07 49.53) (xy 185.42 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e063cabf-de2f-46da-b2eb-994e476e34c9")
 	)
 	(wire
 		(pts
