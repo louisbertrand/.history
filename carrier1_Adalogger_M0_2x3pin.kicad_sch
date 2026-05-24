@@ -10602,7 +10602,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
 			(at 40.64 175.26 0)
 			(hide yes)
 			(show_name no)
