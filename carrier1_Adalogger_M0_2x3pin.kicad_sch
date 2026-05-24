@@ -5926,6 +5926,8 @@
 		(effects
 			(font
 				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 		)
 		(uuid "ea07e683-82e9-430f-9d10-0129113fc8cc")
