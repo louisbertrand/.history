@@ -3711,10 +3711,10 @@
 	)
 	(text "ALTERNATIVE SCHOTTKY\n(FASTER, ONE LESS COMPONENT)"
 		(exclude_from_sim no)
-		(at 59.69 142.748 0)
+		(at 60.96 141.986 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.762 0.762)
 			)
 		)
 		(uuid "ee11ba33-c048-4a80-a1b8-cff9f37f61a5")
