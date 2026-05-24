@@ -7957,7 +7957,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12192,7 +12192,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
 			(at 226.06 49.53 0)
 			(hide yes)
 			(show_name no)
