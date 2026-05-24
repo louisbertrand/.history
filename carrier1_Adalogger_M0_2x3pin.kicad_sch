@@ -5919,7 +5919,7 @@
 	)
 	(text "(EXCLUDE FROM FIRST PASS PCB)"
 		(exclude_from_sim no)
-		(at 73.66 98.806 0)
+		(at 92.964 98.298 0)
 		(effects
 			(font
 				(size 2.54 2.54)
