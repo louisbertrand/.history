@@ -7279,7 +7279,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_3_Open")
-		(at 146.05 100.33 90)
+		(at 147.32 105.41 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7290,7 +7290,7 @@
 		(dnp no)
 		(uuid "2bc3b7f0-e3d0-41c2-868e-ad798bea0006")
 		(property "Reference" "JP6"
-			(at 143.51 99.0599 90)
+			(at 144.78 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7301,7 +7301,7 @@
 			)
 		)
 		(property "Value" "Jumper_3_Open"
-			(at 143.51 101.5999 90)
+			(at 144.78 106.6799 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7313,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 100.33 0)
+			(at 147.32 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7324,7 +7324,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 100.33 0)
+			(at 157.48 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7335,7 +7335,7 @@
 			)
 		)
 		(property "Description" "Jumper, 3-pole, both open"
-			(at 158.75 100.33 0)
+			(at 160.02 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +7346,7 @@
 			)
 		)
 		(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
-			(at 163.83 100.33 0)
+			(at 165.1 105.41 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -7357,7 +7357,7 @@
 			)
 		)
 		(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
-			(at 166.37 99.06 0)
+			(at 167.64 104.14 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
