@@ -7899,7 +7899,7 @@
 				)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "5k1"
 			(at 151.13 117.856 90)
 			(show_name no)
 			(do_not_autoplace no)
