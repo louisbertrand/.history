@@ -3764,6 +3764,12 @@
 		(uuid "112cde4c-5392-4336-b7d0-0a6eeded917c")
 	)
 	(junction
+		(at 133.35 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "153ec388-7a3f-4078-ad53-d32b2b0d7153")
+	)
+	(junction
 		(at 170.18 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4091,7 +4097,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 129.54) (xy 137.16 129.54)
+			(xy 128.27 129.54) (xy 133.35 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4751,6 +4757,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 129.54) (xy 133.35 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6974c31-3e9d-4193-ae07-86bf2c4258bc")
+	)
+	(wire
+		(pts
 			(xy 196.85 26.67) (xy 190.5 26.67)
 		)
 		(stroke
@@ -4828,6 +4844,16 @@
 			(type default)
 		)
 		(uuid "ebb3f76e-6e06-42cd-bf14-4de2602f5c1c")
+	)
+	(wire
+		(pts
+			(xy 133.35 129.54) (xy 137.16 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef92aa01-9a70-4061-a0be-71f0a32fa0de")
 	)
 	(wire
 		(pts
@@ -5805,7 +5831,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 130.81 138.43 180)
+		(at 133.35 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5815,7 +5841,7 @@
 		(dnp no)
 		(uuid "2d3aeb71-e44c-4649-95ff-e0a8f442dab3")
 		(property "Reference" "C34"
-			(at 125.984 138.176 0)
+			(at 128.524 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5825,7 +5851,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 126.492 141.224 0)
+			(at 129.032 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5835,7 +5861,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.8448 134.62 0)
+			(at 132.3848 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5846,7 +5872,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 138.43 0)
+			(at 133.35 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5857,7 +5883,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 130.81 138.43 0)
+			(at 133.35 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
