@@ -5821,6 +5821,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 16.51 90.17)
+		(end 134.62 146.05)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fac7702c-85a9-446d-a9c0-1a968e2f1ddf")
+	)
 	(text "Vz=33V"
 		(exclude_from_sim yes)
 		(at 99.06 123.444 0)
