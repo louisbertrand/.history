@@ -3508,12 +3508,6 @@
 		(uuid "e2fd1732-369d-4502-b860-f99c8a926bc5")
 	)
 	(junction
-		(at 101.6 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7d6275f-dcfb-4a95-9fc6-173fa7da2faa")
-	)
-	(junction
 		(at 139.7 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3731,7 +3725,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 121.92) (xy 101.6 121.92)
+			(xy 64.77 121.92) (xy 101.6 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4655,7 +4649,7 @@
 	)
 	(global_label "ANODE2"
 		(shape input)
-		(at 88.9 121.92 180)
+		(at 64.77 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4665,7 +4659,7 @@
 		)
 		(uuid "bbe85961-ecd0-4768-afac-44c99591c19b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.5367 121.92 0)
+			(at 54.4067 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7287,7 +7281,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 55.88 128.27 180)
+		(at 54.61 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7297,7 +7291,7 @@
 		(dnp no)
 		(uuid "ddd5c60b-20fb-4d82-86b8-302b6c27dd75")
 		(property "Reference" "Q3"
-			(at 57.658 132.842 0)
+			(at 56.388 132.842 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7308,7 +7302,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 50.8 129.5399 0)
+			(at 49.53 129.5399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7320,7 +7314,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 50.8 126.365 0)
+			(at 49.53 126.365 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7333,7 +7327,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 55.88 128.27 0)
+			(at 54.61 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7345,7 +7339,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 55.88 128.27 0)
+			(at 54.61 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7356,7 +7350,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 55.88 128.27 0)
+			(at 54.61 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7367,7 +7361,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 55.88 128.27 0)
+			(at 54.61 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
