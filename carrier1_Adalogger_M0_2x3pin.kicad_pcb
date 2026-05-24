@@ -17797,7 +17797,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 		(layer "F.Cu")
 		(uuid "e37c630c-1d65-420f-8c16-86cd067fc74b")
-		(at -7.85 63.3)
+		(at -9.85 61.3)
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
 		(property "Reference" "U10"
