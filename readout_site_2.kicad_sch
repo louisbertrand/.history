@@ -3738,6 +3738,12 @@
 		(uuid "0fe6f2c9-af07-4e1c-80db-324dc2fc98ba")
 	)
 	(junction
+		(at 49.53 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "112cde4c-5392-4336-b7d0-0a6eeded917c")
+	)
+	(junction
 		(at 162.56 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4413,7 +4419,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 121.92) (xy 49.53 121.92)
+			(xy 27.94 121.92) (xy 49.53 121.92)
 		)
 		(stroke
 			(width 0)
@@ -5147,7 +5153,7 @@
 	)
 	(global_label "ANODE2"
 		(shape input)
-		(at 29.21 121.92 180)
+		(at 27.94 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5157,7 +5163,7 @@
 		)
 		(uuid "bbe85961-ecd0-4768-afac-44c99591c19b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.8467 121.92 0)
+			(at 17.5767 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
