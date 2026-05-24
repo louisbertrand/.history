@@ -3732,13 +3732,13 @@
 		(uuid "0c95439f-8992-4063-898b-c3f51513c905")
 	)
 	(junction
-		(at 52.07 124.46)
+		(at 41.91 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0fe6f2c9-af07-4e1c-80db-324dc2fc98ba")
 	)
 	(junction
-		(at 49.53 121.92)
+		(at 39.37 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "112cde4c-5392-4336-b7d0-0a6eeded917c")
@@ -3774,10 +3774,16 @@
 		(uuid "2a265f4e-890e-4b89-9adc-ee3a4ef15a9b")
 	)
 	(junction
-		(at 52.07 137.16)
+		(at 41.91 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c93427e-df33-4d40-8dc5-d0935d5dbd81")
+	)
+	(junction
+		(at 101.6 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4082c045-c619-4044-a303-cf0eeb0d4355")
 	)
 	(junction
 		(at 123.19 106.68)
@@ -3810,12 +3816,6 @@
 		(uuid "90b3013f-ca22-42e0-b15f-1d84f594ae17")
 	)
 	(junction
-		(at 101.6 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f2f107a-599d-433f-8f06-ffc52e866fe9")
-	)
-	(junction
 		(at 85.09 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3846,7 +3846,7 @@
 		(uuid "ac6de5b4-1e58-4142-9065-bf4f8ffc9326")
 	)
 	(junction
-		(at 49.53 123.19)
+		(at 39.37 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf850afa-7b48-4dfa-964d-0a65ff2cd192")
@@ -3870,7 +3870,7 @@
 		(uuid "dc562b1c-06c8-4d9f-8e3f-82e0dfc5ddf8")
 	)
 	(junction
-		(at 48.26 137.16)
+		(at 38.1 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1255d5e-67d8-46b1-8f01-da14565e3848")
@@ -4009,7 +4009,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 123.19) (xy 49.53 123.19)
+			(xy 41.91 123.19) (xy 39.37 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4059,7 +4059,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 137.16) (xy 48.26 137.16)
+			(xy 30.48 137.16) (xy 38.1 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4139,7 +4139,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 127) (xy 48.26 123.19)
+			(xy 38.1 127) (xy 38.1 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4159,7 +4159,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 129.54) (xy 59.69 124.46)
+			(xy 49.53 129.54) (xy 49.53 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4169,7 +4169,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 123.19) (xy 49.53 123.19)
+			(xy 38.1 123.19) (xy 39.37 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4229,7 +4229,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 134.62) (xy 52.07 137.16)
+			(xy 41.91 134.62) (xy 41.91 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4369,7 +4369,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 124.46) (xy 52.07 124.46)
+			(xy 49.53 124.46) (xy 41.91 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4419,7 +4419,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 121.92) (xy 49.53 121.92)
+			(xy 27.94 121.92) (xy 39.37 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4469,7 +4469,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 132.08) (xy 40.64 137.16)
+			(xy 30.48 132.08) (xy 30.48 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4479,7 +4479,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 121.92) (xy 49.53 123.19)
+			(xy 39.37 121.92) (xy 39.37 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4489,7 +4489,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 137.16) (xy 52.07 139.7)
+			(xy 41.91 137.16) (xy 41.91 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4499,7 +4499,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 137.16) (xy 52.07 137.16)
+			(xy 38.1 137.16) (xy 41.91 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4539,7 +4539,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 121.92) (xy 101.6 121.92)
+			(xy 39.37 121.92) (xy 101.6 121.92)
 		)
 		(stroke
 			(width 0)
@@ -4689,7 +4689,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 123.19) (xy 52.07 124.46)
+			(xy 41.91 123.19) (xy 41.91 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6921,7 +6921,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 52.07 139.7 0)
+		(at 41.91 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6931,7 +6931,7 @@
 		(dnp no)
 		(uuid "94c7fda8-25e8-4a89-97c2-de4ab0e758dc")
 		(property "Reference" "#PWR065"
-			(at 52.07 146.05 0)
+			(at 41.91 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6942,7 +6942,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 48.006 141.478 0)
+			(at 37.846 141.478 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6952,7 +6952,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 139.7 0)
+			(at 41.91 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6963,7 +6963,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 139.7 0)
+			(at 41.91 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6974,7 +6974,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 52.07 139.7 0)
+			(at 41.91 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7434,7 +7434,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 45.72 132.08 0)
+		(at 35.56 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7444,7 +7444,7 @@
 		(dnp no)
 		(uuid "ca2e8e80-c85d-4344-9ea6-02fd422793eb")
 		(property "Reference" "Q2"
-			(at 42.672 128.27 0)
+			(at 32.512 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7455,7 +7455,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 41.402 138.43 0)
+			(at 31.242 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7466,7 +7466,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 50.8 133.985 0)
+			(at 40.64 133.985 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7479,7 +7479,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 45.72 132.08 0)
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7491,7 +7491,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 45.72 132.08 0)
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7502,7 +7502,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 45.72 132.08 0)
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7513,7 +7513,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 45.72 132.08 0)
+			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7946,7 +7946,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 54.61 129.54 180)
+		(at 44.45 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7956,7 +7956,7 @@
 		(dnp no)
 		(uuid "ddd5c60b-20fb-4d82-86b8-302b6c27dd75")
 		(property "Reference" "Q3"
-			(at 56.388 134.112 0)
+			(at 46.228 134.112 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7967,7 +7967,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 49.53 130.8099 0)
+			(at 39.37 130.8099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7979,7 +7979,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 49.53 127.635 0)
+			(at 39.37 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7992,7 +7992,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 54.61 129.54 0)
+			(at 44.45 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,7 +8004,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 54.61 129.54 0)
+			(at 44.45 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8015,7 +8015,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 54.61 129.54 0)
+			(at 44.45 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8026,7 +8026,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 54.61 129.54 0)
+			(at 44.45 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
