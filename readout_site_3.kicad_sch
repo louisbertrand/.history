@@ -3733,7 +3733,7 @@
 	)
 	(text "VIN PROTECTION\nREF TAOE CH.4X 3RD ED TIA\n(FILE: 4xp3_TIA.PDF)"
 		(exclude_from_sim no)
-		(at 99.314 142.24 0)
+		(at 84.074 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3743,7 +3743,7 @@
 	)
 	(text "ALTERNATIVE SCHOTTKY\n(FASTER, ONE LESS COMPONENT)"
 		(exclude_from_sim no)
-		(at 122.174 137.922 0)
+		(at 106.934 120.142 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -3810,7 +3810,7 @@
 		(uuid "03d60bcd-885c-4f8e-87b1-be7b9eedccf8")
 	)
 	(junction
-		(at 102.87 120.65)
+		(at 87.63 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0da569c3-836d-447e-9456-43c12945b017")
@@ -3822,7 +3822,7 @@
 		(uuid "0f4ec4da-e764-4d08-8104-31dfc78ce575")
 	)
 	(junction
-		(at 121.92 132.08)
+		(at 106.68 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11d30b1e-f2cb-49cc-86aa-aeabb21018cf")
@@ -3858,13 +3858,13 @@
 		(uuid "67862efd-9ece-440b-81ab-1b3f06904958")
 	)
 	(junction
-		(at 100.33 119.38)
+		(at 85.09 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74af6d02-a791-498b-8c0c-d3a702e142d8")
 	)
 	(junction
-		(at 102.87 133.35)
+		(at 87.63 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8867b36d-fba0-4fe9-be93-e89f9e5bb660")
@@ -3906,7 +3906,7 @@
 		(uuid "c0844c17-8104-4aa0-bc95-7c636846428f")
 	)
 	(junction
-		(at 99.06 133.35)
+		(at 83.82 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd9c2550-d25f-4049-9dc6-9a16925e9ad2")
@@ -3941,7 +3941,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 133.35) (xy 102.87 133.35)
+			(xy 83.82 115.57) (xy 87.63 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3991,7 +3991,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 132.08) (xy 121.92 133.35)
+			(xy 106.68 114.3) (xy 106.68 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4001,7 +4001,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 128.27) (xy 91.44 133.35)
+			(xy 76.2 110.49) (xy 76.2 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4031,7 +4031,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 133.35) (xy 102.87 135.89)
+			(xy 87.63 115.57) (xy 87.63 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4051,7 +4051,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 125.73) (xy 114.3 132.08)
+			(xy 99.06 107.95) (xy 99.06 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4081,7 +4081,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 125.73) (xy 110.49 120.65)
+			(xy 95.25 107.95) (xy 95.25 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4091,7 +4091,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 132.08) (xy 121.92 132.08)
+			(xy 99.06 114.3) (xy 106.68 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4101,7 +4101,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 118.11) (xy 121.92 120.65)
+			(xy 106.68 100.33) (xy 106.68 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4301,7 +4301,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 119.38) (xy 100.33 119.38)
+			(xy 87.63 101.6) (xy 85.09 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4331,7 +4331,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 133.35) (xy 99.06 133.35)
+			(xy 76.2 115.57) (xy 83.82 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4361,7 +4361,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 130.81) (xy 102.87 133.35)
+			(xy 87.63 113.03) (xy 87.63 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4431,7 +4431,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 123.19) (xy 99.06 119.38)
+			(xy 83.82 105.41) (xy 83.82 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4461,7 +4461,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 119.38) (xy 100.33 119.38)
+			(xy 83.82 101.6) (xy 85.09 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4471,7 +4471,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 120.65) (xy 102.87 120.65)
+			(xy 95.25 102.87) (xy 87.63 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4511,7 +4511,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 118.11) (xy 121.92 118.11)
+			(xy 85.09 100.33) (xy 106.68 100.33)
 		)
 		(stroke
 			(width 0)
@@ -4521,7 +4521,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 119.38) (xy 102.87 120.65)
+			(xy 87.63 101.6) (xy 87.63 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4621,7 +4621,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 118.11) (xy 100.33 119.38)
+			(xy 85.09 100.33) (xy 85.09 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4661,7 +4661,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 132.08) (xy 129.54 132.08)
+			(xy 106.68 114.3) (xy 114.3 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4671,7 +4671,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 125.73) (xy 129.54 132.08)
+			(xy 114.3 107.95) (xy 114.3 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5209,7 +5209,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 102.87 135.89 0)
+		(at 87.63 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5219,7 +5219,7 @@
 		(dnp no)
 		(uuid "0e3bbdbd-2ad3-4314-9728-ab1c80fae10e")
 		(property "Reference" "#PWR067"
-			(at 102.87 142.24 0)
+			(at 87.63 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5230,7 +5230,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 98.806 137.668 0)
+			(at 83.566 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5240,7 +5240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 135.89 0)
+			(at 87.63 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5251,7 +5251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 135.89 0)
+			(at 87.63 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5262,7 +5262,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 102.87 135.89 0)
+			(at 87.63 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5684,7 +5684,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 96.52 128.27 0)
+		(at 81.28 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5694,7 +5694,7 @@
 		(dnp no)
 		(uuid "3e358fa1-addf-467e-9c24-d70b719aa19c")
 		(property "Reference" "Q4"
-			(at 93.472 124.46 0)
+			(at 78.232 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5705,7 +5705,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 92.202 134.62 0)
+			(at 76.962 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5716,7 +5716,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 101.6 130.175 0)
+			(at 86.36 112.395 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5729,7 +5729,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 96.52 128.27 0)
+			(at 81.28 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5741,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 96.52 128.27 0)
+			(at 81.28 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5752,7 +5752,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 96.52 128.27 0)
+			(at 81.28 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5763,7 +5763,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 96.52 128.27 0)
+			(at 81.28 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5793,7 +5793,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 105.41 125.73 180)
+		(at 90.17 107.95 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5803,7 +5803,7 @@
 		(dnp no)
 		(uuid "5ed3df0c-e5f0-4c9b-8ca5-bc1c26c14d8a")
 		(property "Reference" "Q5"
-			(at 107.188 130.302 0)
+			(at 91.948 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5814,7 +5814,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 100.33 126.9999 0)
+			(at 85.09 109.2199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5826,7 +5826,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 100.33 123.825 0)
+			(at 85.09 106.045 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5839,7 +5839,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 105.41 125.73 0)
+			(at 90.17 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +5851,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 105.41 125.73 0)
+			(at 90.17 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5862,7 +5862,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 105.41 125.73 0)
+			(at 90.17 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +5873,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 105.41 125.73 0)
+			(at 90.17 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6060,7 +6060,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54SW")
-		(at 121.92 125.73 0)
+		(at 106.68 107.95 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6071,7 +6071,7 @@
 		(dnp no)
 		(uuid "918dbc36-a724-4ff8-bac8-30bd5bafadf7")
 		(property "Reference" "D5"
-			(at 117.602 122.174 0)
+			(at 102.362 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6081,7 +6081,7 @@
 			)
 		)
 		(property "Value" "BAT54SW"
-			(at 121.92 129.286 0)
+			(at 106.68 111.506 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6091,7 +6091,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 123.825 128.905 0)
+			(at 108.585 111.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6103,7 +6103,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 118.872 125.73 0)
+			(at 103.632 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6114,7 +6114,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 121.92 125.73 0)
+			(at 106.68 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7090,7 +7090,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 121.92 133.35 0)
+		(at 106.68 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7100,7 +7100,7 @@
 		(dnp no)
 		(uuid "c0c79f98-1e49-4a97-a041-26701feabdf7")
 		(property "Reference" "#PWR068"
-			(at 121.92 139.7 0)
+			(at 106.68 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7111,7 +7111,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 117.856 135.128 0)
+			(at 102.616 117.348 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7121,7 +7121,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 133.35 0)
+			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7132,7 +7132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 133.35 0)
+			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7143,7 +7143,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 121.92 133.35 0)
+			(at 106.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
