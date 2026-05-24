@@ -5822,6 +5822,19 @@
 		)
 	)
 	(rectangle
+		(start 166.37 109.22)
+		(end 284.48 170.18)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 10 10 10 0.1019607843)
+		)
+		(uuid "f023a609-96b0-49cc-a1b3-7db1cf44879a")
+	)
+	(rectangle
 		(start 16.51 88.9)
 		(end 134.62 149.86)
 		(stroke
