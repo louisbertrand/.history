@@ -8284,30 +8284,6 @@
 			)
 		)
 	)
-	(global_label "MINUSBIAS"
-		(shape input)
-		(at 95.25 29.21 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4eecbcd9-3b2f-4f04-8ac1-ce4591f19d3e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.3348 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "+BIAS"
 		(shape input)
 		(at 116.84 111.76 0)
@@ -8369,6 +8345,30 @@
 		(uuid "6b4eedfb-fbc5-44eb-bca7-0d72428e8f21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 248.9419 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+BIAS"
+		(shape input)
+		(at 99.06 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "726868da-a73c-442c-bde3-1b4bdea9a0ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.7905 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
