@@ -5825,7 +5825,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 132.842 141.732 90)
+			(at 127.762 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
