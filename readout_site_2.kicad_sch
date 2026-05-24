@@ -5815,7 +5815,7 @@
 		(dnp no)
 		(uuid "2d3aeb71-e44c-4649-95ff-e0a8f442dab3")
 		(property "Reference" "C34"
-			(at 127 138.43 90)
+			(at 125.984 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
