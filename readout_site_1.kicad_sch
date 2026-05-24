@@ -3838,7 +3838,7 @@
 		)
 		(uuid "1ca79837-99b6-4cc6-9147-89e034321ca4")
 	)
-	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = ANODE TO GND FOR FAST ONLY"
+	(text "1-2 = ANODE1 TO AMPLIFIER\n2-3 = AMP IN TO GND"
 		(exclude_from_sim no)
 		(at 15.24 109.982 0)
 		(effects
