@@ -3709,6 +3709,16 @@
 		)
 		(uuid "b600e473-6188-4439-ac57-9ab1f7488ad0")
 	)
+	(text "ALTERNATIVE SCHOTTKY\n(FASTER, ONE LESS COMPONENT)"
+		(exclude_from_sim no)
+		(at 59.69 142.748 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ee11ba33-c048-4a80-a1b8-cff9f37f61a5")
+	)
 	(text_box "READOUT SITE 2 corresponds to ONSEMI App Note AND9782/D\nbiasing and readout configuration in Fig.13 (right).\nReadout is from the anode with a transimpedance amp\nwith mid-supply biasing.\nThe TIA output (TP11) is a negative going pulse.\nFAST2 and TIAMPOUT1 outputs are positive going pulses."
 		(exclude_from_sim no)
 		(at 159.385 149.86 0)
