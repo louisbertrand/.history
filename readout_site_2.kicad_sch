@@ -3836,7 +3836,7 @@
 		(uuid "90b3013f-ca22-42e0-b15f-1d84f594ae17")
 	)
 	(junction
-		(at 85.09 139.7)
+		(at 85.09 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1d36297-47b4-4e3a-9624-070c359af7ef")
@@ -4031,7 +4031,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 135.89) (xy 85.09 139.7)
+			(xy 85.09 135.89) (xy 85.09 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4201,7 +4201,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 140.97) (xy 81.28 139.7)
+			(xy 81.28 142.24) (xy 81.28 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4531,7 +4531,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 139.7) (xy 99.06 139.7)
+			(xy 85.09 140.97) (xy 99.06 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4761,7 +4761,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 137.16) (xy 99.06 139.7)
+			(xy 99.06 137.16) (xy 99.06 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4791,7 +4791,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 139.7) (xy 85.09 139.7)
+			(xy 81.28 140.97) (xy 85.09 140.97)
 		)
 		(stroke
 			(width 0)
@@ -6469,7 +6469,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 81.28 140.97 0)
+		(at 81.28 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6479,7 +6479,7 @@
 		(dnp no)
 		(uuid "76d36661-fc3e-4c66-8da6-25bd33b5e2a3")
 		(property "Reference" "#PWR053"
-			(at 81.28 147.32 0)
+			(at 81.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6490,7 +6490,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 77.216 142.748 0)
+			(at 77.216 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6500,7 +6500,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 140.97 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6511,7 +6511,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 140.97 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +6522,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 81.28 140.97 0)
+			(at 81.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8334,7 +8334,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 87.122 135.636 90)
+			(at 87.122 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
