@@ -103,7 +103,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -12538,7 +12537,7 @@
 				)
 			)
 		)
-		(property "Value" "10nf"
+		(property "Value" "100nf"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "d2e06705-9b7e-4848-9ed5-083235c0b11b")
@@ -18271,7 +18270,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "GND_16")
-			(pintype "power_in")
+			(pintype "passive")
 			(uuid "c3c45f6a-11a9-4b72-a70a-072746973657")
 		)
 		(pad "17" thru_hole oval
