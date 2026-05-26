@@ -8333,7 +8333,7 @@
 				)
 			)
 		)
-		(property "Value" "10nf"
+		(property "Value" "100nf"
 			(at 87.122 135.636 90)
 			(show_name no)
 			(do_not_autoplace no)
