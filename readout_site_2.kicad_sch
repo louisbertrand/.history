@@ -8324,7 +8324,7 @@
 		(dnp no)
 		(uuid "fd02e200-3583-4350-a32c-b6db2b38f3df")
 		(property "Reference" "C11"
-			(at 81.28 132.08 90)
+			(at 80.518 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8334,7 +8334,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 88.138 135.128 0)
+			(at 80.772 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
