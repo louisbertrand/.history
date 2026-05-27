@@ -25295,7 +25295,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at -5.335 59.545 0)
+			(at 4.165 1.545 0)
 			(layer "F.Fab")
 			(uuid "d0da79dd-7892-422e-870d-5564bc24ef36")
 			(effects
