@@ -24576,7 +24576,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "f0d7292e-0085-4a5d-8afe-a9231d801ec8")
-		(at -44.26 86.225 90)
+		(at -44.26 87.5 90)
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "TP4"
