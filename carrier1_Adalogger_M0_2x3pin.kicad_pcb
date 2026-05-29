@@ -21086,7 +21086,7 @@
 			)
 		)
 		(property "Value" "Jumper_3_Open"
-			(at -9.565 47.84 270)
+			(at 0 14.08 270)
 			(layer "F.Fab")
 			(uuid "5b81ab63-313b-4b51-8c3a-40112e263a43")
 			(effects
