@@ -4016,12 +4016,6 @@
 		(uuid "2fb8d3c4-7bb1-43f4-9712-b23b160378ff")
 	)
 	(junction
-		(at 213.36 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30ba0fcd-3335-4b98-8faa-9c25fbb93b54")
-	)
-	(junction
 		(at 209.55 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4152,12 +4146,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95fd204a-472e-4a54-a403-84f7367e7ef2")
-	)
-	(junction
-		(at 227.33 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "97c1e07e-3beb-490c-bec7-022442dd90f6")
 	)
 	(junction
 		(at 92.71 109.22)
@@ -4291,7 +4279,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 93.98) (xy 227.33 93.98)
+			(xy 267.97 104.14) (xy 227.33 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5191,7 +5179,17 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 93.98) (xy 217.17 93.98)
+			(xy 227.33 104.14) (xy 227.33 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83141498-1517-4382-ae0b-bc3d2b801671")
+	)
+	(wire
+		(pts
+			(xy 213.36 104.14) (xy 260.35 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5788,6 +5786,16 @@
 			(type default)
 		)
 		(uuid "dcac16e7-5d62-4e73-8b7f-dee0ed7af3eb")
+	)
+	(wire
+		(pts
+			(xy 213.36 104.14) (xy 213.36 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd546e84-af9f-4218-9f67-9f05ee0e3f4c")
 	)
 	(wire
 		(pts
@@ -11014,7 +11022,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 220.98 93.98 90)
+		(at 264.16 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11024,7 +11032,7 @@
 		(dnp no)
 		(uuid "bf7217c3-c656-4183-995c-318b6db1dd77")
 		(property "Reference" "R9"
-			(at 221.234 91.694 90)
+			(at 264.414 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11034,7 +11042,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 220.98 96.266 90)
+			(at 264.16 106.426 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11044,7 +11052,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 220.98 95.758 90)
+			(at 264.16 105.918 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11055,7 +11063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 93.98 0)
+			(at 264.16 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11066,7 +11074,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 220.98 93.98 0)
+			(at 264.16 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
