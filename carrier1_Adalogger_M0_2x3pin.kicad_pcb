@@ -21987,7 +21987,7 @@
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "TP6"
-			(at 0 -2.38 0)
+			(at 3.5 -1 0)
 			(layer "F.SilkS")
 			(uuid "8c600e0a-485b-49e4-b744-f590ac717c87")
 			(effects
@@ -24348,7 +24348,7 @@
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "TP5"
-			(at 3.5 0 0)
+			(at 3.5 -1 0)
 			(layer "F.SilkS")
 			(uuid "4ecee053-1040-4684-b20a-35fec4d69fed")
 			(effects
