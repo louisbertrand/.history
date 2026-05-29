@@ -8234,7 +8234,6 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/7f0719c7-0594-43ff-b974-b679bbf6e755/4bf4df12-ed00-4673-951c-08aebc64a588")
 		(sheetname "/READOUT_SITE_1/")
 		(sheetfile "readout_site_1.kicad_sch")
 		(units
@@ -18270,7 +18269,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "GND_16")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "c3c45f6a-11a9-4b72-a70a-072746973657")
 		)
 		(pad "17" thru_hole oval
