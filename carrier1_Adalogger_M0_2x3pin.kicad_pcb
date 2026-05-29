@@ -24805,11 +24805,11 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "f3017af8-2e5c-4ddb-a7ed-488f8961d623")
-		(at -94.05 134.5)
+		(at -95 136.5 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at 0 -1.68 0)
+			(at 0 -1.68 90)
 			(layer "F.SilkS")
 			(uuid "1fa65d88-aa73-4e2d-b583-07b6b13d4467")
 			(effects
@@ -24820,7 +24820,7 @@
 			)
 		)
 		(property "Value" "10pf"
-			(at 0 1.68 0)
+			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "aed088a5-9800-4397-ba69-9c2bd53c7fbb")
 			(effects
@@ -24831,7 +24831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cabd083c-1d67-4875-87a2-badce0ec36a3")
@@ -24842,7 +24842,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6ccdc8fe-6e70-4a89-a29f-290d3112ec37")
@@ -24853,7 +24853,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "dc85ac71-ee09-4a6f-9032-ee4fb2a66dda")
@@ -24919,7 +24919,7 @@
 			(uuid "884c945d-eb2a-4924-baa9-f097a40a8826")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "7f1f56dc-6f88-4402-b364-905794523ed8")
 			(effects
@@ -24930,7 +24930,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0)
+			(at -0.95 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -24939,7 +24939,7 @@
 			(uuid "5741430e-856b-4e19-97bc-f621b1cf98e7")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0)
+			(at 0.95 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
