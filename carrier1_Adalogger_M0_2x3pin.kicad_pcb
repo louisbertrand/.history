@@ -22214,7 +22214,7 @@
 	(footprint "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "e52e53ad-dbbf-45e1-b3e7-b7143e2ddbe1")
-		(at -49.825 7.945)
+		(at -84 131.5)
 		(descr "SO, 8 Pin (https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf)")
 		(tags "SO SO")
 		(property "Reference" "U9"
