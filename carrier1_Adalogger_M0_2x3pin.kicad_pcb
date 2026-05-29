@@ -24580,7 +24580,7 @@
 		(property "Reference" "TP4"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
-			(uuid "0df8b442-335a-46ed-9bc1-4d9b4a891716")
+			(uuid "7e0ab5a3-3fac-4b53-b3f5-e2dd6df2ff67")
 			(effects
 				(font
 					(size 1 1)
@@ -24591,7 +24591,7 @@
 		(property "Value" "Conn_01x01_Pin"
 			(at 0 2.38 90)
 			(layer "F.Fab")
-			(uuid "3d266ed9-ad40-4524-a642-2159f4233b71")
+			(uuid "369c098e-93f6-4299-a102-30a931dec91e")
 			(effects
 				(font
 					(size 1 1)
@@ -24603,7 +24603,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8ee19640-81db-429c-99dc-42fa85f33ef8")
+			(uuid "756681b6-4812-459f-b9ff-4b86d0fc7ee4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24614,7 +24614,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd86c0d0-af1c-4d0e-a71f-99935ea1bb29")
+			(uuid "f0cef79d-a3cc-4cd7-b4ac-8f13e7446e21")
 			(effects
 				(font
 					(size 1.27 1.27)
