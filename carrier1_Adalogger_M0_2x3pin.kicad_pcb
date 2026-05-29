@@ -14610,7 +14610,7 @@
 			)
 		)
 		(property "Value" "OPA2354xxD"
-			(at 0.5 3.4 0)
+			(at 0.5 3.9 0)
 			(layer "F.Fab")
 			(uuid "40948b49-d67a-44e7-94a0-a91133687166")
 			(effects
@@ -20914,7 +20914,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "dc808c49-b855-4e06-8f51-96674e4e28b3")
-		(at -29 128.5 180)
+		(at -29 129 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
