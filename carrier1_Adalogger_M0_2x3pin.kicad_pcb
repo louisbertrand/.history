@@ -15299,11 +15299,11 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "ae5181bb-09a6-4b80-83bb-806dfad51740")
-		(at -104.525 5.725)
+		(at -46.5 129 -90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
-			(at 0 -1.65 0)
+			(at 3 0 90)
 			(layer "F.SilkS")
 			(uuid "e944884a-0804-401f-895e-56bb1e6714a1")
 			(effects
@@ -15314,7 +15314,7 @@
 			)
 		)
 		(property "Value" "TBD"
-			(at 0 1.65 0)
+			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "250d7176-e7f0-4e3c-b254-b93de2730e42")
 			(effects
@@ -15325,7 +15325,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1d8bf699-02df-4983-9b23-8fb177521cc5")
@@ -15336,7 +15336,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "028f7914-e626-4123-a3ed-5088bd34b29e")
@@ -15347,7 +15347,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "bd70d406-15d0-4fb2-a050-bd48cb7c42b0")
@@ -15371,16 +15371,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.227064 -0.735)
-			(end 0.227064 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2e836374-0834-48c2-8afe-8dbbacc97b2a")
-		)
-		(fp_line
 			(start -0.227064 0.735)
 			(end 0.227064 0.735)
 			(stroke
@@ -15389,6 +15379,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "62608265-b971-4ee0-bc16-55d815eee776")
+		)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2e836374-0834-48c2-8afe-8dbbacc97b2a")
 		)
 		(fp_rect
 			(start -1.85 -0.95)
@@ -15413,7 +15413,7 @@
 			(uuid "486df8d7-bd92-4224-aff2-ff777c46861f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a48e1e9b-6b5e-408d-a4ea-370bdf4cbf44")
 			(effects
@@ -15424,7 +15424,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0)
+			(at -1 0 270)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -15433,7 +15433,7 @@
 			(uuid "1d0ddca2-6523-44b6-803e-494bbfab8d7b")
 		)
 		(pad "2" smd roundrect
-			(at 1 0)
+			(at 1 0 270)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
