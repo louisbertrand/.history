@@ -8490,11 +8490,11 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "4dfa11ae-d2c7-483c-b4fe-0a7b720b6ca4")
-		(at -24.625 133.015)
+		(at -30 139.5 90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R38"
-			(at 0 -1.65 0)
+			(at 0 -1.65 90)
 			(layer "F.SilkS")
 			(uuid "ec33fa67-fcb3-4886-bc4a-07f63ba1f64b")
 			(effects
@@ -8505,7 +8505,7 @@
 			)
 		)
 		(property "Value" "500"
-			(at 0 1.65 0)
+			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "7b3a4322-fb45-4764-b591-37efafe49870")
 			(effects
@@ -8516,7 +8516,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "efa610ac-511c-4c14-af16-ddee3cba1001")
@@ -8527,7 +8527,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f3d6e67e-dea9-4ba9-91de-f19beee34f17")
@@ -8538,7 +8538,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0f2818db-0ea8-4f18-a21c-bd68ba93cd38")
@@ -8604,7 +8604,7 @@
 			(uuid "e81527b2-3776-44e0-b3a6-6398ba7478d9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "bbb6305f-bf1f-4d03-9565-f00414d63804")
 			(effects
@@ -8615,7 +8615,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0)
+			(at -1 0 90)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -8624,7 +8624,7 @@
 			(uuid "0f7ca540-0881-436a-b444-4eef8ff15d40")
 		)
 		(pad "2" smd roundrect
-			(at 1 0)
+			(at 1 0 90)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
