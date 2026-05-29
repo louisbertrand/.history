@@ -10573,7 +10573,7 @@
 		(property "Reference" "JP6"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
-			(uuid "a8dca1a3-0775-44b6-8c07-579822bbbcd3")
+			(uuid "e7ce6af9-a13d-4385-96f4-7d317726bb26")
 			(effects
 				(font
 					(size 1 1)
@@ -10584,7 +10584,7 @@
 		(property "Value" "Jumper_3_Open"
 			(at 3 7.46 0)
 			(layer "F.Fab")
-			(uuid "7c5a2c1c-468c-4b98-8c0d-95d55441b777")
+			(uuid "9e030280-2f05-4db6-81be-8df895fa80de")
 			(effects
 				(font
 					(size 1 1)
@@ -10596,7 +10596,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ee49b847-d850-468b-bc97-79f8c21009c0")
+			(uuid "a3db640a-8eab-40e1-9ef4-aaad9006f0e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10607,7 +10607,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "678d1829-d387-4ce9-afbb-9449dc6c6248")
+			(uuid "e8c974d0-bcad-4684-aa93-957947e508c2")
 			(effects
 				(font
 					(size 1.27 1.27)
