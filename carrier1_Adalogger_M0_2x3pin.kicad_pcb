@@ -10567,7 +10567,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "6f959c1e-05a3-4717-8033-f1962793f5c2")
-		(at -50 125)
+		(at -49 125)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP6"
@@ -10582,7 +10582,7 @@
 			)
 		)
 		(property "Value" "Jumper_3_Open"
-			(at 0 7.46 0)
+			(at 3 7.46 0)
 			(layer "F.Fab")
 			(uuid "7c5a2c1c-468c-4b98-8c0d-95d55441b777")
 			(effects
@@ -15299,7 +15299,7 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "ae5181bb-09a6-4b80-83bb-806dfad51740")
-		(at -46.5 129 -90)
+		(at -43.5 129 -90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
@@ -19203,7 +19203,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "ce4aabd7-e7a2-4fb2-b3d6-52073b4e53b2")
-		(at -44 128.95 90)
+		(at -41 128.95 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C8"
