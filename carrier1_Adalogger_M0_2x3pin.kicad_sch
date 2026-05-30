@@ -9999,7 +9999,7 @@
 	(symbol
 		(lib_id "74xx:74HC04")
 		(at 40.64 143.51 0)
-		(unit 1)
+		(unit 6)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10007,7 +10007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d48de490-3c59-4466-a78f-914f18ac80ac")
-		(property "Reference" "U15"
+		(property "Reference" "U3"
 			(at 42.164 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10105,8 +10105,8 @@
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "U15")
-					(unit 1)
+					(reference "U3")
+					(unit 6)
 				)
 			)
 		)
