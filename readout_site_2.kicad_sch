@@ -3872,6 +3872,12 @@
 		(uuid "c5c414b5-1b7c-41cf-8f28-f38e137bfe00")
 	)
 	(junction
+		(at 194.31 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8529303-5d26-473c-81fa-7ec58e741b5b")
+	)
+	(junction
 		(at 97.79 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3918,6 +3924,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8ea6edb-f7c7-40b9-83a1-e7d142b85541")
+	)
+	(wire
+		(pts
+			(xy 194.31 100.33) (xy 195.58 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d08cab-21c2-40cf-9bf3-6d7b9d100f2d")
 	)
 	(wire
 		(pts
@@ -4401,6 +4417,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 100.33) (xy 194.31 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785d96ee-5501-4e23-bb6a-be4bf57ef9e9")
+	)
+	(wire
+		(pts
 			(xy 210.82 80.01) (xy 210.82 86.36)
 		)
 		(stroke
@@ -4821,7 +4847,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 100.33) (xy 195.58 100.33)
+			(xy 190.5 100.33) (xy 194.31 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7263,7 +7289,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 195.58 106.68 180)
+		(at 194.31 106.68 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7273,7 +7299,7 @@
 		(dnp no)
 		(uuid "9625c564-fda1-45a0-9c6f-5526d5211f91")
 		(property "Reference" "C36"
-			(at 191.008 106.426 0)
+			(at 189.738 106.426 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7283,7 +7309,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 191.262 109.474 0)
+			(at 189.992 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7293,7 +7319,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 194.6148 102.87 0)
+			(at 193.3448 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7304,7 +7330,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 106.68 0)
+			(at 194.31 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +7341,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 195.58 106.68 0)
+			(at 194.31 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
