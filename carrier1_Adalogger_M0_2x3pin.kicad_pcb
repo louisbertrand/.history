@@ -13664,7 +13664,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
-			(at -3.5 -0.5 0)
+			(at 3.5 1.5 0)
 			(layer "F.SilkS")
 			(uuid "38a083db-5c6f-45cc-92e5-6186e43c85ef")
 			(effects
@@ -24966,7 +24966,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
-			(at 3.5 0.5 0)
+			(at -3.5 -0.5 0)
 			(layer "F.SilkS")
 			(uuid "941c31f1-8660-462a-bc98-93c52f4d1ce8")
 			(effects
