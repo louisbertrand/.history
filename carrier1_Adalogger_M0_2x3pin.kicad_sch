@@ -4583,12 +4583,6 @@
 		(uuid "24f25518-6137-441d-b8c7-1a7fd56b48de")
 	)
 	(junction
-		(at 76.2 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "26e4921e-4f56-4723-9fea-90bbd777d7c6")
-	)
-	(junction
 		(at 156.21 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4599,12 +4593,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b7c359a-8583-475d-9f5d-4c8873fcc9d7")
-	)
-	(junction
-		(at 76.2 166.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c3cc270-5981-4b02-b036-8a1c56713726")
 	)
 	(junction
 		(at 123.19 166.37)
@@ -4697,12 +4685,6 @@
 		(uuid "a2cb89d8-27c9-4e79-9a39-62288577d8bc")
 	)
 	(junction
-		(at 76.2 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a37859cb-139a-4ff5-8ec6-7d2cae98d482")
-	)
-	(junction
 		(at 99.06 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4793,16 +4775,6 @@
 			(type default)
 		)
 		(uuid "0382e566-dc56-40ea-ab8a-3ed221daa7fd")
-	)
-	(wire
-		(pts
-			(xy 76.2 161.29) (xy 76.2 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "069e109e-f8c6-4d8f-86de-cbb8a50f34a1")
 	)
 	(wire
 		(pts
@@ -4963,16 +4935,6 @@
 			(type default)
 		)
 		(uuid "1f2de335-ecd2-4c42-a728-1982267b4125")
-	)
-	(wire
-		(pts
-			(xy 76.2 184.15) (xy 80.01 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "202d75f2-dc11-4e9d-a0ea-bdee0c269735")
 	)
 	(wire
 		(pts
@@ -5256,7 +5218,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 161.29) (xy 76.2 161.29)
+			(xy 60.96 161.29) (xy 87.63 161.29)
 		)
 		(stroke
 			(width 0)
@@ -5426,16 +5388,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 166.37) (xy 76.2 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68c42bb2-7a8d-40a5-8a78-c85574496423")
-	)
-	(wire
-		(pts
 			(xy 99.06 166.37) (xy 99.06 161.29)
 		)
 		(stroke
@@ -5593,16 +5545,6 @@
 			(type default)
 		)
 		(uuid "82584538-f7be-4f24-8d91-2a743d260d56")
-	)
-	(wire
-		(pts
-			(xy 80.01 166.37) (xy 76.2 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82b6fa4a-9873-4268-8334-f567f6e946ea")
 	)
 	(wire
 		(pts
@@ -5866,16 +5808,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 182.88) (xy 76.2 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0b9a99f-52ff-4452-bde7-b5bb0e1b743e")
-	)
-	(wire
-		(pts
 			(xy 209.55 119.38) (xy 212.09 119.38)
 		)
 		(stroke
@@ -5903,16 +5835,6 @@
 			(type default)
 		)
 		(uuid "a4e9843b-f477-451f-ae56-21422798bc89")
-	)
-	(wire
-		(pts
-			(xy 80.01 179.07) (xy 80.01 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a517ea10-53d6-4d4f-8633-e963e438a775")
 	)
 	(wire
 		(pts
@@ -6013,16 +5935,6 @@
 			(type default)
 		)
 		(uuid "b4231669-2b31-4cb4-b6f5-f20d6e102b6a")
-	)
-	(wire
-		(pts
-			(xy 76.2 184.15) (xy 76.2 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b59e862d-0825-429e-8ad9-de99c8e0cf1e")
 	)
 	(wire
 		(pts
@@ -6216,16 +6128,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 171.45) (xy 80.01 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9339c9b-720e-43a5-aef4-f09950946522")
-	)
-	(wire
-		(pts
 			(xy 168.91 63.5) (xy 173.99 63.5)
 		)
 		(stroke
@@ -6413,16 +6315,6 @@
 			(type default)
 		)
 		(uuid "fa8263da-4352-4511-ab68-9438c8a4d963")
-	)
-	(wire
-		(pts
-			(xy 60.96 161.29) (xy 76.2 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb276b1e-bc06-4d53-8ec8-68a634c5619a")
 	)
 	(wire
 		(pts
@@ -11544,85 +11436,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 76.2 187.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aac604d3-8d11-4fd8-bf40-93084d0b3c13")
-		(property "Reference" "#PWR028"
-			(at 76.2 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 76.2 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a0b76ac-ca7a-4a0f-9a50-b3e3e95f8af9")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
-					(reference "#PWR028")
 					(unit 1)
 				)
 			)
