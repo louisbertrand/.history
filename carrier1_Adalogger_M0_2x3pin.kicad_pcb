@@ -4316,7 +4316,6 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/807b699a-336e-413b-bfe7-aa1489a09b33")
 		(sheetname "/")
 		(sheetfile "carrier1_Adalogger_M0_2x3pin.kicad_sch")
 		(units
