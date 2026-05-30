@@ -4520,16 +4520,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 50.8) (xy 132.08 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "201d55ff-83db-4a0c-8e2d-fc1a7357e141")
-	)
-	(wire
-		(pts
 			(xy 50.8 180.34) (xy 50.8 181.61)
 		)
 		(stroke
@@ -6499,30 +6489,6 @@
 			)
 		)
 	)
-	(global_label "TEMP"
-		(shape input)
-		(at 132.08 53.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "26019cef-e39d-4365-b402-1f5dac100b20")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.9032 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "FASTAMPOUT1"
 		(shape input)
 		(at 229.87 102.87 0)
@@ -6728,30 +6694,6 @@
 		(uuid "f0842895-2698-47c2-b005-561e8686f27f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 140.75 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "+BIAS"
-		(shape input)
-		(at 132.08 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f46018cf-4664-4792-a788-f1bf99e619a2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.8105 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
