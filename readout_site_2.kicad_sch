@@ -5519,9 +5519,9 @@
 			)
 		)
 	)
-	(global_label "+BIAS"
+	(global_label "TEMP"
 		(shape input)
-		(at 181.61 -7.62 0)
+		(at 109.22 -11.43 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5529,9 +5529,9 @@
 			)
 			(justify left)
 		)
-		(uuid "a509f960-5570-4a54-9590-3950e0973df4")
+		(uuid "ab61b87b-37e1-451b-8281-886e1771a8d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.3405 -7.62 0)
+			(at 117.0432 -11.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5564,30 +5564,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "TEMP"
-		(shape input)
-		(at 181.61 -5.08 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c34ea74f-7e58-4b3c-a999-9c05d23ca52e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.4332 -5.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -5652,6 +5628,30 @@
 		(uuid "e9702540-8291-43ae-b457-8a96436b172b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 255.8361 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+BIAS"
+		(shape input)
+		(at 109.22 -13.97 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6131c8f-a500-4d3b-9300-6185b211efd2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.9505 -13.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7556,7 +7556,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 189.23 -2.54 270)
+		(at 116.84 -8.89 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7565,9 +7565,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ad93ab06-becd-4d84-886a-8685c36903f6")
+		(uuid "a6bffbae-6e7f-4f90-84b7-31715bdcc4ec")
 		(property "Reference" "#PWR016"
-			(at 185.42 -2.54 0)
+			(at 113.03 -8.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7578,7 +7578,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 193.04 -2.5401 90)
+			(at 120.65 -8.8901 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7589,7 +7589,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 -2.54 0)
+			(at 116.84 -8.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7600,7 +7600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 -2.54 0)
+			(at 116.84 -8.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7611,7 +7611,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 189.23 -2.54 0)
+			(at 116.84 -8.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7622,7 +7622,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b4274ace-d3a4-4f85-9450-8b84e969e871")
+			(uuid "feda7656-d5e2-417e-93b6-c61d4f8e6bfc")
 		)
 		(instances
 			(project "carrier1_Adalogger_M0_2x3pin"
