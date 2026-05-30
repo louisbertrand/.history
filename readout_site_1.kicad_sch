@@ -8708,7 +8708,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Luciole_Footprints:Readout1 2x3 pins 8x8 holes"
 			(at 116.84 64.77 0)
 			(hide yes)
 			(show_name no)
