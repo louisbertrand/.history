@@ -18269,7 +18269,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "GND_16")
-			(pintype "power_in")
+			(pintype "passive")
 			(uuid "c3c45f6a-11a9-4b72-a70a-072746973657")
 		)
 		(pad "17" thru_hole oval
@@ -19139,6 +19139,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-Pad8)")
+			(pintype "output")
 			(uuid "9cdab284-2514-43a8-9e0d-83a5ae8652ff")
 		)
 		(pad "9" smd roundrect
@@ -19146,6 +19148,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "4b4ff5e5-85af-45a5-9e79-024691900e61")
 		)
 		(pad "10" smd roundrect
@@ -19153,6 +19157,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-Pad10)")
+			(pintype "output")
 			(uuid "acb3743e-482a-436e-aa08-0fbc7f140ba3")
 		)
 		(pad "11" smd roundrect
@@ -19160,6 +19166,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "5226d468-e3dd-4094-bd68-85a683c808a6")
 		)
 		(pad "12" smd roundrect
@@ -19167,6 +19175,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-Pad12)")
+			(pintype "output")
 			(uuid "9bf7b00a-b80b-4c75-95be-4bfa74567164")
 		)
 		(pad "13" smd roundrect
@@ -19174,6 +19184,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "fbe507be-0620-4a48-917d-81e96439778a")
 		)
 		(pad "14" smd roundrect
@@ -23368,6 +23380,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U4-Pad8)")
+			(pintype "output")
 			(uuid "de259d84-2d76-4770-a6b6-0f58249f7465")
 		)
 		(pad "9" smd roundrect
@@ -23375,6 +23389,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "29370571-5ca2-4442-8cdb-8da22f02e3be")
 		)
 		(pad "10" smd roundrect
@@ -23382,6 +23398,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U4-Pad10)")
+			(pintype "output")
 			(uuid "4ddf75aa-0c05-415c-9016-deb23f9fa136")
 		)
 		(pad "11" smd roundrect
@@ -23389,6 +23407,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "71e9e687-6fb7-47b1-899a-6d2039bb7539")
 		)
 		(pad "12" smd roundrect
@@ -23396,6 +23416,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U4-Pad12)")
+			(pintype "output")
 			(uuid "0531da2c-9a26-43f7-8391-2b3a6def94a4")
 		)
 		(pad "13" smd roundrect
@@ -23403,6 +23425,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "3f1bfcb7-ca16-46af-8526-218a2666aeef")
 		)
 		(pad "14" smd roundrect
