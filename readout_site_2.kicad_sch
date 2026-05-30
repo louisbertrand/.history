@@ -5521,17 +5521,17 @@
 	)
 	(global_label "TEMP"
 		(shape input)
-		(at 109.22 -11.43 0)
+		(at 135.89 -12.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "ab61b87b-37e1-451b-8281-886e1771a8d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.0432 -11.43 0)
+			(at 128.0668 -12.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5539,7 +5539,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -5641,17 +5641,17 @@
 	)
 	(global_label "+BIAS"
 		(shape input)
-		(at 109.22 -13.97 0)
+		(at 135.89 -15.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f6131c8f-a500-4d3b-9300-6185b211efd2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.9505 -13.97 0)
+			(at 127.1595 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5659,7 +5659,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -7556,7 +7556,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 116.84 -8.89 270)
+		(at 128.27 -10.16 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7567,7 +7568,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6bffbae-6e7f-4f90-84b7-31715bdcc4ec")
 		(property "Reference" "#PWR016"
-			(at 113.03 -8.89 0)
+			(at 132.08 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7578,7 +7579,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 120.65 -8.8901 90)
+			(at 124.46 -10.1601 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7589,7 +7590,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 -8.89 0)
+			(at 128.27 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7600,7 +7601,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 -8.89 0)
+			(at 128.27 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7611,7 +7612,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 116.84 -8.89 0)
+			(at 128.27 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
