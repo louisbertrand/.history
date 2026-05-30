@@ -2457,7 +2457,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "JP7"
-			(at 2.5 2.54 90)
+			(at 2.5 4.04 90)
 			(layer "F.SilkS")
 			(uuid "06cd8165-21fa-4770-b9c2-f00e61b2e3b3")
 			(effects
