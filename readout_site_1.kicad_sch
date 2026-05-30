@@ -4091,12 +4091,6 @@
 		(uuid "822be5e0-446a-420a-a84e-2259c06a8b17")
 	)
 	(junction
-		(at 129.54 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c24cf3d-2468-4e48-bb73-669a6b6f1969")
-	)
-	(junction
 		(at 102.87 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4357,16 +4351,6 @@
 			(type default)
 		)
 		(uuid "0c62134f-bfee-426d-a471-2314d8e538e3")
-	)
-	(wire
-		(pts
-			(xy 125.73 43.18) (xy 129.54 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0da9393e-bd28-4050-a0d5-c5dc7ddbe03b")
 	)
 	(wire
 		(pts
@@ -4790,16 +4774,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 45.72) (xy 139.7 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f3d18ce-e07c-4b4c-a634-4dc7c4900af5")
-	)
-	(wire
-		(pts
 			(xy 50.8 189.23) (xy 50.8 190.5)
 		)
 		(stroke
@@ -5047,16 +5021,6 @@
 			(type default)
 		)
 		(uuid "69d83130-4407-4d88-b905-8949043a49aa")
-	)
-	(wire
-		(pts
-			(xy 139.7 43.18) (xy 129.54 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ad8bbc0-9356-413d-94ef-89b77a13940f")
 	)
 	(wire
 		(pts
@@ -5907,26 +5871,6 @@
 			(type default)
 		)
 		(uuid "f05babfb-37a9-4d1f-9522-fa172030a1d0")
-	)
-	(wire
-		(pts
-			(xy 129.54 43.18) (xy 129.54 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0a6c1a6-0016-451c-89e3-0ce80fe73031")
-	)
-	(wire
-		(pts
-			(xy 148.59 45.72) (xy 139.7 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f10e8bd4-2404-43ba-a23b-4f65749d569e")
 	)
 	(wire
 		(pts
@@ -11448,83 +11392,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
-		(at 129.54 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dedcb945-c873-46e5-955e-210ad9de611d")
-		(property "Reference" "#PWR011"
-			(at 129.54 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 133.35 46.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 129.54 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f8a55a71-f258-4be8-bee5-734bc1ef3b52")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/7f0719c7-0594-43ff-b974-b679bbf6e755"
-					(reference "#PWR011")
 					(unit 1)
 				)
 			)
