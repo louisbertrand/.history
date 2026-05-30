@@ -3255,7 +3255,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q4"
-			(at 0 -2.4 0)
+			(at -1.4375 2.45 0)
 			(layer "F.SilkS")
 			(uuid "df319057-e26c-479c-a15a-9c352668d098")
 			(effects
@@ -7927,7 +7927,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q5"
-			(at 0 -2.4 0)
+			(at 2 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "d0218d74-d8ae-4ca9-b67d-23a996d105dc")
 			(effects
