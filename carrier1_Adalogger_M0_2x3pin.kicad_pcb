@@ -13455,11 +13455,11 @@
 	(footprint "Package_TO_SOT_SMD:SOT-323_SC-70"
 		(layer "F.Cu")
 		(uuid "90ce86a5-3e2c-4e39-be0f-100fb29c6880")
-		(at -137.8875 37.85 180)
+		(at -137.3875 37.72 180)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
 		(property "Reference" "D5"
-			(at 0 -1.8 0)
+			(at 2.1125 2.72 0)
 			(layer "F.SilkS")
 			(uuid "6812ad9a-9c8a-4293-87ad-e0e6ad8848c6")
 			(effects
