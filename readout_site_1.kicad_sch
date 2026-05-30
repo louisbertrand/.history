@@ -4578,7 +4578,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 48.26) (xy 152.4 59.69)
+			(xy 152.4 58.42) (xy 152.4 59.69)
 		)
 		(stroke
 			(width 0)
@@ -4698,7 +4698,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 48.26) (xy 157.48 48.26)
+			(xy 152.4 58.42) (xy 153.67 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6325,7 +6325,7 @@
 	)
 	(global_label "ANODE1"
 		(shape input)
-		(at 157.48 48.26 0)
+		(at 153.67 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6335,7 +6335,7 @@
 		)
 		(uuid "25bb208d-ee7c-4b6e-8e9e-0a672619bf02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.8433 48.26 0)
+			(at 164.0333 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
