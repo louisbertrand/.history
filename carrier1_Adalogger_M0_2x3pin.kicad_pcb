@@ -1259,7 +1259,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q3"
-			(at 0 -2.4 0)
+			(at 2.0625 -1.45 0)
 			(layer "F.SilkS")
 			(uuid "37e8299a-671e-446d-8d79-7a792fe0faca")
 			(effects
@@ -16958,7 +16958,7 @@
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
 		(property "Reference" "D4"
-			(at -1.5 -1.8 0)
+			(at -2.5 -1 0)
 			(layer "F.SilkS")
 			(uuid "1f8a5ce0-1322-4b00-890d-1d6eb3e071a3")
 			(effects
