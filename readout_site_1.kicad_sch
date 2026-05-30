@@ -4049,6 +4049,12 @@
 		(uuid "5d0c4855-1e6d-44d8-9775-0b20fa0689a5")
 	)
 	(junction
+		(at 130.81 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65187222-6990-4b6e-8b13-dc271ab8841a")
+	)
+	(junction
 		(at 72.39 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4754,6 +4760,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 62.23) (xy 129.54 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab056dc-d123-498f-8fb1-86d559a7b0b1")
+	)
+	(wire
+		(pts
 			(xy 213.36 87.63) (xy 213.36 93.98)
 		)
 		(stroke
@@ -5164,7 +5180,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 62.23) (xy 129.54 62.23)
+			(xy 134.62 62.23) (xy 130.81 62.23)
 		)
 		(stroke
 			(width 0)
@@ -5481,6 +5497,16 @@
 			(type default)
 		)
 		(uuid "aa5c59d9-72ad-4808-9a99-fd6ab9b86e2b")
+	)
+	(wire
+		(pts
+			(xy 130.81 60.96) (xy 130.81 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2671c08-7d69-43ae-8834-ce2f4d704b83")
 	)
 	(wire
 		(pts
@@ -8522,7 +8548,7 @@
 	(symbol
 		(lib_name "Conn_01x01_Pin_2")
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 127 27.94 270)
+		(at 130.81 55.88 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8532,7 +8558,7 @@
 		(dnp no)
 		(uuid "5b98d29d-08d7-428c-8ea5-783795ec7c46")
 		(property "Reference" "TP1"
-			(at 127 25.654 90)
+			(at 130.81 53.594 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8542,7 +8568,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 124.46 28.575 0)
+			(at 128.27 56.515 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8553,7 +8579,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 127 27.94 0)
+			(at 130.81 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8564,7 +8590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 27.94 0)
+			(at 130.81 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +8601,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 127 27.94 0)
+			(at 130.81 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
