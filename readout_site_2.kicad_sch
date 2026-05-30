@@ -3872,12 +3872,6 @@
 		(uuid "c5c414b5-1b7c-41cf-8f28-f38e137bfe00")
 	)
 	(junction
-		(at 194.31 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8529303-5d26-473c-81fa-7ec58e741b5b")
-	)
-	(junction
 		(at 97.79 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3924,16 +3918,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8ea6edb-f7c7-40b9-83a1-e7d142b85541")
-	)
-	(wire
-		(pts
-			(xy 194.31 100.33) (xy 195.58 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00d08cab-21c2-40cf-9bf3-6d7b9d100f2d")
 	)
 	(wire
 		(pts
@@ -4417,16 +4401,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 100.33) (xy 194.31 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "785d96ee-5501-4e23-bb6a-be4bf57ef9e9")
-	)
-	(wire
-		(pts
 			(xy 210.82 80.01) (xy 210.82 86.36)
 		)
 		(stroke
@@ -4837,7 +4811,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 110.49) (xy 205.74 114.3)
+			(xy 205.74 110.49) (xy 205.74 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4847,7 +4821,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 100.33) (xy 194.31 100.33)
+			(xy 194.31 100.33) (xy 195.58 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5987,7 +5961,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 205.74 114.3 0)
+		(at 205.74 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5997,7 +5971,7 @@
 		(dnp no)
 		(uuid "508c2b39-9d5e-4a04-b7d1-b282560742a9")
 		(property "Reference" "#PWR054"
-			(at 205.74 120.65 0)
+			(at 205.74 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6008,7 +5982,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 201.676 116.078 0)
+			(at 201.676 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6018,7 +5992,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 114.3 0)
+			(at 205.74 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6029,7 +6003,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 114.3 0)
+			(at 205.74 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6040,7 +6014,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 205.74 114.3 0)
+			(at 205.74 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7288,87 +7262,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 194.31 106.68 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9625c564-fda1-45a0-9c6f-5526d5211f91")
-		(property "Reference" "C36"
-			(at 189.738 106.426 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nf"
-			(at 189.992 109.474 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 193.3448 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 194.31 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0cf05c4-f13f-42d9-baab-a449ed32da86")
-		)
-		(pin "2"
-			(uuid "5b44779d-2cad-49ed-82f8-50e598c6f9d6")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/e6c86dbb-d107-4a83-a49f-67010ed495f4"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
-		(at 190.5 100.33 90)
+		(at 194.31 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7379,7 +7274,7 @@
 		(fields_autoplaced yes)
 		(uuid "962bf054-3fac-45e0-8642-a8c3201efeb0")
 		(property "Reference" "#PWR034"
-			(at 194.31 100.33 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7390,7 +7285,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 186.69 100.3299 90)
+			(at 190.5 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7401,7 +7296,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 100.33 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7412,7 +7307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 100.33 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7423,7 +7318,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 190.5 100.33 0)
+			(at 194.31 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
