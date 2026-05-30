@@ -24962,11 +24962,11 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f37c5292-8799-4d5d-964e-18749ba3b6d2")
-		(at -130.5 33 180)
+		(at -128 32.5 -90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
-			(at -3.5 -0.5 0)
+			(at -3.5 -0.5 90)
 			(layer "F.SilkS")
 			(uuid "941c31f1-8660-462a-bc98-93c52f4d1ce8")
 			(effects
@@ -24977,7 +24977,7 @@
 			)
 		)
 		(property "Value" "1k0"
-			(at 0 1.65 0)
+			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "c8bd575d-ff10-4bf7-b4f7-ad167b2a2680")
 			(effects
@@ -24988,7 +24988,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "50019b98-d185-475d-899d-98c10e85355e")
@@ -24999,7 +24999,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ab45d080-8475-473e-ba84-f3d9560e5073")
@@ -25010,7 +25010,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "50629f6d-1d46-460d-8c81-80b92597706e")
@@ -25076,7 +25076,7 @@
 			(uuid "d120e465-5070-4a50-82f1-4c86840d75a4")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "9759e7b3-918a-4258-a058-9193676fb3dd")
 			(effects
@@ -25087,7 +25087,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0 180)
+			(at -1 0 270)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -25096,7 +25096,7 @@
 			(uuid "5459486d-05c1-4024-892c-a5147757b0bc")
 		)
 		(pad "2" smd roundrect
-			(at 1 0 180)
+			(at 1 0 270)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
