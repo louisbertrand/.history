@@ -8643,7 +8643,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e55ad7f5-802f-4ca1-b63f-d98f3102c02e")
 		(property "Reference" "M2"
 			(at 132.08 36.83 0)
@@ -8688,7 +8687,7 @@
 			)
 		)
 		(property "Description" "SiPM Readout1 PosBias 2x3 pins 6x6 SiPM TMP36"
-			(at 132.08 50.8 0)
+			(at 127.762 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
