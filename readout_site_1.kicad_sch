@@ -3953,6 +3953,12 @@
 		(uuid "0588ce06-f698-48a8-ae64-b786d4a0049d")
 	)
 	(junction
+		(at 144.78 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f846296-6e61-4de7-b168-f8b562cac07d")
+	)
+	(junction
 		(at 185.42 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5198,6 +5204,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 64.77) (xy 152.4 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aa31630-cfe2-4522-a64d-d3915dd0690e")
+	)
+	(wire
+		(pts
 			(xy 189.23 102.87) (xy 196.85 102.87)
 		)
 		(stroke
@@ -5298,7 +5314,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 64.77) (xy 152.4 64.77)
+			(xy 129.54 64.77) (xy 144.78 64.77)
 		)
 		(stroke
 			(width 0)
@@ -7471,7 +7487,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 132.08 27.94 270)
+		(at 144.78 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7481,7 +7497,7 @@
 		(dnp no)
 		(uuid "3560883e-ae31-42a8-ac47-2d40b833ca99")
 		(property "Reference" "TP2"
-			(at 130.048 25.654 90)
+			(at 142.748 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7492,7 +7508,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 129.54 28.575 0)
+			(at 142.24 60.325 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7503,7 +7519,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 132.08 27.94 0)
+			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7514,7 +7530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 27.94 0)
+			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7525,7 +7541,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 132.08 27.94 0)
+			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
