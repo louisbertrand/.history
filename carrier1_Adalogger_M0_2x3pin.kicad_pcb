@@ -5481,6 +5481,205 @@
 			)
 		)
 	)
+	(footprint "Luciole_Footprints:Readout1 2x3 pins 8x8 holes"
+		(layer "F.Cu")
+		(uuid "2fbf6f1a-5d61-46d4-8783-2ca34909ab7e")
+		(at -110.7 127.3)
+		(property "Reference" "M1"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "ab7e40cd-95ee-4757-9fc4-ea0f131e6f23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 0 4.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "819589d5-21e6-427d-8683-4c155d2881cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c1ee148-44c7-4f64-9aac-339aa5fdfa64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SiPM Readout1 PosBias 2x3 pins 6x6 SiPM TMP36"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e64eb6bb-b49b-44da-aade-d3d52132ed8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7f0719c7-0594-43ff-b974-b679bbf6e755/46e68aa5-a242-495e-b034-3767580883d9")
+		(sheetname "/READOUT_SITE_1/")
+		(sheetfile "readout_site_1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "6" "5" "4")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -15.75 -15.75)
+			(end 15.75 15.75)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3bc98036-f243-4845-ba75-167f748d1993")
+		)
+		(fp_rect
+			(start -17.75 -17.75)
+			(end 17.75 17.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5da1398a-2bba-4ccb-b42f-a3ddf1aea4a4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "ee57c248-ff46-4fe8-a4d5-e9ca80e7aed5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -8 -8)
+			(size 4 4)
+			(drill 3.2)
+			(property pad_prop_mechanical)
+			(layers "*.Cu" "*.Mask")
+			(uuid "339805c2-765b-404a-8bdc-6974dc07f5c6")
+		)
+		(pad "" np_thru_hole circle
+			(at -8 8)
+			(size 4 4)
+			(drill 3.2)
+			(property pad_prop_mechanical)
+			(layers "*.Cu" "*.Mask")
+			(uuid "63ee79bd-1512-4455-907d-98d323afdaba")
+		)
+		(pad "" np_thru_hole circle
+			(at 8 -8)
+			(size 4 4)
+			(drill 3.2)
+			(property pad_prop_mechanical)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1aa9419e-91b7-4641-bea2-c36181167a51")
+		)
+		(pad "" np_thru_hole circle
+			(at 8 8)
+			(size 4 4)
+			(drill 3.2)
+			(property pad_prop_mechanical)
+			(layers "*.Cu" "*.Mask")
+			(uuid "8b906bb0-2329-4c6c-82cd-a7e888ecca64")
+		)
+		(pad "1" thru_hole rect
+			(at -8.5 -2.5)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+BIAS")
+			(pinfunction "+BIAS_1")
+			(pintype "input")
+			(uuid "b13830ee-0ed5-4cdd-9084-26698fbf1c1e")
+		)
+		(pad "2" thru_hole circle
+			(at -8.5 0.04)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "TEMP")
+			(pinfunction "TEMP_2")
+			(pintype "output")
+			(uuid "1dc4bf11-470c-4117-9cf6-398297414c27")
+		)
+		(pad "3" thru_hole circle
+			(at -8.5 2.58)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+3.3V")
+			(pinfunction "+3V3_3")
+			(pintype "power_in")
+			(uuid "2a8916e6-a9b5-4ad7-aa40-cfb042b1b876")
+		)
+		(pad "4" thru_hole circle
+			(at 8.5 2.58)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GNDA")
+			(pinfunction "GND_4")
+			(pintype "power_in")
+			(uuid "3eb7f8d2-09f1-415b-93a2-140f52aa16ce")
+		)
+		(pad "5" thru_hole circle
+			(at 8.5 0.04)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(J1-Pin_2)")
+			(pinfunction "ANODE_5")
+			(pintype "output")
+			(uuid "a14ef56f-c5dd-400e-87ff-c60282bee6c8")
+		)
+		(pad "6" thru_hole circle
+			(at 8.5 -2.5)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "FAST1")
+			(pinfunction "FAST_6")
+			(pintype "output")
+			(uuid "d5606e2a-b63c-4d15-bf6e-7800f26de3c8")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Package_TO_SOT_SMD:SOT-323_SC-70"
 		(layer "F.Cu")
 		(uuid "2fdfddbf-eb32-4bb6-b453-225a71df734c")
@@ -17710,7 +17909,7 @@
 		(property "Reference" "A1"
 			(at 10.16 -7.62 0)
 			(layer "F.SilkS")
-			(uuid "c8be7a7c-c59d-4ca6-97cc-f127186b5dc3")
+			(uuid "0db89f83-87d2-43a4-a923-e8b716ab2cd3")
 			(effects
 				(font
 					(size 1 1)
@@ -17721,7 +17920,7 @@
 		(property "Value" "Adafruit_Feather_M0_Adalogger"
 			(at 10.16 45.72 180)
 			(layer "F.Fab")
-			(uuid "d09ce5de-0b6b-48a1-a8da-ef269779a71a")
+			(uuid "b98bf6b1-404c-401e-b1b0-561d4782bd79")
 			(effects
 				(font
 					(size 1 1)
@@ -17734,7 +17933,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62ccb92b-f106-4309-9e9a-41468fa091f1")
+			(uuid "e8676455-4844-491e-add8-2f0098040156")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17747,7 +17946,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a391820-be5a-4560-9cb4-31a67e073665")
+			(uuid "875c7cba-64ae-4d04-a263-baab8a51ff96")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18269,7 +18468,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "GND_16")
-			(pintype "power_in")
+			(pintype "passive")
 			(uuid "c3c45f6a-11a9-4b72-a70a-072746973657")
 		)
 		(pad "17" thru_hole oval
@@ -18766,7 +18965,7 @@
 		(property "Reference" "U3"
 			(at -1.5 -5.5 90)
 			(layer "F.SilkS")
-			(uuid "94e88633-476e-443a-9257-a4a9f0f5cf2b")
+			(uuid "64ded966-b5f8-4a9c-ba63-e80f401159e2")
 			(effects
 				(font
 					(size 1 1)
@@ -18777,7 +18976,7 @@
 		(property "Value" "74HCU04"
 			(at 0 5.28 90)
 			(layer "F.Fab")
-			(uuid "ca596cc2-1291-43ba-af2f-18cb4c30a7c1")
+			(uuid "46ffc27b-3228-4d4b-8a44-402737f48d56")
 			(effects
 				(font
 					(size 1 1)
@@ -18789,7 +18988,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9fe30604-adb8-4891-ac90-7f4a61cc1f32")
+			(uuid "372b03ca-fd1c-42ec-b0f1-a8e3263f393e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18800,7 +18999,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8598b40e-b8b2-4ce2-82c9-957028ad14e2")
+			(uuid "11541418-f751-4240-b12c-c2a599205d00")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19139,6 +19338,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-Pad8)")
+			(pintype "output")
 			(uuid "9cdab284-2514-43a8-9e0d-83a5ae8652ff")
 		)
 		(pad "9" smd roundrect
@@ -19146,6 +19347,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "4b4ff5e5-85af-45a5-9e79-024691900e61")
 		)
 		(pad "10" smd roundrect
@@ -19153,6 +19356,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-Pad10)")
+			(pintype "output")
 			(uuid "acb3743e-482a-436e-aa08-0fbc7f140ba3")
 		)
 		(pad "11" smd roundrect
@@ -19160,6 +19365,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "5226d468-e3dd-4094-bd68-85a683c808a6")
 		)
 		(pad "12" smd roundrect
@@ -19167,6 +19374,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-Pad12)")
+			(pintype "output")
 			(uuid "9bf7b00a-b80b-4c75-95be-4bfa74567164")
 		)
 		(pad "13" smd roundrect
@@ -19174,6 +19383,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "fbe507be-0620-4a48-917d-81e96439778a")
 		)
 		(pad "14" smd roundrect
@@ -22995,7 +23206,7 @@
 		(property "Reference" "U4"
 			(at -2.5 -5.5 90)
 			(layer "F.SilkS")
-			(uuid "836a5293-d1fc-47f6-9637-dce8da86867b")
+			(uuid "a2c20c42-6dc4-4cfd-bfd3-576acaeaa304")
 			(effects
 				(font
 					(size 1 1)
@@ -23006,7 +23217,7 @@
 		(property "Value" "74HC14"
 			(at 0 5.28 90)
 			(layer "F.Fab")
-			(uuid "40af0854-0c28-4a3c-8802-0e89baf49f99")
+			(uuid "730f6bce-eb86-40d9-b5a4-923220ae385c")
 			(effects
 				(font
 					(size 1 1)
@@ -23018,7 +23229,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "25076f28-aa41-42d9-b240-86280a339a78")
+			(uuid "15e5a1ad-0c4f-4e40-b750-1b8a2592de1c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23029,7 +23240,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c126e94-1237-4024-b206-32a3115c59fb")
+			(uuid "da6f0ffa-0095-4e27-8b50-6d1c584e4674")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23368,6 +23579,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U4-Pad8)")
+			(pintype "output")
 			(uuid "de259d84-2d76-4770-a6b6-0f58249f7465")
 		)
 		(pad "9" smd roundrect
@@ -23375,6 +23588,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "29370571-5ca2-4442-8cdb-8da22f02e3be")
 		)
 		(pad "10" smd roundrect
@@ -23382,6 +23597,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U4-Pad10)")
+			(pintype "output")
 			(uuid "4ddf75aa-0c05-415c-9016-deb23f9fa136")
 		)
 		(pad "11" smd roundrect
@@ -23389,6 +23606,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "71e9e687-6fb7-47b1-899a-6d2039bb7539")
 		)
 		(pad "12" smd roundrect
@@ -23396,6 +23615,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U4-Pad12)")
+			(pintype "output")
 			(uuid "0531da2c-9a26-43f7-8391-2b3a6def94a4")
 		)
 		(pad "13" smd roundrect
@@ -23403,6 +23624,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "input")
 			(uuid "3f1bfcb7-ca16-46af-8526-218a2666aeef")
 		)
 		(pad "14" smd roundrect
