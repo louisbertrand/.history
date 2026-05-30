@@ -3669,7 +3669,7 @@
 		)
 		(uuid "473a75ac-2ac4-4f1e-8f8a-351116c75feb")
 	)
-	(text "VIN PROTECTION\nREF AoE CH.4X 3RD ED TIA\n(FILE: 4xp3_TIA.PDF)"
+	(text "VIN PROTECTION\nREF TAOE CH.4X 3RD ED TIA\n(FILE: 4xp3_TIA.PDF)"
 		(exclude_from_sim no)
 		(at 96.774 116.84 0)
 		(effects
@@ -7967,7 +7967,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d43955d2-99d3-4284-97f3-ece39dd7fe9d")
 		(property "Reference" "D4"
 			(at 115.062 96.774 0)
