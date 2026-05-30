@@ -3793,7 +3793,7 @@
 	)
 	(text "READOUT SITE 1"
 		(exclude_from_sim no)
-		(at 97.028 24.638 0)
+		(at 78.74 20.574 0)
 		(effects
 			(font
 				(size 3.81 3.81)
@@ -3803,7 +3803,7 @@
 	)
 	(text "R1 POPULATED"
 		(exclude_from_sim no)
-		(at 82.042 75.692 0)
+		(at 71.12 63.5 0)
 		(effects
 			(font
 				(size 2.54 2.54)
