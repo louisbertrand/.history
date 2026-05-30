@@ -6745,6 +6745,30 @@
 			)
 		)
 	)
+	(global_label "+BIAS"
+		(shape input)
+		(at 92.71 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2dc13232-6af2-4440-8849-f3031096d6e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.4405 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FASTAMPOUT1"
 		(shape input)
 		(at 229.87 102.87 0)
@@ -6838,6 +6862,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "TEMP"
+		(shape input)
+		(at 92.71 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99d7b4a2-7804-4274-8d95-1ccd3c32959f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.5332 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
