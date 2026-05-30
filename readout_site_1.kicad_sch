@@ -3953,12 +3953,6 @@
 		(uuid "0588ce06-f698-48a8-ae64-b786d4a0049d")
 	)
 	(junction
-		(at 127 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06948fc4-a622-4179-a02c-78328e4167cc")
-	)
-	(junction
 		(at 185.42 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4800,16 +4794,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 33.02) (xy 127 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fa91583-a73a-4a46-b44b-0dfac3f6f127")
-	)
-	(wire
-		(pts
 			(xy 50.8 189.23) (xy 50.8 190.5)
 		)
 		(stroke
@@ -5180,6 +5164,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 62.23) (xy 129.54 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac9380c-eff7-4803-8a54-6f64d5d71361")
+	)
+	(wire
+		(pts
 			(xy 171.45 100.33) (xy 172.72 100.33)
 		)
 		(stroke
@@ -5440,7 +5434,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 38.1) (xy 127 38.1)
+			(xy 125.73 38.1) (xy 134.62 38.1)
 		)
 		(stroke
 			(width 0)
@@ -6050,16 +6044,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 38.1) (xy 134.62 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffe4ddf9-1252-4ce1-820a-c905a6e25550")
-	)
-	(wire
-		(pts
 			(xy 63.5 109.22) (xy 54.61 109.22)
 		)
 		(stroke
@@ -6419,7 +6403,7 @@
 	)
 	(global_label "FAST1"
 		(shape input)
-		(at 129.54 62.23 0)
+		(at 134.62 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6429,7 +6413,7 @@
 		)
 		(uuid "20852d83-50c5-48aa-b1cf-952bc03bd051")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.089 62.23 0)
+			(at 143.169 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
