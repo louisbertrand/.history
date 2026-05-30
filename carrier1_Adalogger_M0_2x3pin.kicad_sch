@@ -5718,6 +5718,121 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx:74HC04")
+		(at 40.64 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00739dbc-d168-48fa-8fce-14ce0353998c")
+		(property "Reference" "U5"
+			(at 42.164 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HCU04"
+			(at 43.942 121.666 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
+			(at 40.64 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
+			(at 40.64 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex Inverter"
+			(at 40.64 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1936aedf-d240-4b56-975d-3d64dbda4717")
+		)
+		(pin "4"
+			(uuid "7fb94e01-b4e7-4c9a-b2a9-0cc6f616224f")
+		)
+		(pin "6"
+			(uuid "6bfb08cf-37b9-4373-a13b-0d23f7c5c735")
+		)
+		(pin "5"
+			(uuid "141db497-ca7b-424b-8063-19dc49a9b69a")
+		)
+		(pin "11"
+			(uuid "c96a82b2-843c-4647-a1e5-35cb8f297fcf")
+		)
+		(pin "12"
+			(uuid "b13235f9-01df-4ea4-b734-b5f0970e33db")
+		)
+		(pin "8"
+			(uuid "6e0552f8-b4e7-4572-b322-f95cc32d8cc3")
+		)
+		(pin "10"
+			(uuid "b2219127-5801-44f8-aa96-d9ecabb22928")
+		)
+		(pin "14"
+			(uuid "78f0b59d-98fd-4ffa-bf59-6f93cb40deae")
+		)
+		(pin "1"
+			(uuid "19bfa0bb-7951-4b38-b03d-9ce40fd78cce")
+		)
+		(pin "2"
+			(uuid "b17b80c9-c58d-4f43-bf0f-086b83c357cd")
+		)
+		(pin "7"
+			(uuid "4a5a8f2d-0dde-470c-9ab7-5de94a04f1a2")
+		)
+		(pin "9"
+			(uuid "1fd91fe0-b447-4edb-a953-d3c51ea94aad")
+		)
+		(pin "13"
+			(uuid "8bbe9a34-976f-4187-a351-a87bd3ab2a3c")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 91.44 175.26 0)
 		(unit 1)
@@ -6934,6 +7049,121 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC14")
+		(at 67.31 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "400fce6b-61ed-4c06-b5b2-67c109b7b236")
+		(property "Reference" "U12"
+			(at 68.072 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC14"
+			(at 70.104 121.666 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
+			(at 67.31 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
+			(at 67.31 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex inverter schmitt trigger"
+			(at 67.31 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e81d2cd4-c002-43b7-a7aa-a13d4eb7e1d1")
+		)
+		(pin "7"
+			(uuid "44306076-9c56-47c1-90a8-e77c6c4f210a")
+		)
+		(pin "8"
+			(uuid "df5e9873-ac12-4b90-96c7-1b8018e383e6")
+		)
+		(pin "2"
+			(uuid "aaf98441-473c-45c0-aae9-e1fed32702b7")
+		)
+		(pin "10"
+			(uuid "5026ce34-8ff0-4b32-a9c6-0010a9448388")
+		)
+		(pin "9"
+			(uuid "057c15ff-fde2-49f9-bda9-3d82d4de78d1")
+		)
+		(pin "13"
+			(uuid "e8357808-9aae-490f-940d-3b4f082ca25f")
+		)
+		(pin "14"
+			(uuid "a262b524-061a-4279-a487-91d16a79f25b")
+		)
+		(pin "4"
+			(uuid "0147fcaf-58d5-4955-86af-c982901bef09")
+		)
+		(pin "11"
+			(uuid "277d7d77-4bd3-4e87-9560-e34018e25dab")
+		)
+		(pin "5"
+			(uuid "c4bf7879-6274-430e-810e-e5c5067071d4")
+		)
+		(pin "6"
+			(uuid "5bd72b90-0753-4dc9-93c2-09343bd54583")
+		)
+		(pin "12"
+			(uuid "6bd670c1-01e0-462e-8ee1-02692bcf301f")
+		)
+		(pin "1"
+			(uuid "6fa39d8c-eb7f-442a-8fa8-13c5b168b3d7")
+		)
+		(instances
+			(project "carrier1_Adalogger_M0_2x3pin"
+				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad"
+					(reference "U12")
 					(unit 1)
 				)
 			)
