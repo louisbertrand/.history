@@ -7967,7 +7967,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d43955d2-99d3-4284-97f3-ece39dd7fe9d")
 		(property "Reference" "D4"
 			(at 115.062 96.774 0)
