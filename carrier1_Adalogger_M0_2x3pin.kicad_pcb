@@ -11980,7 +11980,7 @@
 		(descr "SO, 8 Pin (https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf)")
 		(tags "SO SO")
 		(property "Reference" "U11"
-			(at 0 -3.4 0)
+			(at 2.575 -3.905 0)
 			(layer "F.SilkS")
 			(uuid "57b99fb1-e705-4e58-8d0b-cbec9a715ed6")
 			(effects
