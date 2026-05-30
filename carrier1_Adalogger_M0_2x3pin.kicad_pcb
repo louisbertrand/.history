@@ -11592,7 +11592,7 @@
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "TP21"
-			(at 3.5 -0.5 0)
+			(at -3.5 0 0)
 			(layer "F.SilkS")
 			(uuid "231c7c59-b276-447d-aaec-4f54e733b0e9")
 			(effects
