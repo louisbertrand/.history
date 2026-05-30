@@ -6764,7 +6764,7 @@
 	)
 	(global_label "+BIAS"
 		(shape input)
-		(at 149.86 71.12 0)
+		(at 146.05 71.12 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6774,7 +6774,7 @@
 		)
 		(uuid "596b2871-6949-4b1f-9241-68162d81208e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.5905 71.12 0)
+			(at 154.7805 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6860,7 +6860,7 @@
 	)
 	(global_label "TEMP"
 		(shape input)
-		(at 149.86 73.66 0)
+		(at 146.05 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6870,7 +6870,7 @@
 		)
 		(uuid "cca98384-8786-4512-be4f-7aa1aa84d6a4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.6832 73.66 0)
+			(at 153.8732 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
