@@ -15513,12 +15513,12 @@
 	(footprint "Luciole_Footprints:Readout2 2x3 pins 8x8 holes"
 		(layer "F.Cu")
 		(uuid "a8c199d8-00b5-4db9-8376-bea51aa2f0b8")
-		(at -204.2 93.3)
+		(at 17.8 17.8)
 		(property "Reference" "M3"
 			(at 0 -0.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "bde38153-343b-45c6-88f6-cab7aa4c57ba")
+			(uuid "03921b8d-7e13-45c9-8dfd-b0cdfce99d09")
 			(effects
 				(font
 					(size 1 1)
@@ -15530,7 +15530,7 @@
 			(at 0 4.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "9fe93ad8-c398-4c20-8815-ca8190c6be46")
+			(uuid "6cda5bbe-5080-4afa-9a20-79790f4dbb89")
 			(effects
 				(font
 					(size 1 1)
@@ -15543,7 +15543,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e7e5014-37cf-47d1-8f6f-eae79eba8b81")
+			(uuid "13d50db3-8c94-4f35-9dd2-796feaec3b96")
 			(effects
 				(font
 					(size 1 1)
@@ -15556,7 +15556,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f48cae3-62d0-496a-acc6-7ed436c7f6c6")
+			(uuid "eb796309-c05e-4ce6-82ed-a094b5e1d7ba")
 			(effects
 				(font
 					(size 1 1)
