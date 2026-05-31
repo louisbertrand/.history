@@ -4145,16 +4145,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 142.24) (xy 96.52 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86539380-7cc7-4155-97c6-82483bac1927")
-	)
-	(wire
-		(pts
 			(xy 217.17 90.17) (xy 215.9 90.17)
 		)
 		(stroke
@@ -4829,17 +4819,17 @@
 	)
 	(global_label "TEMP"
 		(shape input)
-		(at 96.52 142.24 0)
+		(at 33.02 135.89 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6092fe80-f5fd-4447-bd4e-68097122645f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.3432 142.24 0)
+			(at 25.1968 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4847,7 +4837,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
