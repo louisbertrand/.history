@@ -7196,7 +7196,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 31.75 143.51 0)
+		(at 33.02 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7207,7 +7207,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a9174a3-7655-40b7-ad63-aea4cd6d04f4")
 		(property "Reference" "JP12"
-			(at 31.75 137.16 0)
+			(at 33.02 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7217,7 +7217,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Bridged"
-			(at 31.75 139.7 0)
+			(at 33.02 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7227,7 +7227,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 143.51 0)
+			(at 33.02 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7238,7 +7238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 149.86 0)
+			(at 33.02 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7249,7 +7249,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 31.75 148.59 0)
+			(at 33.02 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
