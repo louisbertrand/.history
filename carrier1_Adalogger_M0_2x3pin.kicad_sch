@@ -9548,10 +9548,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "99236172-82e3-46b3-86e4-e7e0857eaf04")
 		(property "Reference" "JP3"
-			(at 69.85 111.76 0)
+			(at 69.85 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
