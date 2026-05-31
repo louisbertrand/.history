@@ -3885,6 +3885,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 133.35) (xy 34.29 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c773775-ef6e-4785-a5f4-3c9d357bf0f5")
+	)
+	(wire
+		(pts
 			(xy 204.47 90.17) (xy 207.01 90.17)
 		)
 		(stroke
@@ -4771,7 +4781,7 @@
 	)
 	(global_label "MINUSBIAS"
 		(shape input)
-		(at 22.86 125.73 180)
+		(at 30.48 133.35 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4781,7 +4791,7 @@
 		)
 		(uuid "35e1993c-2188-4c53-8f3c-1d7f55a8f984")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 9.7752 125.73 0)
+			(at 17.3952 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
