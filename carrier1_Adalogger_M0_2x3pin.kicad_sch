@@ -7328,7 +7328,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 			(at 34.29 143.51 0)
 			(hide yes)
 			(show_name no)
