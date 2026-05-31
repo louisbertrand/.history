@@ -7355,7 +7355,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 17.272 137.414 90)
+			(at 16.764 136.906 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
