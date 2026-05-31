@@ -9309,6 +9309,7 @@
 		)
 		(property "Value" "SolderJumper_2_Bridged"
 			(at 33.02 127 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
