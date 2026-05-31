@@ -3868,7 +3868,7 @@
 		(uuid "a91c052d-8445-46c6-ad2a-246bfe439bae")
 	)
 	(junction
-		(at 58.42 130.81)
+		(at 76.2 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b2ee21f3-e815-46d9-af0d-c1892dd6ea9a")
@@ -3880,7 +3880,7 @@
 		(uuid "c14ab235-7034-42f2-8002-24e1a39bc409")
 	)
 	(junction
-		(at 58.42 143.51)
+		(at 76.2 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c18ab4da-687a-4c26-a9c6-f63b2f832d77")
@@ -4147,7 +4147,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 143.51) (xy 59.69 143.51)
+			(xy 76.2 143.51) (xy 77.47 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4157,7 +4157,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 118.11) (xy 58.42 118.11)
+			(xy 77.47 118.11) (xy 76.2 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4557,7 +4557,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 143.51) (xy 58.42 146.05)
+			(xy 76.2 143.51) (xy 76.2 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4717,7 +4717,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 130.81) (xy 58.42 143.51)
+			(xy 76.2 130.81) (xy 76.2 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4917,7 +4917,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 130.81) (xy 59.69 130.81)
+			(xy 76.2 130.81) (xy 77.47 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5187,7 +5187,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 118.11) (xy 58.42 130.81)
+			(xy 76.2 118.11) (xy 76.2 130.81)
 		)
 		(stroke
 			(width 0)
@@ -6451,7 +6451,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 67.31 143.51 0)
+		(at 85.09 143.51 0)
 		(unit 6)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6461,7 +6461,7 @@
 		(dnp no)
 		(uuid "1a9cbd0c-8e8f-4d2a-ac61-6d03e8610a4f")
 		(property "Reference" "U4"
-			(at 68.072 139.7 0)
+			(at 85.852 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6471,7 +6471,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 70.104 147.066 0)
+			(at 87.884 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6481,7 +6481,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 67.31 143.51 0)
+			(at 85.09 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6492,7 +6492,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 67.31 143.51 0)
+			(at 85.09 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6503,7 +6503,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 67.31 143.51 0)
+			(at 85.09 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +7315,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 67.31 118.11 0)
+		(at 85.09 118.11 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7325,7 +7325,7 @@
 		(dnp no)
 		(uuid "400fce6b-61ed-4c06-b5b2-67c109b7b236")
 		(property "Reference" "U4"
-			(at 68.072 114.3 0)
+			(at 85.852 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7335,7 +7335,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 70.104 121.666 0)
+			(at 87.884 121.666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7345,7 +7345,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 67.31 118.11 0)
+			(at 85.09 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7356,7 +7356,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 67.31 118.11 0)
+			(at 85.09 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7367,7 +7367,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 67.31 118.11 0)
+			(at 85.09 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10336,7 +10336,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC14")
-		(at 67.31 130.81 0)
+		(at 85.09 130.81 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10346,7 +10346,7 @@
 		(dnp no)
 		(uuid "d8afa2dc-2f98-475a-93f0-0dc696703c3b")
 		(property "Reference" "U4"
-			(at 68.072 127 0)
+			(at 85.852 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10356,7 +10356,7 @@
 			)
 		)
 		(property "Value" "74HC14"
-			(at 70.104 134.366 0)
+			(at 87.884 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10366,7 +10366,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 67.31 130.81 0)
+			(at 85.09 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10377,7 +10377,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HC14"
-			(at 67.31 130.81 0)
+			(at 85.09 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10388,7 +10388,7 @@
 			)
 		)
 		(property "Description" "Hex inverter schmitt trigger"
-			(at 67.31 130.81 0)
+			(at 85.09 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10687,7 +10687,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 146.05 0)
+		(at 76.2 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10698,7 +10698,7 @@
 		(fields_autoplaced yes)
 		(uuid "edda8ace-287e-4d69-a0b3-c632622bf53f")
 		(property "Reference" "#PWR019"
-			(at 58.42 152.4 0)
+			(at 76.2 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10709,7 +10709,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 151.13 0)
+			(at 76.2 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10720,7 +10720,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 146.05 0)
+			(at 76.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10731,7 +10731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 146.05 0)
+			(at 76.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10742,7 +10742,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 146.05 0)
+			(at 76.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
