@@ -15513,7 +15513,7 @@
 	(footprint "Luciole_Footprints:Readout2 2x3 pins 8x8 holes"
 		(layer "F.Cu")
 		(uuid "a8c199d8-00b5-4db9-8376-bea51aa2f0b8")
-		(at -43.7 -10.2)
+		(at -204.2 93.3)
 		(property "Reference" "M3"
 			(at 0 -0.5 0)
 			(unlocked yes)
