@@ -9023,7 +9023,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "629807cd-ec4a-477d-9f55-3d66fb667995")
-		(at -202.105 21.295)
+		(at -148.405 23.415)
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "TP7"
@@ -11525,7 +11525,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "8b9139e4-30b7-4e0a-822c-17cfaaa54a57")
-		(at -202.105 25.885)
+		(at -148.405 28.005)
 		(descr "Through hole straight pin header, 1x01, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 2.54mm single row")
 		(property "Reference" "TP8"
@@ -19034,7 +19034,7 @@
 	(footprint "Luciole_Footprints:Readout1 2x3 pins 8x8 holes"
 		(layer "F.Cu")
 		(uuid "d4c37072-a3ea-4a54-9714-f16cfe28b8a6")
-		(at -222.7 37.3)
+		(at -169 39.42)
 		(property "Reference" "M2"
 			(at 0 -0.5 0)
 			(unlocked yes)
