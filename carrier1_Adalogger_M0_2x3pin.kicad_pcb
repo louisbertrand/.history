@@ -5487,7 +5487,7 @@
 			(at 0 -0.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "ab7e40cd-95ee-4757-9fc4-ea0f131e6f23")
+			(uuid "881538f6-0c95-4349-bb0a-0ddbd1795ec3")
 			(effects
 				(font
 					(size 1 1)
@@ -5499,7 +5499,7 @@
 			(at 0 4.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "819589d5-21e6-427d-8683-4c155d2881cf")
+			(uuid "0f3b503c-7822-4fb7-9bb3-03ec33a6f647")
 			(effects
 				(font
 					(size 1 1)
@@ -5512,7 +5512,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c1ee148-44c7-4f64-9aac-339aa5fdfa64")
+			(uuid "483f6815-5290-4cbc-889c-07781f8cc9f1")
 			(effects
 				(font
 					(size 1 1)
@@ -5525,7 +5525,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e64eb6bb-b49b-44da-aade-d3d52132ed8e")
+			(uuid "cb3a9a95-9005-4f3a-8e15-ec4fa7d56600")
 			(effects
 				(font
 					(size 1 1)
@@ -15510,205 +15510,6 @@
 			)
 		)
 	)
-	(footprint "Luciole_Footprints:Readout2 2x3 pins 8x8 holes"
-		(layer "F.Cu")
-		(uuid "a8c199d8-00b5-4db9-8376-bea51aa2f0b8")
-		(at 17.8 17.8)
-		(property "Reference" "M3"
-			(at 0 -0.5 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "03921b8d-7e13-45c9-8dfd-b0cdfce99d09")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-			)
-		)
-		(property "Value" "~"
-			(at 0 4.5 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(uuid "6cda5bbe-5080-4afa-9a20-79790f4dbb89")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "13d50db3-8c94-4f35-9dd2-796feaec3b96")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "SiPM Readout1 PosBias 2x3 pins 6x6 SiPM TMP36"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb796309-c05e-4ce6-82ed-a094b5e1d7ba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(path "/54ec545c-277c-4c5b-a3bd-8ae8e0b203e3/90eafd49-072c-43b5-933c-014436de369c")
-		(sheetname "/READOUT_SITE_3/")
-		(sheetfile "readout_site_3.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "6" "5" "4")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_rect
-			(start -15.75 -15.75)
-			(end 15.75 15.75)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "c8acbd59-fb71-4225-b7b9-45920152c22a")
-		)
-		(fp_rect
-			(start -17.75 -17.75)
-			(end 17.75 17.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "08c9b75d-8d89-4c7c-920e-8b21a5141a8d")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 2.5 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(uuid "27a34215-c6cf-4da7-9f1b-dd004d645689")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "" np_thru_hole circle
-			(at -8 -8)
-			(size 4 4)
-			(drill 3.2)
-			(property pad_prop_mechanical)
-			(layers "*.Cu" "*.Mask")
-			(uuid "9911b62f-e3f9-4e1c-848a-0a5f6bd23f8b")
-		)
-		(pad "" np_thru_hole circle
-			(at -8 8)
-			(size 4 4)
-			(drill 3.2)
-			(property pad_prop_mechanical)
-			(layers "*.Cu" "*.Mask")
-			(uuid "1a5c819d-eaa3-464f-9fe5-e3d8edbd0fbe")
-		)
-		(pad "" np_thru_hole circle
-			(at 8 -8)
-			(size 4 4)
-			(drill 3.2)
-			(property pad_prop_mechanical)
-			(layers "*.Cu" "*.Mask")
-			(uuid "15c6becd-c9d2-4c7b-bd5f-3ea6b6bf981a")
-		)
-		(pad "" np_thru_hole circle
-			(at 8 8)
-			(size 4 4)
-			(drill 3.2)
-			(property pad_prop_mechanical)
-			(layers "*.Cu" "*.Mask")
-			(uuid "ff3b9b34-b381-4a70-87b0-c8283dfb3355")
-		)
-		(pad "1" thru_hole rect
-			(at -8.5 -2.5)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "MINUSBIAS")
-			(pinfunction "MINUSBIAS_1")
-			(pintype "input")
-			(uuid "ac53dbff-229d-461f-8c58-9736ef2fc0b9")
-		)
-		(pad "2" thru_hole circle
-			(at -8.5 0.04)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "TEMP")
-			(pinfunction "TEMP_2")
-			(pintype "output")
-			(uuid "585a2c98-6235-436e-be80-839c586f952d")
-		)
-		(pad "3" thru_hole circle
-			(at -8.5 2.58)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "+3.3V")
-			(pinfunction "+3V3_3")
-			(pintype "power_in")
-			(uuid "590432c0-5fe2-4bdc-a1c2-0dc773c9c2d0")
-		)
-		(pad "4" thru_hole circle
-			(at 8.5 2.58)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GNDA")
-			(pinfunction "GND_4")
-			(pintype "power_in")
-			(uuid "babde75a-235d-456e-a4d0-e3eb7000a771")
-		)
-		(pad "5" thru_hole circle
-			(at 8.5 0.04)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "CATHODE3")
-			(pinfunction "CATHODE_5")
-			(pintype "output")
-			(uuid "47f8910c-b02b-4933-8dae-8ab1d4975266")
-		)
-		(pad "6" thru_hole circle
-			(at 8.5 -2.5)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "FAST3")
-			(pinfunction "FAST_6")
-			(pintype "output")
-			(uuid "fb0faaee-005a-4f15-97dd-013ac8528f78")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a945e344-e604-41e6-a0ff-022691b21f62")
@@ -16587,7 +16388,7 @@
 		(property "Reference" "TP15"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
-			(uuid "2f85853f-dd65-4749-8ad3-11129aa7fd78")
+			(uuid "d6af76ac-f3f4-42f2-97f7-3747a09da416")
 			(effects
 				(font
 					(size 1 1)
@@ -16598,7 +16399,7 @@
 		(property "Value" "Conn_01x01_Pin"
 			(at 0 2.38 0)
 			(layer "F.Fab")
-			(uuid "fee0e3f8-cf4c-4f2a-95a8-184902447b4e")
+			(uuid "0ac9070c-a232-458c-9555-38f4f0e11101")
 			(effects
 				(font
 					(size 1 1)
@@ -16610,7 +16411,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5ee42e46-e271-4f47-8746-b60c5eabab1c")
+			(uuid "b47a4367-3440-404b-a313-d2b3a1889005")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16621,7 +16422,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf9f7c1a-7e92-4044-a16a-201a2e88bfc6")
+			(uuid "c6bce56b-651b-4105-a40e-1a3b83de4c02")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16790,7 +16591,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "CATHODE3")
+			(net "MINUSBIAS")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "a3c5f4e1-6f27-43fb-b088-edee8daba840")
@@ -20337,7 +20138,7 @@
 			(at 0 -0.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "3b988cc4-155b-44e1-b2c5-bbfd413cfde3")
+			(uuid "b8c4bc82-6c02-4847-8972-97e63463d794")
 			(effects
 				(font
 					(size 1 1)
@@ -20349,7 +20150,7 @@
 			(at 0 4.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "41a3b7dc-9a22-45b4-86fa-0df10cf971d6")
+			(uuid "ebe88fd4-172c-4bc2-85ae-46f81b6fe11f")
 			(effects
 				(font
 					(size 1 1)
@@ -20362,7 +20163,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9891cadc-5d77-4684-bdf4-6ac67194492a")
+			(uuid "46428bc6-c3a5-438a-a704-c0bae65a1992")
 			(effects
 				(font
 					(size 1 1)
@@ -20375,7 +20176,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c92d1304-3f20-44d7-b8e8-76c1efd3e25e")
+			(uuid "c715a29b-d505-496f-97dc-ccc589dfce21")
 			(effects
 				(font
 					(size 1 1)
