@@ -4444,7 +4444,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 129.54) (xy 106.68 129.54)
+			(xy 74.93 119.38) (xy 80.01 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4464,7 +4464,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 96.52 127)
+			(xy 69.85 114.3) (xy 69.85 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4534,7 +4534,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 127) (xy 106.68 127)
+			(xy 69.85 116.84) (xy 80.01 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4594,7 +4594,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 124.46) (xy 101.6 129.54)
+			(xy 74.93 114.3) (xy 74.93 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4960,7 +4960,7 @@
 	)
 	(global_label "MINUSBIAS"
 		(shape input)
-		(at 106.68 129.54 0)
+		(at 80.01 119.38 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4970,7 +4970,7 @@
 		)
 		(uuid "35e1993c-2188-4c53-8f3c-1d7f55a8f984")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.7648 129.54 0)
+			(at 93.0948 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5080,7 +5080,7 @@
 	)
 	(global_label "FAST3"
 		(shape input)
-		(at 106.68 127 0)
+		(at 80.01 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5090,7 +5090,7 @@
 		)
 		(uuid "bda9135b-cd11-42ff-b386-f74e8d759a34")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.229 127 0)
+			(at 88.559 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5742,7 +5742,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 101.6 119.38 270)
+		(at 74.93 109.22 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5752,7 +5752,7 @@
 		(dnp no)
 		(uuid "5eed05e2-9346-46b2-8cf9-55c4534a2d05")
 		(property "Reference" "TP15"
-			(at 99.568 117.094 90)
+			(at 72.898 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5763,7 +5763,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 99.06 120.015 0)
+			(at 72.39 109.855 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5774,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 101.6 119.38 0)
+			(at 74.93 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 119.38 0)
+			(at 74.93 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5796,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 101.6 119.38 0)
+			(at 74.93 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +6233,7 @@
 	(symbol
 		(lib_name "Conn_01x01_Pin_2")
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 96.52 119.38 270)
+		(at 69.85 109.22 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6243,7 +6243,7 @@
 		(dnp no)
 		(uuid "a80f5a81-6ad4-4db5-9c19-9de0248703db")
 		(property "Reference" "TP13"
-			(at 96.52 117.094 90)
+			(at 69.85 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6253,7 +6253,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 93.98 120.015 0)
+			(at 67.31 109.855 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6264,7 +6264,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 96.52 119.38 0)
+			(at 69.85 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +6275,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 119.38 0)
+			(at 69.85 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6286,7 +6286,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 96.52 119.38 0)
+			(at 69.85 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6581,92 +6581,6 @@
 			(project "carrier1_Adalogger_M0_2x3pin"
 				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/54ec545c-277c-4c5b-a3bd-8ae8e0b203e3"
 					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Socket")
-		(at 85.09 129.54 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8df0062-1f77-4352-a266-d75c6d0e72d3")
-		(property "Reference" "J5"
-			(at 83.82 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x03_Socket"
-			(at 83.82 130.8099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 85.09 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 85.09 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60d296cf-0720-4f24-87c4-7a1d68b845d6")
-		)
-		(pin "2"
-			(uuid "961974c6-2048-4f4f-94b9-e7049cf96748")
-		)
-		(pin "3"
-			(uuid "d729bd78-6554-471a-bf78-d533f0fe5942")
-		)
-		(instances
-			(project "carrier1_Adalogger_M0_2x3pin"
-				(path "/88770d12-3bb1-4a9e-9e11-3b2129bffdad/54ec545c-277c-4c5b-a3bd-8ae8e0b203e3"
-					(reference "J5")
 					(unit 1)
 				)
 			)
