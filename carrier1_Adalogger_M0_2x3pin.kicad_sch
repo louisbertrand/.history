@@ -3844,7 +3844,7 @@
 		(uuid "8b328f2f-36e2-4c6a-9d2a-9fa693cab09f")
 	)
 	(junction
-		(at 30.48 130.81)
+		(at 38.1 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ba33707-9d36-4774-9e87-72ec9cf77d22")
@@ -3898,7 +3898,7 @@
 		(uuid "e252ac18-71b1-4602-9bb3-3f9889202d34")
 	)
 	(junction
-		(at 30.48 143.51)
+		(at 38.1 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e345615a-95bb-4b8a-aa99-6c820a51a076")
@@ -3977,7 +3977,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 143.51) (xy 33.02 143.51)
+			(xy 38.1 143.51) (xy 40.64 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3997,7 +3997,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 118.11) (xy 30.48 118.11)
+			(xy 40.64 118.11) (xy 38.1 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4037,7 +4037,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 118.11) (xy 30.48 130.81)
+			(xy 38.1 118.11) (xy 38.1 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4127,7 +4127,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 130.81) (xy 30.48 143.51)
+			(xy 38.1 130.81) (xy 38.1 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4497,7 +4497,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 143.51) (xy 30.48 146.05)
+			(xy 38.1 143.51) (xy 38.1 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4927,7 +4927,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 130.81) (xy 33.02 130.81)
+			(xy 38.1 130.81) (xy 40.64 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5863,7 +5863,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 40.64 118.11 0)
+		(at 48.26 118.11 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5873,7 +5873,7 @@
 		(dnp no)
 		(uuid "00739dbc-d168-48fa-8fce-14ce0353998c")
 		(property "Reference" "U3"
-			(at 42.164 115.062 0)
+			(at 49.784 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5883,7 +5883,7 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 43.942 121.666 0)
+			(at 51.562 121.666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5893,7 +5893,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 40.64 118.11 0)
+			(at 48.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5904,7 +5904,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 40.64 118.11 0)
+			(at 48.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5915,7 +5915,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 40.64 118.11 0)
+			(at 48.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8104,7 +8104,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 30.48 146.05 0)
+		(at 38.1 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8115,7 +8115,7 @@
 		(fields_autoplaced yes)
 		(uuid "610dfb46-5efe-4bf9-9e32-031efb59dd68")
 		(property "Reference" "#PWR018"
-			(at 30.48 152.4 0)
+			(at 38.1 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8126,7 +8126,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 30.48 151.13 0)
+			(at 38.1 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,7 +8137,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 146.05 0)
+			(at 38.1 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8148,7 +8148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 146.05 0)
+			(at 38.1 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8159,7 +8159,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 146.05 0)
+			(at 38.1 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10221,7 +10221,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 40.64 143.51 0)
+		(at 48.26 143.51 0)
 		(unit 6)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10231,7 +10231,7 @@
 		(dnp no)
 		(uuid "d48de490-3c59-4466-a78f-914f18ac80ac")
 		(property "Reference" "U3"
-			(at 42.164 140.462 0)
+			(at 49.784 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10241,7 +10241,7 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 43.942 147.066 0)
+			(at 51.562 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10251,7 +10251,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 40.64 143.51 0)
+			(at 48.26 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10262,7 +10262,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 40.64 143.51 0)
+			(at 48.26 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10273,7 +10273,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 40.64 143.51 0)
+			(at 48.26 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10925,7 +10925,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC04")
-		(at 40.64 130.81 0)
+		(at 48.26 130.81 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10935,7 +10935,7 @@
 		(dnp no)
 		(uuid "fb93e5f5-5680-4f20-8ab2-f5f4560bb405")
 		(property "Reference" "U3"
-			(at 42.164 127.762 0)
+			(at 49.784 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10945,7 +10945,7 @@
 			)
 		)
 		(property "Value" "74HCU04"
-			(at 43.942 134.366 0)
+			(at 51.562 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10955,7 +10955,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 40.64 130.81 0)
+			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10966,7 +10966,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcu04.pdf"
-			(at 40.64 130.81 0)
+			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10977,7 +10977,7 @@
 			)
 		)
 		(property "Description" "Hex Inverter"
-			(at 40.64 130.81 0)
+			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
