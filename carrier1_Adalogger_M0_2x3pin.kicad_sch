@@ -9711,10 +9711,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9fb3b78e-9464-4da5-8642-11e0324042d4")
 		(property "Reference" "JP8"
-			(at 69.85 124.46 0)
+			(at 69.85 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10664,10 +10663,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d02780b0-0870-4927-987a-201eeb4bf83f")
 		(property "Reference" "JP9"
-			(at 69.85 137.16 0)
+			(at 69.85 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
