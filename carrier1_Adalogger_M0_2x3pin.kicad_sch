@@ -4007,7 +4007,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 118.11) (xy 39.37 118.11)
+			(xy 40.64 120.65) (xy 39.37 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4427,6 +4427,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 120.65) (xy 40.64 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d6ac1d2-eb43-47fa-8e40-5b73453d4d20")
+	)
+	(wire
+		(pts
 			(xy 102.87 179.07) (xy 102.87 184.15)
 		)
 		(stroke
@@ -4757,7 +4767,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 130.81) (xy 27.94 118.11)
+			(xy 27.94 130.81) (xy 27.94 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5087,6 +5097,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 118.11) (xy 40.64 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d37ceb-4498-4408-b854-f586739ee843")
+	)
+	(wire
+		(pts
 			(xy 95.25 26.67) (xy 95.25 22.86)
 		)
 		(stroke
@@ -5107,7 +5127,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 118.11) (xy 29.21 118.11)
+			(xy 27.94 120.65) (xy 29.21 120.65)
 		)
 		(stroke
 			(width 0)
@@ -10248,7 +10268,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 34.29 118.11 0)
+		(at 34.29 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10258,7 +10278,7 @@
 		(dnp no)
 		(uuid "b4e916e4-31f9-4bdf-9542-5d3bfdc4011d")
 		(property "Reference" "JP10"
-			(at 34.29 115.57 0)
+			(at 34.29 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10268,7 +10288,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Bridged"
-			(at 34.29 114.3 0)
+			(at 34.29 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10279,7 +10299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 118.11 0)
+			(at 34.29 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10290,7 +10310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 124.46 0)
+			(at 34.29 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10301,7 +10321,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 34.29 123.19 0)
+			(at 34.29 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
